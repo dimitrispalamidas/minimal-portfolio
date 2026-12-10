@@ -13,6 +13,11 @@ import { homeJsonLd } from "@/lib/json-ld"
 export const metadata: Metadata = {
   alternates: {
     canonical: "/",
+    languages: {
+      en: "/",
+      el: "/el",
+      "x-default": "/",
+    },
   },
 }
 

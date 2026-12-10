@@ -13,7 +13,7 @@ export function Header() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
   const [mounted, setMounted] = useState(false)
   const { theme, setTheme } = useTheme()
-  const { language, setLanguage } = useLanguage()
+  const { language, setLanguage, basePath } = useLanguage()
 
   useEffect(() => {
     setMounted(true)
@@ -28,11 +28,11 @@ export function Header() {
   }, [])
 
   const links = [
-    { href: "/#about", en: "About", el: "Σχετικά" },
-    { href: "/#projects", en: "Work", el: "Έργα" },
-    { href: "/#skills", en: "Skills", el: "Δεξιότητες" },
-    { href: "/#resume", en: "Experience", el: "Εμπειρία" },
-    { href: "/#contact", en: "Contact", el: "Επικοινωνία" },
+    { href: "#about", en: "About", el: "Σχετικά" },
+    { href: "#projects", en: "Work", el: "Έργα" },
+    { href: "#skills", en: "Skills", el: "Δεξιότητες" },
+    { href: "#resume", en: "Experience", el: "Εμπειρία" },
+    { href: "#contact", en: "Contact", el: "Επικοινωνία" },
   ]
 
   return (
@@ -42,7 +42,7 @@ export function Header() {
       }`}
     >
       <div className="container mx-auto px-4 py-4 flex items-center justify-between">
-        <Link href="/" aria-label="Dimitris Palamidas — Full Stack & AI Engineer">
+        <Link href={basePath || "/"} aria-label="Dimitris Palamidas — Full Stack & AI Engineer">
           <Image
             src="/logo-black2.png"
             alt="Dimitris Palamidas"
@@ -66,7 +66,7 @@ export function Header() {
             {links.map((link) => (
               <Link
                 key={link.href}
-                href={link.href}
+                href={`${basePath}/${link.href}`}
                 className="text-sm font-medium text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white transition-colors"
               >
                 {language === "en" ? link.en : link.el}
@@ -119,7 +119,7 @@ export function Header() {
           {links.map((link) => (
             <Link
               key={link.href}
-              href={link.href}
+              href={`${basePath}/${link.href}`}
               className="block px-4 py-3 text-sm font-medium text-gray-600 dark:text-gray-300"
               onClick={() => setIsMobileMenuOpen(false)}
             >
