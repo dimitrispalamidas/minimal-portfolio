@@ -77,9 +77,16 @@ export function Header() {
             variant="ghost"
             size="sm"
             onClick={() => setLanguage(language === "en" ? "el" : "en")}
-            className="text-sm font-medium"
+            aria-label={language === "en" ? "Switch language to Greek" : "Αλλαγή γλώσσας σε Αγγλικά"}
+            className="text-sm font-medium px-2.5"
           >
-            {language === "en" ? "EN" : "EL"}
+            <span className={language === "en" ? "font-semibold text-gray-900 dark:text-white" : "text-gray-400 dark:text-gray-500"}>
+              EN
+            </span>
+            <span className="mx-1 text-gray-300 dark:text-gray-600">/</span>
+            <span className={language === "el" ? "font-semibold text-gray-900 dark:text-white" : "text-gray-400 dark:text-gray-500"}>
+              EL
+            </span>
           </Button>
           <Button
             variant="ghost"
@@ -100,8 +107,20 @@ export function Header() {
           >
             {mounted && theme === "dark" ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
           </Button>
-          <Button variant="ghost" size="sm" onClick={() => setLanguage(language === "en" ? "el" : "en")}>
-            {language === "en" ? "EN" : "EL"}
+          <Button
+            variant="ghost"
+            size="sm"
+            onClick={() => setLanguage(language === "en" ? "el" : "en")}
+            aria-label={language === "en" ? "Switch language to Greek" : "Αλλαγή γλώσσας σε Αγγλικά"}
+            className="text-sm font-medium px-2"
+          >
+            <span className={language === "en" ? "font-semibold text-gray-900 dark:text-white" : "text-gray-400 dark:text-gray-500"}>
+              EN
+            </span>
+            <span className="mx-1 text-gray-300 dark:text-gray-600">/</span>
+            <span className={language === "el" ? "font-semibold text-gray-900 dark:text-white" : "text-gray-400 dark:text-gray-500"}>
+              EL
+            </span>
           </Button>
           <Button
             variant="ghost"

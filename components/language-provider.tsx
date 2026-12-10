@@ -2,6 +2,7 @@
 
 import { createContext, useContext, useState, useEffect } from "react"
 import { usePathname, useRouter } from "next/navigation"
+import { GREEK_CASE_STUDY_SLUGS } from "@/lib/projects"
 
 type Language = "en" | "el"
 
@@ -173,9 +174,26 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
 
   const setLanguage = (next: Language) => {
     setPreferredLanguage(next)
-    // Leaving Greek on /el means going back to the English home page.
-    if (isGreekRoute && next === "en") {
+    localStorage.setItem("language", next)
+
+    if (pathname === "/" && next === "el") {
+      router.push("/el")
+      return
+    }
+    if (pathname === "/el" && next === "en") {
       router.push("/")
+      return
+    }
+    if (pathname?.startsWith("/el/work/") && next === "en") {
+      const slug = pathname.slice("/el/work/".length).split("/")[0]
+      router.push(slug ? `/work/${slug}` : "/work")
+      return
+    }
+    if (pathname?.startsWith("/work/") && next === "el") {
+      const slug = pathname.slice("/work/".length).split("/")[0]
+      if (slug && GREEK_CASE_STUDY_SLUGS.includes(slug)) {
+        router.push(`/el/work/${slug}`)
+      }
     }
   }
 
@@ -191,7 +209,12 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
     if (!hasLoadedPreference) {
       return
     }
-    if (!isGreekRoute) {
+    if (isGreekRoute) {
+      if (preferredLanguage !== "el") {
+        setPreferredLanguage("el")
+      }
+      localStorage.setItem("language", "el")
+    } else {
       localStorage.setItem("language", preferredLanguage)
     }
     document.documentElement.lang = language

@@ -42,7 +42,6 @@ export const metadata: Metadata = {
     "Model Context Protocol",
     "Viva Wallet developer",
     "AADE myDATA",
-    "ΕΡΓΑΝΗ software",
   ],
   authors: [{ name: PERSON_NAME, url: SITE_ORIGIN }],
   creator: PERSON_NAME,
