@@ -2,6 +2,7 @@ import { gridProjects, personalProjects } from "@/lib/projects"
 import {
   GITHUB_URL,
   LINKEDIN_URL,
+  UPWORK_URL,
   PERSON_EMAIL,
   PERSON_ID,
   PERSON_JOB_TITLE,
@@ -69,7 +70,7 @@ export function personNode(locale: Locale = "en") {
       "Viva Wallet",
       "AADE myDATA",
     ],
-    sameAs: [GITHUB_URL, LINKEDIN_URL],
+    sameAs: [GITHUB_URL, LINKEDIN_URL, UPWORK_URL],
   }
 }
 

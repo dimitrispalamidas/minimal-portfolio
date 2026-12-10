@@ -35,4 +35,5 @@ Stack: Python, FastAPI, TypeScript, Next.js, React, PostgreSQL / Supabase, OpenA
 - Book 30 minutes: https://cal.com/dimitris-palamidas/30-min
 - LinkedIn: https://linkedin.com/in/dimitris-palamidas
 - GitHub: https://github.com/dimitrispalamidas
+- Upwork: https://www.upwork.com/freelancers/~0149c108687a18938e
 - Location: Athens, Greece (works in Greece and remotely).
