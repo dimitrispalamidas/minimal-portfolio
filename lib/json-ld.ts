@@ -17,7 +17,7 @@ const personImage = `${SITE_ORIGIN}/dimitrispalamidas.jpg`
 export type Locale = "en" | "el"
 
 const GREEK_DESCRIPTION =
-  "Μηχανικός Τεχνητής Νοημοσύνης και Full Stack Developer στην Αθήνα. Στη CloudFin φτιάχνω συστήματα AI για το ελληνικό δημόσιο. Ως freelancer αναλαμβάνω AI agents, φωνητικούς AI βοηθούς, αυτοματισμούς, e-shops, συστήματα κρατήσεων και εργαλεία για επιχειρήσεις στην Ελλάδα και απομακρυσμένα."
+  "Μηχανικός Τεχνητής Νοημοσύνης (AI Engineer) και Full Stack Developer στην Αθήνα. Στη CloudFin χτίζω συστήματα AI για το ελληνικό δημόσιο. Παράλληλα αναπτύσσω AI agents, φωνητικούς βοηθούς AI (Twilio & OpenAI Realtime), αυτοματισμούς, e-shops, συστήματα κρατήσεων και εργαλεία για επιχειρήσεις στην Ελλάδα και απομακρυσμένα."
 
 export function personNode(locale: Locale = "en") {
   return {
@@ -33,7 +33,7 @@ export function personNode(locale: Locale = "en") {
     description:
       locale === "el"
         ? GREEK_DESCRIPTION
-        : "Full Stack & AI Engineer in Athens. At CloudFin I build AI for the Greek public sector: human verification after dual-LLM extraction, and LLM evidence assessment. I also contribute on court-records and land-registry digitization. Freelance is separate: web products, e-commerce, and AI for founders and operators.",
+        : "Full Stack & AI Engineer in Athens, Greece. At CloudFin I build AI for the Greek public sector: human verification after dual-LLM extraction, LLM evidence assessment, and document digitization. Alongside that, I build end-to-end web products, AI agents, realtime voice assistants, RAG workflows, and business software.",
     knowsLanguage: ["en", "el"],
     address: {
       "@type": "PostalAddress",
@@ -47,6 +47,7 @@ export function personNode(locale: Locale = "en") {
     knowsAbout: [
       "Next.js",
       "React",
+      "TypeScript",
       "Angular",
       "Python",
       "FastAPI",
@@ -54,11 +55,15 @@ export function personNode(locale: Locale = "en") {
       "RAG",
       "AI Agents",
       "Voice AI agents",
+      "OpenAI Realtime",
+      "Claude",
+      "Pydantic AI",
       "Document AI",
       "Azure OpenAI",
       "Vertex AI",
       "Model Context Protocol",
       "Τεχνητή Νοημοσύνη",
+      "Φωνητικοί Βοηθοί AI",
       "Αυτοματισμοί AI",
       "Twilio",
       "Supabase",
@@ -101,7 +106,7 @@ export function homeJsonLd(locale: Locale = "en") {
       {
         "@type": "ProfessionalService",
         "@id": SERVICE_ID,
-        name: `${PERSON_NAME} — freelance product engineering`,
+        name: `${PERSON_NAME} — AI & Full Stack Product Engineering`,
         url: SITE_ORIGIN,
         image: personImage,
         founder: { "@id": PERSON_ID },
@@ -147,7 +152,7 @@ export function workIndexJsonLd(path: WorkIndexPath = "/work") {
   return {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: path === "/work/personal" ? "Freelance — Dimitris Palamidas" : "Selected work — Dimitris Palamidas",
+    name: path === "/work/personal" ? "Selected Products — Dimitris Palamidas" : "Selected work — Dimitris Palamidas",
     url: `${SITE_ORIGIN}${path}`,
     isPartOf: { "@id": WEBSITE_ID },
     about: { "@id": PERSON_ID },

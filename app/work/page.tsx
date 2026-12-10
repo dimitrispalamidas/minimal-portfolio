@@ -8,7 +8,7 @@ import { PERSON_JOB_TITLE, PERSON_NAME, SITE_ORIGIN } from "@/lib/site"
 
 const title = `Selected work — ${PERSON_NAME}`
 const description =
-  "Case studies by Dimitris Palamidas: CloudFin public-sector production, freelance products, and collaborations."
+  "Case studies by Dimitris Palamidas: CloudFin public-sector AI systems, AI agents, voice assistants, and full-stack web products."
 
 export const metadata: Metadata = {
   title: "Work",

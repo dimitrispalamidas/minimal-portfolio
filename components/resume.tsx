@@ -31,12 +31,12 @@ export function Resume() {
     },
     {
       title: "Full Stack Developer",
-      company: language === "en" ? "Self-employed" : "Ελεύθερος επαγγελματίας",
+      company: language === "en" ? "Independent Projects" : "Ανεξάρτητα έργα",
       period: language === "en" ? "11/2023 - Present" : "11/2023 - Σήμερα",
       description:
         language === "en"
-          ? "End-to-end freelance across AI products, e-commerce, booking, contractor tools, and brand sites."
-          : "Freelance έργα από την αρχή ως το τέλος: AI προϊόντα, e-shops, συστήματα κρατήσεων, εργαλεία για εργολάβους και brand sites.",
+          ? "End-to-end web applications, AI agents, voice assistants, e-commerce, booking platforms, and internal business tools."
+          : "Ανάπτυξη από την αρχή ως το τέλος σε web εφαρμογές, AI agents, φωνητικούς βοηθούς, e-shops, συστήματα κρατήσεων και εργαλεία επιχειρήσεων.",
     },
   ]
 

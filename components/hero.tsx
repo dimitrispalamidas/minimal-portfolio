@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button"
 import { useLanguage } from "./language-provider"
 
 export function Hero() {
-  const { t } = useLanguage()
+  const { t, language } = useLanguage()
 
   const scrollToContact = () => {
     document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" })
@@ -23,7 +23,7 @@ export function Hero() {
           <h1 className="text-balance text-4xl font-semibold tracking-tight text-gray-900 dark:text-white md:text-5xl leading-[1.15]">
             <span className="font-medium text-gray-500 dark:text-gray-400">{t("hero.hey")}</span>
             {", "}
-            {t("hero.greeting")} Dimitris Palamidas.
+            {t("hero.greeting")} {language === "el" ? "Δημήτρης Παλαμίδας" : "Dimitris Palamidas"}.
             <span className="mt-2 block">{t("hero.role")}.</span>
           </h1>
 

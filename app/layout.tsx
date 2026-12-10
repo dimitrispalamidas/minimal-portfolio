@@ -12,13 +12,15 @@ import { PERSON_JOB_TITLE, PERSON_NAME, SITE_ORIGIN } from "@/lib/site"
 
 const inter = Inter({ subsets: ["latin", "greek"] })
 
+const defaultTitle = `${PERSON_NAME} | AI Engineer & Full Stack Portfolio — Athens`
+
 export const metadata: Metadata = {
   title: {
-    default: `${PERSON_NAME} | ${PERSON_JOB_TITLE}`,
+    default: defaultTitle,
     template: `%s | ${PERSON_NAME}`,
   },
   description:
-    "Full Stack & AI Engineer in Athens. At CloudFin I build AI for the Greek public sector: human verification after dual-LLM extraction, and LLM evidence assessment. I also contribute on court-records and land-registry digitization. Freelance is separate: web products, e-commerce, and AI for founders and operators.",
+    "AI Engineer & Full Stack Developer in Athens, Greece. Building production LLM systems, AI agents, realtime voice assistants (Twilio & OpenAI), RAG, document AI, and end-to-end web applications with Python, FastAPI, and Next.js.",
   icons: {
     icon: "/logo-gray.png",
     shortcut: "/logo-gray.png",
@@ -26,17 +28,20 @@ export const metadata: Metadata = {
   },
   keywords: [
     "Dimitris Palamidas",
-    "Full Stack Engineer Athens",
+    "Δημήτρης Παλαμίδας",
+    "AI Engineer Athens",
     "AI Engineer Greece",
-    "freelance Next.js developer",
-    "AI voice agent",
+    "Full Stack Engineer Athens",
+    "AI agents",
+    "AI voice assistant",
     "RAG engineer",
-    "e-commerce Greece",
+    "Document AI",
+    "Python FastAPI developer",
+    "Next.js developer Greece",
+    "Model Context Protocol",
     "Viva Wallet developer",
     "AADE myDATA",
     "ΕΡΓΑΝΗ software",
-    "hire freelance developer Greece",
-    "document AI",
   ],
   authors: [{ name: PERSON_NAME, url: SITE_ORIGIN }],
   creator: PERSON_NAME,
@@ -48,9 +53,9 @@ export const metadata: Metadata = {
   },
   metadataBase: new URL(SITE_ORIGIN),
   openGraph: {
-    title: `${PERSON_NAME} | ${PERSON_JOB_TITLE}`,
+    title: defaultTitle,
     description:
-      "Production AI, web products, and business software. Athens-based, booking freelance work.",
+      "AI agents, voice AI assistants, RAG, document AI, and full-stack web products. Based in Athens, Greece.",
     url: SITE_ORIGIN,
     siteName: `${PERSON_NAME} Portfolio`,
     locale: "en_US",
@@ -58,9 +63,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${PERSON_NAME} | ${PERSON_JOB_TITLE}`,
+    title: defaultTitle,
     description:
-      "Full-time at CloudFin and freelance for clients. AI, Next.js, and Greek business software.",
+      "Production AI systems, AI agents, voice assistants, and full-stack web apps in Athens, Greece.",
   },
   robots: {
     googleBot: {

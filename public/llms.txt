@@ -1,34 +1,33 @@
-# Dimitris Palamidas
+# Dimitris Palamidas (Δημήτρης Παλαμίδας)
 
-> Full Stack & AI Engineer based in Athens, Greece. Full-time at CloudFin, building production AI systems (document AI, LLM evidence assessment, agents). Freelance for founders and small businesses: web products, e-commerce, booking systems, voice AI agents and business tools, built end to end.
+> Full Stack & AI Engineer based in Athens, Greece. Full-time at CloudFin, building production AI systems (document AI, LLM evidence assessment, agents). Also builds end-to-end web products, AI agents, realtime voice AI assistants (Twilio & OpenAI Realtime), RAG systems, e-commerce, booking platforms, and business tools.
 
-Greek: Μηχανικός Τεχνητής Νοημοσύνης και Full Stack Developer στην Αθήνα. Στη CloudFin φτιάχνω συστήματα AI για το ελληνικό δημόσιο. Ως freelancer αναλαμβάνω AI agents, φωνητικούς AI βοηθούς, αυτοματισμούς, e-shops, συστήματα κρατήσεων και εργαλεία για επιχειρήσεις.
+Greek: Δημήτρης Παλαμίδας — Μηχανικός Τεχνητής Νοημοσύνης (AI Engineer) και Full Stack Developer στην Αθήνα. Στη CloudFin χτίζω συστήματα AI για το ελληνικό δημόσιο. Παράλληλα αναπτύσσω AI agents, φωνητικούς AI βοηθούς, αυτοματισμούς επιχειρήσεων, e-shops, συστήματα κρατήσεων και web εφαρμογές.
 
 Site languages: English ([home](https://www.dimitrispalamidas.com/)) and Greek ([Ελληνικά](https://www.dimitrispalamidas.com/el)).
 
-## What I take on (freelance)
+## Capabilities & Products
 
-- Websites and brand sites, including local SEO and bilingual EL/EN builds
-- E-commerce and online payments in Greece (Viva Wallet, Stripe)
-- Booking and rental platforms
-- Internal business tools: quotes, invoices, costing, PDF export, role-based multi-organization apps
-- AI features inside products: chat assistants, RAG over a company's own data, voice agents (Twilio + OpenAI Realtime)
+- AI agents & automations: tool-calling agents, Pydantic AI, MCP, RAG over a company's own data (PostgreSQL / Supabase)
+- Voice AI assistants: inbound phone call centers with Twilio, OpenAI Realtime voice, RAG knowledge base, and live transfer to a human (see CallAgent)
 - Document AI: LLM extraction and assessment with human review in the loop
+- Full-stack web applications, SaaS, and internal business tools: quotes, invoices, costing, PDF/Excel export, role-based multi-organization apps
+- E-commerce, booking platforms, and bilingual EL/EN websites with Greek payment providers (Viva Wallet, Stripe)
 
-Stack: Next.js, React, TypeScript, Python, FastAPI, Supabase / PostgreSQL, Azure OpenAI, Google Vertex AI, MCP.
+Stack: Python, FastAPI, TypeScript, Next.js, React, PostgreSQL / Supabase, OpenAI, Claude, Azure OpenAI, Google Vertex AI, MCP, Twilio.
 
 ## Selected work
 
 - [CloudFin: production AI for the Greek public sector](https://www.dimitrispalamidas.com/work/cloudfin): document AI with human verification, and LLM assessment of uploaded evidence
-- [CallAgent](https://www.dimitrispalamidas.com/work/callagent): multi-org AI call center, inbound Twilio, OpenAI Realtime voice, RAG knowledge base, transfer to a human
-- [Qbonet Copilot](https://www.dimitrispalamidas.com/work/qbonet-copilot): B2B construction costing SaaS, budgets, ratebooks, organizations and permissions
+- [CallAgent](https://www.dimitrispalamidas.com/work/callagent) ([Ελληνικά](https://www.dimitrispalamidas.com/el/work/callagent)): multi-org AI voice assistant & call center — inbound Twilio, OpenAI Realtime voice, RAG knowledge base, transfer to a human
+- [Qbonet Copilot](https://www.dimitrispalamidas.com/work/qbonet-copilot): B2B construction costing SaaS, budgets, ratebooks, organizations, permissions, and RAG assistant
 - [GoTheLocalWay](https://www.dimitrispalamidas.com/work/gothelocalway): booking platform for local experiences with an AI chat assistant
 - [Messinian Stays](https://www.dimitrispalamidas.com/work/messinian-stays): short-term rental site and direct booking, Viva Wallet, calendars, EL/EN
-- [Λάζος - Λιθοδομικές Εργασίες](https://www.dimitrispalamidas.com/work/lazos): quotes, invoices and customers for a masonry business
+- [Λάζος - Λιθοδομικές Εργασίες](https://www.dimitrispalamidas.com/work/lazos) ([Ελληνικά](https://www.dimitrispalamidas.com/el/work/lazos)): quotes, invoices and customers for a masonry business
 - [Enjoy Sleep](https://www.dimitrispalamidas.com/work/enjoy-sleep): brand site and catalog for a mattress shop in Athens
 - [Tinkerbell](https://www.dimitrispalamidas.com/work/tinkerbell): children's clothing e-shop, payments, shipping, admin
 - [ΚΟΚ Θεωρία](https://www.dimitrispalamidas.com/work/kok-theoria): Greek driving-theory PWA with mock exams and ranking
-- [All work](https://www.dimitrispalamidas.com/work) · [Freelance projects](https://www.dimitrispalamidas.com/work/personal)
+- [All work](https://www.dimitrispalamidas.com/work) · [Selected products](https://www.dimitrispalamidas.com/work/personal)
 
 ## Contact
 
@@ -37,4 +36,4 @@ Stack: Next.js, React, TypeScript, Python, FastAPI, Supabase / PostgreSQL, Azure
 - Book 30 minutes: https://cal.com/dimitris-palamidas/30-min
 - LinkedIn: https://linkedin.com/in/dimitris-palamidas
 - GitHub: https://github.com/dimitrispalamidas
-- Location: Athens, Greece. Works with clients in Greece and remotely.
+- Location: Athens, Greece (works in Greece and remotely).
