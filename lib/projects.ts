@@ -46,57 +46,69 @@ export type Project = {
 export const projects: Project[] = [
   {
     slug: "cloudfin",
-    title: "CloudFin: public-sector production",
+    title: "CloudFin: Enterprise & Public-Sector AI",
     description: {
-      en: "Full-time at CloudFin (AUSTRIACARD). Four production systems for the Greek public sector. Three are document HITL (tax, courts, land registry). One is public-sector evidence evaluation.",
-      el: "Full-time στη CloudFin (AUSTRIACARD). Τέσσερα συστήματα σε production για το ελληνικό δημόσιο. Τα τρία είναι επεξεργασία εγγράφων με τον άνθρωπο στη ροή (φορολογία, δικαστήρια, κτηματολόγιο). Το τέταρτο, αξιολόγηση τεκμηρίων για δημόσιους φορείς.",
+      en: "Full-time AI Engineer at CloudFin (AUSTRIACARD). Production LLM platforms, multi-model document pipelines, identity verification (KYC), and real-time AI voice support across public-sector and enterprise workflows.",
+      el: "Full-time AI Engineer στη CloudFin (AUSTRIACARD). Παραγωγικές πλατφόρμες LLM, pipelines εγγράφων, επαλήθευση ταυτότητας (KYC) και φωνητικοί AI agents υποστήριξης για το δημόσιο και για enterprise συστήματα.",
     },
     problem: {
-      en: "Scans and uploads do not become usable data by themselves. Tax documents need a human to settle two LLM extracts. Court and land-registry folders need double keying and a third reviewer. Public bodies need to know if a file is actually valid proof for a target.",
-      el: "Ένα σκαναρισμένο έγγραφο δεν γίνεται από μόνο του αξιοποιήσιμο δεδομένο. Στα φορολογικά χρειάζεται άνθρωπος για να κρίνει ανάμεσα σε δύο εξαγωγές LLM. Στους φακέλους δικαστηρίων και κτηματολογίου χρειάζεται διπλή καταχώρηση και τρίτος ελεγκτής. Οι δημόσιοι φορείς πρέπει να ξέρουν αν ένα αρχείο τεκμηριώνει όντως αυτό που δηλώνει.",
+      en: "Public-sector and enterprise workflows run on messy uploads, scanned legal folders, identity documents, and high-volume support queues. Prototypes break on edge cases: unreadable files, uncertain OCR, strict institutional rules, and answers without schema or retrieval guards.",
+      el: "Οι ροές στο δημόσιο και σε μεγάλους οργανισμούς βασίζονται σε ετερογενή αρχεία, σαρωμένους νομικούς φακέλους, έγγραφα ταυτοποίησης και γραμμές υποστήριξης μεγάλου όγκου. Τα απλά prototypes σπάνε στις οριακές περιπτώσεις: κατεστραμμένα αρχεία, αβέβαιο OCR, αυστηροί θεσμικοί κανόνες και απαντήσεις χωρίς έλεγχο εγκυρότητας.",
     },
     outcome: {
-      en: "All four are in production, used by operators or public-sector systems.",
-      el: "Και τα τέσσερα βρίσκονται σε production και τα χρησιμοποιούν χειριστές ή συστήματα του δημοσίου.",
+      en: "Three AI systems running in production (KPI evidence evaluation & AI Coach, legal document pipeline & MCP assistant, passport KYC verification) plus a multi-app AI voice support desk in active development, all backed by automated evaluation suites.",
+      el: "Τρία συστήματα AI σε παραγωγική λειτουργία (αξιολόγηση τεκμηρίων & AI Coach, pipeline δικαστικών εγγράφων & MCP assistant, ταυτοποίηση διαβατηρίων KYC) και μία πλατφόρμα φωνητικής υποστήριξης AI σε ενεργή ανάπτυξη, όλα με αυτοματοποιημένα evaluation suites.",
     },
     programs: [
       {
-        name: { en: "Tax-document verification", el: "Επαλήθευση φορολογικών εγγράφων" },
-        role: { en: "I own delivery", el: "Υπεύθυνος παράδοσης" },
+        name: {
+          en: "Public-sector KPI assessment & AI Coach",
+          el: "Αξιολόγηση τεκμηρίων στοχοθεσίας & AI Coach",
+        },
+        role: { en: "Lead engineer · In production", el: "Lead engineer · Σε production" },
         body: {
-          en: "Human verification after dual-LLM extraction on tax documents. Operators compare the two engines side-by-side, write the verified record, and run HOLD / supervisor / PM returns. Two engineers on the work. Day-to-day delivery is mine.",
-          el: "Ανθρώπινος έλεγχος σε φορολογικά έγγραφα, μετά από εξαγωγή με δύο LLM. Ο χειριστής βλέπει τις δύο μηχανές δίπλα δίπλα, καταγράφει την επαληθευμένη εγγραφή και χειρίζεται τις ροές HOLD, supervisor και επιστροφής στον PM. Δουλεύουμε δύο μηχανικοί· την καθημερινή παράδοση την έχω εγώ.",
+          en: "LLM platform on Azure OpenAI (Responses API) that evaluates whether uploaded files (PDF, Word, Excel, email) are valid, signed evidence for declared public-sector milestones and KPIs, enforced with strict Zod schemas, digital signature and QR checks, and async Azure Service Bus workers. Includes a multi-turn streaming AI Coach grounded in each organization's goal tree, with Word/Excel exports and golden evaluation suites.",
+          el: "Πλατφόρμα σε Azure OpenAI (Responses API) που αξιολογεί αν τα ανεβασμένα αρχεία (PDF, Word, Excel, email) στέκουν ως έγκυρα και υπογεγραμμένα τεκμήρια για δηλωμένα ορόσημα και δείκτες στοχοθεσίας του δημοσίου, με αυστηρά Zod schemas, έλεγχο ψηφιακής υπογραφής/QR και async workers σε Azure Service Bus. Περιλαμβάνει διαδραστικό streaming AI Coach πάνω στο δέντρο στόχων κάθε φορέα, εξαγωγές σε Word/Excel και golden evaluation suites.",
         },
       },
       {
-        name: { en: "Public-sector evidence assessment", el: "Αξιολόγηση τεκμηρίων για δημόσιο φορέα" },
-        role: { en: "I own delivery", el: "Υπεύθυνος παράδοσης" },
+        name: {
+          en: "Legal document LLM pipeline & MCP assistant",
+          el: "LLM pipeline δικαστικών εγγράφων & MCP assistant",
+        },
+        role: { en: "Core contributor · In production", el: "Core contributor · Σε production" },
         body: {
-          en: "Public-sector evidence platform, not digitization. Azure OpenAI judges whether uploaded files are suitable proof for a declared target or indicator (readable, signed, actually proving it), not whether the target was met. Batch assessment plus an API into a national target-setting system. Two engineers on the work. Day-to-day delivery is mine.",
-          el: "Πλατφόρμα τεκμηρίωσης για δημόσιο φορέα, όχι ψηφιοποίηση. Το Azure OpenAI κρίνει αν ένα αρχείο στέκει ως τεκμήριο για τον στόχο ή τον δείκτη που δηλώθηκε: αν διαβάζεται, αν φέρει υπογραφή, αν αποδεικνύει αυτό που λέει. Δεν κρίνει αν ο στόχος επιτεύχθηκε. Μαζική αξιολόγηση και API προς εθνικό σύστημα στοχοθεσίας. Δουλεύουμε δύο μηχανικοί· την καθημερινή παράδοση την έχω εγώ.",
+          en: "High-volume legal document pipeline (FastAPI, Celery, Redis) running batch extraction on Google Vertex AI (Gemini), automated validation rules per document type, and escalation routing to human review. Paired with a streaming admin assistant built on Pydantic AI and Model Context Protocol (MCP) for live read-only SQL analytics, inline table previews, and Excel exports.",
+          el: "Pipeline μεγάλου όγκου δικαστικών εγγράφων (FastAPI, Celery, Redis) με μαζική εξαγωγή πεδίων σε Google Vertex AI (Gemini), αυτοματοποιημένους κανόνες ελέγχου ανά είδος εγγράφου και δρομολόγηση αποκλίσεων σε ανθρώπινο έλεγχο. Συνοδεύεται από streaming AI assistant στο admin dashboard (Pydantic AI και MCP) για ζωντανά read-only ερωτήματα στη βάση, προεπισκόπηση πινάκων και εξαγωγή σε Excel.",
         },
       },
       {
-        name: { en: "Court-records digitization", el: "Ψηφιοποίηση δικαστικών φακέλων" },
-        role: { en: "Core contributor", el: "Core contributor" },
+        name: {
+          en: "Identity & passport KYC verification",
+          el: "Επαλήθευση ταυτότητας & διαβατηρίων (KYC)",
+        },
+        role: { en: "Contributor · In production", el: "Contributor · Σε production" },
         body: {
-          en: "Court-folder digitization: two operators independently key the same scans; a third-eye reviewer resolves disagreements. Admin dashboard for progress and workload. Separate LLM pipeline (Gemini / Vertex) writes extraction for operators to review.",
-          el: "Ψηφιοποίηση δικαστικών φακέλων: δύο χειριστές καταχωρούν ανεξάρτητα τα ίδια έγγραφα και ένας τρίτος ελεγκτής λύνει τις διαφωνίες. Admin dashboard για την πρόοδο και τον φόρτο εργασίας. Ξεχωριστό pipeline με LLM (Gemini / Vertex) ετοιμάζει την εξαγωγή που ελέγχει ο χειριστής.",
+          en: "Multi-tenant identity verification service (FastAPI, Azure Document Intelligence, Vertex Gemini, ONNX computer vision) for Greek passports and ID cards under ICAO MRZ and EU PRADO rules. Worked on the passport verification pipeline: upright auto-rotation, CLAHE portrait and sharpness preprocessing before OCR, split MRZ recovery, review-queue routing on uncertain reads, and a 75-document passport evaluation suite in pre-merge CI.",
+          el: "Multi-tenant υπηρεσία ταυτοποίησης εγγράφων KYC (FastAPI, Azure Document Intelligence, Vertex Gemini, ONNX computer vision) για ελληνικά διαβατήρια και ταυτότητες με κανόνες ICAO MRZ και EU PRADO. Δούλεψα πάνω στο pipeline διαβατηρίων: προεπεξεργασία εικόνας πριν το OCR (αυτόματη περιστροφή, CLAHE, έλεγχος ευκρίνειας), ανασύνθεση κομμένων γραμμών MRZ, δρομολόγηση αμφίβολων αναγνώσεων σε ανθρώπινο έλεγχο και evaluation suite 75 πραγματικών εγγράφων στο pre-merge CI.",
         },
       },
       {
-        name: { en: "Land-registry digitization", el: "Ψηφιοποίηση κτηματολογικών φακέλων" },
-        role: { en: "Core contributor", el: "Core contributor" },
+        name: {
+          en: "Multi-app AI voice support & service desk",
+          el: "Φωνητικός AI agent υποστήριξης & service desk",
+        },
+        role: { en: "In active development", el: "Σε εξέλιξη" },
         body: {
-          en: "Land-registry digitization, same HITL pattern as the court-records program: LLM extraction copied onto the operator record, difference navigation between versions, export workflows.",
-          el: "Ψηφιοποίηση κτηματολογίου, με την ίδια λογική ανθρώπινου ελέγχου όπως στους δικαστικούς φακέλους: η εξαγωγή του LLM περνάει στην εγγραφή του χειριστή, πλοήγηση στις διαφορές μεταξύ εκδόσεων και ροές εξαγωγής δεδομένων.",
+          en: "1st-level AI voice support and ITIL service desk platform (Python, FastAPI, WebSockets, Twilio) streaming live Greek calls over Azure Voice Live and Vertex Gemini Live, with guarded read-only app diagnostics and automated ticket triage. Onboarding applications from Word and PowerPoint manuals, with Greek spoken-query normalization, knowledge-base retrieval, and a 107-case retrieval eval suite.",
+          el: "Πλατφόρμα φωνητικής υποστήριξης 1ου επιπέδου και ITIL service desk (Python, FastAPI, WebSockets, Twilio) με ζωντανή ελληνική συνομιλία μέσω Azure Voice Live και Vertex Gemini Live, ασφαλή read-only διαγνωστικά ανά εφαρμογή και αυτόματη κατηγοριοποίηση tickets. Ενσωματώνει εγχειρίδια Word και PowerPoint σε βάση γνώσης, κανονικοποίηση προφορικών ελληνικών όρων και evaluation suite 107 σεναρίων ανάκτησης.",
         },
       },
     ],
     categories: ["ai", "business"],
     tags: {
-      en: ["Tax documents", "Evidence assessment", "Court records", "Land registry", "IDP"],
-      el: ["Φορολογικά έγγραφα", "Αξιολόγηση τεκμηρίων", "Δικαστικοί φάκελοι", "Κτηματολογικά έγγραφα", "IDP"],
+      en: ["Azure OpenAI", "Vertex AI", "Document AI", "KYC", "Voice AI", "MCP"],
+      el: ["Azure OpenAI", "Vertex AI", "Document AI", "KYC", "Voice AI", "MCP"],
     },
     status: "production",
     role: "contributor",
@@ -367,7 +379,7 @@ export function getProjectBySlug(slug: string): Project | undefined {
 }
 
 /** Case studies that also have a Greek page at /el/work/[slug]. */
-export const GREEK_CASE_STUDY_SLUGS: string[] = ["callagent", "lazos"]
+export const GREEK_CASE_STUDY_SLUGS: string[] = ["cloudfin", "callagent", "lazos"]
 
 export function gridProjects(): Project[] {
   return projects.filter((project) => project.inGrid !== false)

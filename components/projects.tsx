@@ -6,7 +6,7 @@ import { motion } from "framer-motion"
 import { useLanguage } from "./language-provider"
 
 export function Projects() {
-  const { t, language } = useLanguage()
+  const { t, language, basePath } = useLanguage()
 
   return (
     <section id="projects" className="py-20 bg-white dark:bg-gray-950">
@@ -25,7 +25,7 @@ export function Projects() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
           <Link
-            href="/work/cloudfin"
+            href={`${basePath}/work/cloudfin`}
             className="group flex flex-col bg-white dark:bg-gray-800 rounded-lg overflow-hidden shadow-sm border border-gray-100 dark:border-gray-700 hover:shadow-md transition-shadow"
           >
             <div className="relative h-56 bg-gray-100 dark:bg-gray-900 overflow-hidden">
@@ -44,8 +44,8 @@ export function Projects() {
               <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">CloudFin</h3>
               <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed mb-4">
                 {language === "en"
-                  ? "AI for the Greek public sector: LLM document verification with human review, and evidence assessment."
-                  : "AI για το ελληνικό δημόσιο: επαλήθευση εγγράφων με LLM και ανθρώπινο έλεγχο, και αξιολόγηση τεκμηρίων."}
+                  ? "Enterprise & public-sector AI: KPI evidence assessment & AI Coach, legal document LLM pipelines, passport KYC verification, and live AI voice support."
+                  : "Enterprise & public-sector AI: αξιολόγηση τεκμηρίων & AI Coach, LLM pipelines νομικών εγγράφων, ταυτοποίηση KYC και φωνητική υποστήριξη AI."}
               </p>
               <span className="mt-auto text-lg font-medium text-gray-900 dark:text-white group-hover:underline">
                 {language === "en" ? "View CloudFin work →" : "Δες τη δουλειά στη CloudFin →"}
