@@ -6,6 +6,8 @@ export const PERSON_EMAIL = "palamidas.dim@gmail.com"
 export const PERSON_PHONE = "+306978916927"
 export const LINKEDIN_URL = "https://linkedin.com/in/dimitris-palamidas"
 export const GITHUB_URL = "https://github.com/dimitrispalamidas"
+export const UPWORK_URL =
+  "https://www.upwork.com/freelancers/~0149c108687a18938e"
 export const CAL_URL = "https://cal.com/dimitris-palamidas/30-min"
 
 export const PERSON_ID = `${SITE_ORIGIN}/#person`
