@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button"
 import { useLanguage } from "./language-provider"
 
 export function Resume() {
-  const { t, language } = useLanguage()
+  const { t, language, basePath } = useLanguage()
 
   const experiences = [
     {
@@ -16,9 +16,9 @@ export function Resume() {
       period: language === "en" ? "12/2025 - Present" : "12/2025 - Σήμερα",
       description:
         language === "en"
-          ? "I own the tax-document verification and public-sector evidence-assessment systems in production. I also contribute on court-records and land-registry digitization."
-          : "Είμαι υπεύθυνος για τα συστήματα επαλήθευσης φορολογικών εγγράφων και αξιολόγησης τεκμηρίων για δημόσιο φορέα, που τρέχουν σε production. Παράλληλα συνεισφέρω στην ψηφιοποίηση δικαστικών και κτηματολογικών φακέλων.",
-      href: "/work/cloudfin",
+          ? "Lead engineer on a public-sector KPI evidence evaluation & AI Coach platform (Azure OpenAI). Core contributor on a Vertex AI legal document pipeline with an MCP SQL assistant, Greek passport KYC verification, and a real-time AI voice support desk."
+          : "Lead engineer σε πλατφόρμα αξιολόγησης τεκμηρίων και AI Coach για το δημόσιο (Azure OpenAI). Βασικός contributor σε LLM pipeline δικαστικών εγγράφων με MCP assistant (Vertex AI), σε σύστημα KYC διαβατηρίων και σε πλατφόρμα φωνητικής υποστήριξης AI.",
+      href: `${basePath}/work/cloudfin`,
     },
     {
       title: "Front End Developer",

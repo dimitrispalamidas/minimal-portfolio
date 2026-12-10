@@ -13,11 +13,11 @@ Site languages: English ([home](https://www.dimitrispalamidas.com/)) and Greek (
 - Full-stack web applications, SaaS, and internal business tools: quotes, invoices, costing, PDF/Excel export, role-based multi-organization apps
 - E-commerce, booking platforms, and bilingual EL/EN websites with Greek payment providers (Viva Wallet, Stripe)
 
-Stack: Python, FastAPI, TypeScript, Next.js, React, PostgreSQL / Supabase, OpenAI, Claude, Azure OpenAI, Google Vertex AI, MCP, Twilio.
+Stack: Python, FastAPI, TypeScript, Next.js, React, PostgreSQL / Supabase, OpenAI, Azure OpenAI, Google Vertex AI, MCP, Twilio.
 
 ## Selected work
 
-- [CloudFin: production AI for the Greek public sector](https://www.dimitrispalamidas.com/work/cloudfin): document AI with human verification, and LLM assessment of uploaded evidence
+- [CloudFin: Enterprise & Public-Sector AI](https://www.dimitrispalamidas.com/work/cloudfin) ([Ελληνικά](https://www.dimitrispalamidas.com/el/work/cloudfin)): KPI evidence assessment & AI Coach (Azure OpenAI), legal document LLM pipeline & MCP assistant (Vertex AI), passport KYC verification, and real-time AI voice support desk
 - [CallAgent](https://www.dimitrispalamidas.com/work/callagent) ([Ελληνικά](https://www.dimitrispalamidas.com/el/work/callagent)): multi-org AI call center: inbound Twilio, OpenAI Realtime, RAG knowledge base, transfer to a human
 - [Qbonet Copilot](https://www.dimitrispalamidas.com/work/qbonet-copilot): B2B construction costing SaaS, budgets, ratebooks, organizations, permissions, and RAG assistant
 - [GoTheLocalWay](https://www.dimitrispalamidas.com/work/gothelocalway): booking platform for local experiences with an AI chat assistant
