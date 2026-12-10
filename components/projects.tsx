@@ -82,8 +82,8 @@ export function Projects() {
               </h3>
               <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed mb-4">
                 {language === "en"
-                  ? "End-to-end web apps and AI products — including CallAgent (inbound AI voice assistant with Twilio, OpenAI Realtime & RAG), B2B SaaS, booking platforms, and e-commerce."
-                  : "Ολοκληρωμένα web apps και AI προϊόντα — όπως το CallAgent (τηλεφωνικός AI βοηθός με Twilio, OpenAI Realtime & RAG), B2B SaaS, συστήματα κρατήσεων και e-shops."}
+                  ? "End-to-end web apps and AI products — B2B SaaS, AI agents, booking platforms, e-commerce, and business tools."
+                  : "Ολοκληρωμένα web apps και AI προϊόντα — B2B SaaS, AI agents, συστήματα κρατήσεων, e-shops και εργαλεία επιχειρήσεων."}
               </p>
               <span className="mt-auto text-lg font-medium text-gray-900 dark:text-white group-hover:underline">
                 {language === "en" ? "View products →" : "Δες τα προϊόντα →"}

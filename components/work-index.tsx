@@ -70,8 +70,8 @@ export function WorkIndex({ lane = "all" }: { lane?: "all" | "personal" }) {
           <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
             {personalOnly
               ? language === "en"
-                ? "AI agents, voice assistants, SaaS, booking platforms, e-commerce, and business tools."
-                : "AI agents, φωνητικοί βοηθοί, SaaS, συστήματα κρατήσεων, e-shops και εργαλεία επιχειρήσεων."
+                ? "AI products, B2B SaaS, booking platforms, e-commerce, and business tools."
+                : "AI προϊόντα, B2B SaaS, συστήματα κρατήσεων, e-shops και εργαλεία επιχειρήσεων."
               : language === "en"
                 ? "CloudFin is my full-time role. Below it are independent and client products."
                 : "Η CloudFin είναι ο full-time ρόλος μου. Παρακάτω βρίσκονται ανεξάρτητα και client προϊόντα."}

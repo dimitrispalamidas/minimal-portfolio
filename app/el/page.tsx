@@ -13,7 +13,7 @@ import { SITE_ORIGIN } from "@/lib/site"
 
 const title = "Δημήτρης Παλαμίδας | AI Engineer & Full Stack Portfolio — Αθήνα"
 const description =
-  "Δημήτρης Παλαμίδας — Μηχανικός Τεχνητής Νοημοσύνης (AI Engineer) και Full Stack Developer στην Αθήνα. AI agents, φωνητικοί βοηθοί AI (Twilio & OpenAI Realtime), RAG, Document AI, αυτοματισμοί επιχειρήσεων, e-shops και web εφαρμογές σε Python, FastAPI και Next.js."
+  "Δημήτρης Παλαμίδας — Μηχανικός Τεχνητής Νοημοσύνης (AI Engineer) και Full Stack Developer στην Αθήνα. Συστήματα LLM, AI agents, RAG, Document AI, αυτοματισμοί επιχειρήσεων, e-shops και web εφαρμογές σε Python, FastAPI και Next.js."
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -23,8 +23,7 @@ export const metadata: Metadata = {
     "AI Engineer Αθήνα",
     "Μηχανικός Τεχνητής Νοημοσύνης",
     "AI agents Ελλάδα",
-    "φωνητικός AI βοηθός",
-    "τηλεφωνικός βοηθός AI",
+    "RAG συστήματα",
     "αυτοματισμοί AI για επιχειρήσεις",
     "κατασκευή web app",
     "κατασκευή e-shop",
