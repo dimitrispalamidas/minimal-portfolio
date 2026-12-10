@@ -39,7 +39,7 @@ export function CaseStudy({ project }: { project: Project }) {
           <div className="relative mt-10 bg-gray-50 dark:bg-gray-900 h-72 md:h-[420px] rounded-lg overflow-hidden border border-gray-100 dark:border-gray-800">
             <ProjectCover
               project={project}
-              alt={`${project.title} — ${project.description.en}`}
+              alt={`${project.title}: ${project.description.en}`}
               sizes="(max-width: 768px) 100vw, 896px"
               priority
             />

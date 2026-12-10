@@ -106,7 +106,7 @@ export function homeJsonLd(locale: Locale = "en") {
       {
         "@type": "ProfessionalService",
         "@id": SERVICE_ID,
-        name: `${PERSON_NAME} — AI & Full Stack Product Engineering`,
+        name: `${PERSON_NAME}: Freelance AI & Full Stack Product Engineering`,
         url: SITE_ORIGIN,
         image: personImage,
         founder: { "@id": PERSON_ID },
@@ -152,7 +152,7 @@ export function workIndexJsonLd(path: WorkIndexPath = "/work") {
   return {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: path === "/work/personal" ? "Selected Products — Dimitris Palamidas" : "Selected work — Dimitris Palamidas",
+    name: path === "/work/personal" ? "Freelance Projects | Dimitris Palamidas" : "Selected work | Dimitris Palamidas",
     url: `${SITE_ORIGIN}${path}`,
     isPartOf: { "@id": WEBSITE_ID },
     about: { "@id": PERSON_ID },

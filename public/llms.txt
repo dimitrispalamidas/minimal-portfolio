@@ -1,15 +1,14 @@
 # Dimitris Palamidas (Δημήτρης Παλαμίδας)
 
-> Full Stack & AI Engineer based in Athens, Greece. Full-time at CloudFin, building production AI systems (document AI, LLM evidence assessment, agents). Also builds end-to-end web products, AI agents, RAG systems, B2B SaaS, e-commerce, booking platforms, and business tools.
+> Full Stack & AI Engineer based in Athens, Greece. Full-time at CloudFin, building production AI systems (document AI, LLM evidence assessment, agents). Available for freelance work in Greece and remotely. Also builds end-to-end web products, AI agents, RAG systems, B2B SaaS, e-commerce, booking platforms, and business tools.
 
-Greek: Δημήτρης Παλαμίδας — Μηχανικός Τεχνητής Νοημοσύνης (AI Engineer) και Full Stack Developer στην Αθήνα. Στη CloudFin χτίζω συστήματα AI για το ελληνικό δημόσιο. Παράλληλα αναπτύσσω συστήματα LLM, AI agents, RAG, αυτοματισμούς επιχειρήσεων, e-shops, συστήματα κρατήσεων και web εφαρμογές.
+Greek: Δημήτρης Παλαμίδας, Μηχανικός Τεχνητής Νοημοσύνης (AI Engineer) και Full Stack Developer στην Αθήνα. Στη CloudFin χτίζω συστήματα AI για το ελληνικό δημόσιο. Παράλληλα αναπτύσσω συστήματα LLM, AI agents, RAG, αυτοματισμούς επιχειρήσεων, e-shops, συστήματα κρατήσεων και web εφαρμογές.
 
 Site languages: English ([home](https://www.dimitrispalamidas.com/)) and Greek ([Ελληνικά](https://www.dimitrispalamidas.com/el)).
 
 ## Capabilities & Products
 
 - AI agents & automations: tool-calling agents, Pydantic AI, MCP, RAG over a company's own data (PostgreSQL / Supabase)
-- Voice AI assistants: inbound phone call centers with Twilio, OpenAI Realtime voice, RAG knowledge base, and live transfer to a human (see CallAgent)
 - Document AI: LLM extraction and assessment with human review in the loop
 - Full-stack web applications, SaaS, and internal business tools: quotes, invoices, costing, PDF/Excel export, role-based multi-organization apps
 - E-commerce, booking platforms, and bilingual EL/EN websites with Greek payment providers (Viva Wallet, Stripe)
@@ -19,7 +18,7 @@ Stack: Python, FastAPI, TypeScript, Next.js, React, PostgreSQL / Supabase, OpenA
 ## Selected work
 
 - [CloudFin: production AI for the Greek public sector](https://www.dimitrispalamidas.com/work/cloudfin): document AI with human verification, and LLM assessment of uploaded evidence
-- [CallAgent](https://www.dimitrispalamidas.com/work/callagent) ([Ελληνικά](https://www.dimitrispalamidas.com/el/work/callagent)): multi-org AI voice assistant & call center — inbound Twilio, OpenAI Realtime voice, RAG knowledge base, transfer to a human
+- [CallAgent](https://www.dimitrispalamidas.com/work/callagent) ([Ελληνικά](https://www.dimitrispalamidas.com/el/work/callagent)): multi-org AI call center: inbound Twilio, OpenAI Realtime, RAG knowledge base, transfer to a human
 - [Qbonet Copilot](https://www.dimitrispalamidas.com/work/qbonet-copilot): B2B construction costing SaaS, budgets, ratebooks, organizations, permissions, and RAG assistant
 - [GoTheLocalWay](https://www.dimitrispalamidas.com/work/gothelocalway): booking platform for local experiences with an AI chat assistant
 - [Messinian Stays](https://www.dimitrispalamidas.com/work/messinian-stays): short-term rental site and direct booking, Viva Wallet, calendars, EL/EN

@@ -59,9 +59,7 @@ export function WorkIndex({ lane = "all" }: { lane?: "all" | "personal" }) {
         >
           <h1 className="text-3xl font-bold text-gray-900 dark:text-white mb-4">
             {personalOnly
-              ? language === "en"
-                ? "Selected Products"
-                : "Επιλεγμένα Προϊόντα"
+              ? "Freelance"
               : language === "en"
                 ? "Work"
                 : "Έργα"}
@@ -70,11 +68,11 @@ export function WorkIndex({ lane = "all" }: { lane?: "all" | "personal" }) {
           <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
             {personalOnly
               ? language === "en"
-                ? "AI products, B2B SaaS, booking platforms, e-commerce, and business tools."
-                : "AI προϊόντα, B2B SaaS, συστήματα κρατήσεων, e-shops και εργαλεία επιχειρήσεων."
+                ? "Work I ship freelance."
+                : "Έργα που αναλαμβάνω freelance."
               : language === "en"
-                ? "CloudFin is my full-time role. Below it are independent and client products."
-                : "Η CloudFin είναι ο full-time ρόλος μου. Παρακάτω βρίσκονται ανεξάρτητα και client προϊόντα."}
+                ? "CloudFin is the day job. Everything else is freelance."
+                : "Η CloudFin είναι η κύρια δουλειά μου. Όλα τα υπόλοιπα είναι freelance."}
           </p>
         </motion.div>
 
@@ -96,7 +94,7 @@ export function WorkIndex({ lane = "all" }: { lane?: "all" | "personal" }) {
           {personalOnly ? null : (
             <div className="flex items-center gap-3 mb-8">
               <h2 className="text-2xl font-bold text-gray-900 dark:text-white">
-                {language === "en" ? "Selected Products" : "Επιλεγμένα Προϊόντα"}
+                Freelance
               </h2>
             </div>
           )}
