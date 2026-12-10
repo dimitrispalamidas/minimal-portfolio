@@ -82,8 +82,8 @@ export function Projects() {
               </h3>
               <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed mb-4">
                 {language === "en"
-                  ? "AI products and full-stack web apps for clients: RAG assistants, AI call-center agents, image-generation tools, B2B SaaS, and booking platforms."
-                  : "AI προϊόντα και ολοκληρωμένες web εφαρμογές για πελάτες: RAG assistants, AI agents για call center, εργαλεία παραγωγής εικόνας, B2B SaaS και συστήματα κρατήσεων."}
+                  ? "Web apps, AI products, and business software for clients: B2B SaaS, booking platforms, e-commerce, quoting and invoicing tools, and AI assistants."
+                  : "Web εφαρμογές, AI προϊόντα και εργαλεία επιχειρήσεων για πελάτες: B2B SaaS, συστήματα κρατήσεων, e-shops, προσφορές και τιμολόγια, και AI assistants."}
               </p>
               <span className="mt-auto text-lg font-medium text-gray-900 dark:text-white group-hover:underline">
                 {language === "en" ? "View freelance work →" : "Δες τη freelance δουλειά →"}
