@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     template: `%s | ${PERSON_NAME}`,
   },
   description:
-    "AI Engineer & Full Stack Developer in Athens, Greece. Building production LLM systems, AI agents, realtime voice assistants (Twilio & OpenAI), RAG, document AI, and end-to-end web applications with Python, FastAPI, and Next.js.",
+    "AI Engineer & Full Stack Developer in Athens, Greece. Building production LLM systems, AI agents, RAG, document AI, and end-to-end web applications with Python, FastAPI, and Next.js.",
   icons: {
     icon: "/logo-gray.png",
     shortcut: "/logo-gray.png",
@@ -33,7 +33,6 @@ export const metadata: Metadata = {
     "AI Engineer Greece",
     "Full Stack Engineer Athens",
     "AI agents",
-    "AI voice assistant",
     "RAG engineer",
     "Document AI",
     "Python FastAPI developer",
@@ -55,7 +54,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: defaultTitle,
     description:
-      "AI agents, voice AI assistants, RAG, document AI, and full-stack web products. Based in Athens, Greece.",
+      "Production LLM systems, AI agents, RAG, document AI, and full-stack web products. Based in Athens, Greece.",
     url: SITE_ORIGIN,
     siteName: `${PERSON_NAME} Portfolio`,
     locale: "en_US",
@@ -65,7 +64,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: defaultTitle,
     description:
-      "Production AI systems, AI agents, voice assistants, and full-stack web apps in Athens, Greece.",
+      "Production AI systems, AI agents, RAG, and full-stack web apps in Athens, Greece.",
   },
   robots: {
     googleBot: {

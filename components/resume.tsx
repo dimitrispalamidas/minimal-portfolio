@@ -35,8 +35,8 @@ export function Resume() {
       period: language === "en" ? "11/2023 - Present" : "11/2023 - Σήμερα",
       description:
         language === "en"
-          ? "End-to-end web applications, AI agents, voice assistants, e-commerce, booking platforms, and internal business tools."
-          : "Ανάπτυξη από την αρχή ως το τέλος σε web εφαρμογές, AI agents, φωνητικούς βοηθούς, e-shops, συστήματα κρατήσεων και εργαλεία επιχειρήσεων.",
+          ? "End-to-end web applications, AI products, B2B SaaS, e-commerce, booking platforms, and internal business tools."
+          : "Ανάπτυξη από την αρχή ως το τέλος σε web εφαρμογές, AI προϊόντα, B2B SaaS, e-shops, συστήματα κρατήσεων και εργαλεία επιχειρήσεων.",
     },
   ]
 

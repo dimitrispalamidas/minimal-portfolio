@@ -8,7 +8,7 @@ import { PERSON_JOB_TITLE, PERSON_NAME, SITE_ORIGIN } from "@/lib/site"
 
 const title = `Selected Products — ${PERSON_NAME}`
 const description =
-  "Selected products by Dimitris Palamidas: AI agents, voice assistants (CallAgent), B2B SaaS, booking platforms, e-commerce, and brand sites."
+  "Selected products by Dimitris Palamidas: AI systems, B2B SaaS, booking platforms, e-commerce, and business tools."
 
 export const metadata: Metadata = {
   title: "Selected Products",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title,
-    description: "AI agents, voice assistants, web apps, booking platforms, and e-commerce.",
+    description: "AI products, B2B SaaS, web apps, booking platforms, and e-commerce.",
     url: `${SITE_ORIGIN}/work/personal`,
     siteName: `${PERSON_NAME} Portfolio`,
     locale: "en_US",

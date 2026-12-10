@@ -17,7 +17,7 @@ const personImage = `${SITE_ORIGIN}/dimitrispalamidas.jpg`
 export type Locale = "en" | "el"
 
 const GREEK_DESCRIPTION =
-  "Μηχανικός Τεχνητής Νοημοσύνης (AI Engineer) και Full Stack Developer στην Αθήνα. Στη CloudFin χτίζω συστήματα AI για το ελληνικό δημόσιο. Παράλληλα αναπτύσσω AI agents, φωνητικούς βοηθούς AI (Twilio & OpenAI Realtime), αυτοματισμούς, e-shops, συστήματα κρατήσεων και εργαλεία για επιχειρήσεις στην Ελλάδα και απομακρυσμένα."
+  "Μηχανικός Τεχνητής Νοημοσύνης (AI Engineer) και Full Stack Developer στην Αθήνα. Στη CloudFin χτίζω συστήματα AI για το ελληνικό δημόσιο. Παράλληλα αναπτύσσω συστήματα LLM, AI agents, RAG, αυτοματισμούς, e-shops, συστήματα κρατήσεων και εργαλεία για επιχειρήσεις."
 
 export function personNode(locale: Locale = "en") {
   return {
@@ -33,7 +33,7 @@ export function personNode(locale: Locale = "en") {
     description:
       locale === "el"
         ? GREEK_DESCRIPTION
-        : "Full Stack & AI Engineer in Athens, Greece. At CloudFin I build AI for the Greek public sector: human verification after dual-LLM extraction, LLM evidence assessment, and document digitization. Alongside that, I build end-to-end web products, AI agents, realtime voice assistants, RAG workflows, and business software.",
+        : "Full Stack & AI Engineer in Athens, Greece. At CloudFin I build AI for the Greek public sector: human verification after dual-LLM extraction, LLM evidence assessment, and document digitization. Alongside that, I build end-to-end web products, AI agents, RAG workflows, B2B SaaS, and business software.",
     knowsLanguage: ["en", "el"],
     address: {
       "@type": "PostalAddress",

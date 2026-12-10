@@ -27,7 +27,7 @@ export default function OpenGraphImage() {
           <div style={{ fontSize: 72, lineHeight: 1.05, fontWeight: 700 }}>Dimitris Palamidas</div>
           <div style={{ fontSize: 36, color: "#d4d4d8" }}>Full Stack & AI Engineer</div>
           <div style={{ fontSize: 26, color: "#a1a1aa", maxWidth: 860 }}>
-            AI agents, voice assistants, RAG, document AI, and full-stack web products.
+            Production LLM systems, AI agents, RAG, document AI, and full-stack web products.
           </div>
         </div>
         <div style={{ display: "flex", fontSize: 22, color: "#a1a1aa" }}>dimitrispalamidas.com</div>
