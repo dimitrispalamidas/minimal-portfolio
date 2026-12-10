@@ -44,11 +44,11 @@ export function Projects() {
               <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">CloudFin</h3>
               <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed mb-4">
                 {language === "en"
-                  ? "AI for the Greek public sector: document verification, evidence assessment, court and land-registry digitization."
-                  : "AI για το ελληνικό δημόσιο: επαλήθευση εγγράφων, αξιολόγηση τεκμηρίων, ψηφιοποίηση δικαστικών και κτηματολογικών φακέλων."}
+                  ? "AI for the Greek public sector: LLM document verification with human review, and evidence assessment."
+                  : "AI για το ελληνικό δημόσιο: επαλήθευση εγγράφων με LLM και ανθρώπινο έλεγχο, και αξιολόγηση τεκμηρίων."}
               </p>
               <span className="mt-auto text-lg font-medium text-gray-900 dark:text-white group-hover:underline">
-                {language === "en" ? "View programs →" : "Δες τα προγράμματα →"}
+                {language === "en" ? "View CloudFin work →" : "Δες τη δουλειά στη CloudFin →"}
               </span>
             </div>
           </Link>
@@ -75,18 +75,18 @@ export function Projects() {
             </div>
             <div className="p-6 flex flex-col flex-1">
               <p className="text-xs font-medium uppercase tracking-wide text-gray-500 dark:text-gray-400 mb-2">
-                Freelance
+                {language === "en" ? "Own products & clients" : "Δικά μου προϊόντα & πελάτες"}
               </p>
               <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">
-                {language === "en" ? "Selected Products" : "Επιλεγμένα Προϊόντα"}
+                Freelance
               </h3>
               <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed mb-4">
                 {language === "en"
-                  ? "End-to-end web apps and AI products: B2B SaaS, AI agents, booking platforms, e-commerce, and business tools."
-                  : "Ολοκληρωμένα web apps και AI προϊόντα: B2B SaaS, AI agents, συστήματα κρατήσεων, e-shops και εργαλεία επιχειρήσεων."}
+                  ? "AI products and full-stack web apps for clients: RAG assistants, AI call-center agents, image-generation tools, B2B SaaS, and booking platforms."
+                  : "AI προϊόντα και ολοκληρωμένες web εφαρμογές για πελάτες: RAG assistants, AI agents για call center, εργαλεία παραγωγής εικόνας, B2B SaaS και συστήματα κρατήσεων."}
               </p>
               <span className="mt-auto text-lg font-medium text-gray-900 dark:text-white group-hover:underline">
-                {language === "en" ? "View products →" : "Δες τα προϊόντα →"}
+                {language === "en" ? "View freelance work →" : "Δες τη freelance δουλειά →"}
               </span>
             </div>
           </Link>

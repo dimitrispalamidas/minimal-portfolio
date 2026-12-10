@@ -48,8 +48,8 @@ export const projects: Project[] = [
     slug: "cloudfin",
     title: "CloudFin: public-sector production",
     description: {
-      en: "Full-time at CloudFin (AUSTRIACARD). Four production programs for the Greek public sector. Three are document HITL (tax, courts, land registry). One is public-sector evidence evaluation.",
-      el: "Full-time στη CloudFin (AUSTRIACARD). Τέσσερα προγράμματα σε production για το ελληνικό δημόσιο. Τα τρία είναι επεξεργασία εγγράφων με τον άνθρωπο στη ροή (φορολογία, δικαστήρια, κτηματολόγιο). Το τέταρτο, αξιολόγηση τεκμηρίων για δημόσιους φορείς.",
+      en: "Full-time at CloudFin (AUSTRIACARD). Four production systems for the Greek public sector. Three are document HITL (tax, courts, land registry). One is public-sector evidence evaluation.",
+      el: "Full-time στη CloudFin (AUSTRIACARD). Τέσσερα συστήματα σε production για το ελληνικό δημόσιο. Τα τρία είναι επεξεργασία εγγράφων με τον άνθρωπο στη ροή (φορολογία, δικαστήρια, κτηματολόγιο). Το τέταρτο, αξιολόγηση τεκμηρίων για δημόσιους φορείς.",
     },
     problem: {
       en: "Scans and uploads do not become usable data by themselves. Tax documents need a human to settle two LLM extracts. Court and land-registry folders need double keying and a third reviewer. Public bodies need to know if a file is actually valid proof for a target.",

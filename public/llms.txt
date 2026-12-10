@@ -26,7 +26,7 @@ Stack: Python, FastAPI, TypeScript, Next.js, React, PostgreSQL / Supabase, OpenA
 - [Enjoy Sleep](https://www.dimitrispalamidas.com/work/enjoy-sleep): brand site and catalog for a mattress shop in Athens
 - [Tinkerbell](https://www.dimitrispalamidas.com/work/tinkerbell): children's clothing e-shop, payments, shipping, admin
 - [ΚΟΚ Θεωρία](https://www.dimitrispalamidas.com/work/kok-theoria): Greek driving-theory PWA with mock exams and ranking
-- [All work](https://www.dimitrispalamidas.com/work) · [Selected products](https://www.dimitrispalamidas.com/work/personal)
+- [All work](https://www.dimitrispalamidas.com/work) · [Freelance work](https://www.dimitrispalamidas.com/work/personal)
 
 ## Contact
 
