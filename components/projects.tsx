@@ -44,8 +44,8 @@ export function Projects() {
               <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">CloudFin</h3>
               <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed mb-4">
                 {language === "en"
-                  ? "AI for the Greek public sector: AADE, YPES, Justice, Cadastre."
-                  : "AI για το ελληνικό δημόσιο: ΑΑΔΕ, ΥΠΕΣ, Δικαιοσύνη, Κτηματολόγιο."}
+                  ? "AI for the Greek public sector: document verification, evidence assessment, court and land-registry digitization."
+                  : "AI για το ελληνικό δημόσιο: επαλήθευση εγγράφων, αξιολόγηση τεκμηρίων, ψηφιοποίηση δικαστικών και κτηματολογικών φακέλων."}
               </p>
               <span className="mt-auto text-lg font-medium text-gray-900 dark:text-white group-hover:underline">
                 {language === "en" ? "View programs →" : "Δες τα προγράμματα →"}

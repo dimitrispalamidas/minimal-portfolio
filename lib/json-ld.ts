@@ -33,7 +33,7 @@ export function personNode(locale: Locale = "en") {
     description:
       locale === "el"
         ? GREEK_DESCRIPTION
-        : "Full Stack & AI Engineer in Athens. At CloudFin I own AADE human verification after dual-LLM extraction, and YPES ministry-evidence evaluation. I contribute on Justice and Cadastre digitization. Freelance is separate: web products, e-commerce, and AI for founders and operators.",
+        : "Full Stack & AI Engineer in Athens. At CloudFin I build AI for the Greek public sector: human verification after dual-LLM extraction, and LLM evidence assessment. I also contribute on court-records and land-registry digitization. Freelance is separate: web products, e-commerce, and AI for founders and operators.",
     knowsLanguage: ["en", "el"],
     address: {
       "@type": "PostalAddress",
