@@ -42,7 +42,7 @@ export function Header() {
       }`}
     >
       <div className="container mx-auto px-4 py-4 flex items-center justify-between">
-        <Link href={basePath || "/"} aria-label="Dimitris Palamidas — Full Stack & AI Engineer">
+        <Link href={basePath || "/"} aria-label="Dimitris Palamidas, Full Stack & AI Engineer">
           <Image
             src="/logo-black2.png"
             alt="Dimitris Palamidas"

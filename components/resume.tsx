@@ -31,7 +31,7 @@ export function Resume() {
     },
     {
       title: "Full Stack Developer",
-      company: language === "en" ? "Independent Projects" : "Ανεξάρτητα έργα",
+      company: "Freelance",
       period: language === "en" ? "11/2023 - Present" : "11/2023 - Σήμερα",
       description:
         language === "en"

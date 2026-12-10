@@ -46,7 +46,7 @@ export type Project = {
 export const projects: Project[] = [
   {
     slug: "cloudfin",
-    title: "CloudFin — public-sector production",
+    title: "CloudFin: public-sector production",
     description: {
       en: "Full-time at CloudFin (AUSTRIACARD). Four production programs for the Greek public sector. Three are document HITL (tax, courts, land registry). One is public-sector evidence evaluation.",
       el: "Full-time στη CloudFin (AUSTRIACARD). Τέσσερα προγράμματα σε production για το ελληνικό δημόσιο. Τα τρία είναι επεξεργασία εγγράφων με τον άνθρωπο στη ροή (φορολογία, δικαστήρια, κτηματολόγιο). Το τέταρτο, αξιολόγηση τεκμηρίων για δημόσιους φορείς.",
@@ -72,8 +72,8 @@ export const projects: Project[] = [
         name: { en: "Public-sector evidence assessment", el: "Αξιολόγηση τεκμηρίων για δημόσιο φορέα" },
         role: { en: "I own delivery", el: "Υπεύθυνος παράδοσης" },
         body: {
-          en: "Public-sector evidence platform — not digitization. Azure OpenAI judges whether uploaded files are suitable proof for a declared target or indicator (readable, signed, actually proving it) — not whether the target was met. Batch assessment plus an API into a national target-setting system. Two engineers on the work. Day-to-day delivery is mine.",
-          el: "Πλατφόρμα τεκμηρίωσης για δημόσιο φορέα — όχι ψηφιοποίηση. Το Azure OpenAI κρίνει αν ένα αρχείο στέκει ως τεκμήριο για τον στόχο ή τον δείκτη που δηλώθηκε: αν διαβάζεται, αν φέρει υπογραφή, αν αποδεικνύει αυτό που λέει. Δεν κρίνει αν ο στόχος επιτεύχθηκε. Μαζική αξιολόγηση και API προς εθνικό σύστημα στοχοθεσίας. Δουλεύουμε δύο μηχανικοί· την καθημερινή παράδοση την έχω εγώ.",
+          en: "Public-sector evidence platform, not digitization. Azure OpenAI judges whether uploaded files are suitable proof for a declared target or indicator (readable, signed, actually proving it), not whether the target was met. Batch assessment plus an API into a national target-setting system. Two engineers on the work. Day-to-day delivery is mine.",
+          el: "Πλατφόρμα τεκμηρίωσης για δημόσιο φορέα, όχι ψηφιοποίηση. Το Azure OpenAI κρίνει αν ένα αρχείο στέκει ως τεκμήριο για τον στόχο ή τον δείκτη που δηλώθηκε: αν διαβάζεται, αν φέρει υπογραφή, αν αποδεικνύει αυτό που λέει. Δεν κρίνει αν ο στόχος επιτεύχθηκε. Μαζική αξιολόγηση και API προς εθνικό σύστημα στοχοθεσίας. Δουλεύουμε δύο μηχανικοί· την καθημερινή παράδοση την έχω εγώ.",
         },
       },
       {
@@ -322,7 +322,7 @@ export const projects: Project[] = [
       el: "Τα βιβλία στο myDATA, ο ΦΠΑ, ο φόρος και η τράπεζα ζούσαν σε τέσσερα διαφορετικά εργαλεία.",
     },
     outcome: {
-      en: "A running app covering AADE myDATA, VAT, tax, monthly budget, and bank sync. Private — screenshot and login surface only.",
+      en: "A running app covering AADE myDATA, VAT, tax, monthly budget, and bank sync. Private, screenshot and login surface only.",
       el: "Μια εφαρμογή που τρέχει και καλύπτει myDATA, ΦΠΑ, φόρο, μηνιαίο προϋπολογισμό και συγχρονισμό τράπεζας. Ιδιωτική, οπότε υπάρχει μόνο screenshot και η οθόνη σύνδεσης.",
     },
     image: "/mydata.png",

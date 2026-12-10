@@ -12,7 +12,7 @@ import { PERSON_JOB_TITLE, PERSON_NAME, SITE_ORIGIN } from "@/lib/site"
 
 const inter = Inter({ subsets: ["latin", "greek"] })
 
-const defaultTitle = `${PERSON_NAME} | AI Engineer & Full Stack Portfolio — Athens`
+const defaultTitle = `${PERSON_NAME} | AI Engineer & Freelance Full Stack Portfolio, Athens`
 
 export const metadata: Metadata = {
   title: {
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     template: `%s | ${PERSON_NAME}`,
   },
   description:
-    "AI Engineer & Full Stack Developer in Athens, Greece. Building production LLM systems, AI agents, RAG, document AI, and end-to-end web applications with Python, FastAPI, and Next.js.",
+    "AI Engineer & Full Stack Developer in Athens, Greece. Available for freelance work in Greece and remotely. Building production LLM systems, AI agents, RAG, document AI, and end-to-end web applications with Python, FastAPI, and Next.js.",
   icons: {
     icon: "/logo-gray.png",
     shortcut: "/logo-gray.png",
@@ -31,6 +31,8 @@ export const metadata: Metadata = {
     "Δημήτρης Παλαμίδας",
     "AI Engineer Athens",
     "AI Engineer Greece",
+    "freelance AI Engineer Greece",
+    "freelance Next.js developer",
     "Full Stack Engineer Athens",
     "AI agents",
     "RAG engineer",

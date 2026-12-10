@@ -6,7 +6,7 @@ import { WorkIndex } from "@/components/work-index"
 import { workIndexJsonLd } from "@/lib/json-ld"
 import { PERSON_JOB_TITLE, PERSON_NAME, SITE_ORIGIN } from "@/lib/site"
 
-const title = `Selected work — ${PERSON_NAME}`
+const title = `Selected work | ${PERSON_NAME}`
 const description =
   "Case studies by Dimitris Palamidas: CloudFin public-sector AI systems, AI agents, B2B SaaS, and full-stack web products."
 
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: `${PERSON_NAME} — ${PERSON_JOB_TITLE} in Athens`,
+        alt: `${PERSON_NAME}, ${PERSON_JOB_TITLE} in Athens`,
       },
     ],
   },

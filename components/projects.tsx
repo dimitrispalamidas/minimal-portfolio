@@ -75,15 +75,15 @@ export function Projects() {
             </div>
             <div className="p-6 flex flex-col flex-1">
               <p className="text-xs font-medium uppercase tracking-wide text-gray-500 dark:text-gray-400 mb-2">
-                {language === "en" ? "Independent & Client Work" : "Ανεξάρτητα Έργα"}
+                Freelance
               </p>
               <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">
                 {language === "en" ? "Selected Products" : "Επιλεγμένα Προϊόντα"}
               </h3>
               <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed mb-4">
                 {language === "en"
-                  ? "End-to-end web apps and AI products — B2B SaaS, AI agents, booking platforms, e-commerce, and business tools."
-                  : "Ολοκληρωμένα web apps και AI προϊόντα — B2B SaaS, AI agents, συστήματα κρατήσεων, e-shops και εργαλεία επιχειρήσεων."}
+                  ? "End-to-end web apps and AI products: B2B SaaS, AI agents, booking platforms, e-commerce, and business tools."
+                  : "Ολοκληρωμένα web apps και AI προϊόντα: B2B SaaS, AI agents, συστήματα κρατήσεων, e-shops και εργαλεία επιχειρήσεων."}
               </p>
               <span className="mt-auto text-lg font-medium text-gray-900 dark:text-white group-hover:underline">
                 {language === "en" ? "View products →" : "Δες τα προϊόντα →"}
