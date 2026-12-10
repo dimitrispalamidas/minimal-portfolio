@@ -16,8 +16,8 @@ export function Resume() {
       period: language === "en" ? "12/2025 - Present" : "12/2025 - Σήμερα",
       description:
         language === "en"
-          ? "I own AADE and YPES in production. I also contribute on Justice and Cadastre digitization."
-          : "Είμαι υπεύθυνος για την ΑΑΔΕ και το ΥΠΕΣ, που τρέχουν σε production. Παράλληλα συνεισφέρω στην ψηφιοποίηση για τη Δικαιοσύνη και το Κτηματολόγιο.",
+          ? "I own the tax-document verification and public-sector evidence-assessment programs in production. I also contribute on court-records and land-registry digitization."
+          : "Είμαι υπεύθυνος για τα προγράμματα επαλήθευσης φορολογικών εγγράφων και αξιολόγησης τεκμηρίων για δημόσιο φορέα, που τρέχουν σε production. Παράλληλα συνεισφέρω στην ψηφιοποίηση δικαστικών και κτηματολογικών φακέλων.",
       href: "/work/cloudfin",
     },
     {

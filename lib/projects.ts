@@ -48,20 +48,20 @@ export const projects: Project[] = [
     slug: "cloudfin",
     title: "CloudFin — public-sector production",
     description: {
-      en: "Full-time at CloudFin (AUSTRIACARD). Four production programs for the Greek public sector. Three are document HITL (tax, courts, cadastre). One is ministry evidence evaluation.",
-      el: "Full-time στη CloudFin (AUSTRIACARD). Τέσσερα προγράμματα σε production για το ελληνικό δημόσιο. Τα τρία είναι επεξεργασία εγγράφων με τον άνθρωπο στη ροή (φορολογία, δικαστήρια, κτηματολόγιο). Το τέταρτο, αξιολόγηση τεκμηρίων για υπουργεία.",
+      en: "Full-time at CloudFin (AUSTRIACARD). Four production programs for the Greek public sector. Three are document HITL (tax, courts, land registry). One is public-sector evidence evaluation.",
+      el: "Full-time στη CloudFin (AUSTRIACARD). Τέσσερα προγράμματα σε production για το ελληνικό δημόσιο. Τα τρία είναι επεξεργασία εγγράφων με τον άνθρωπο στη ροή (φορολογία, δικαστήρια, κτηματολόγιο). Το τέταρτο, αξιολόγηση τεκμηρίων για δημόσιους φορείς.",
     },
     problem: {
-      en: "Scans and uploads do not become usable data by themselves. Tax documents need a human to settle two LLM extracts. Court and cadastre folders need double keying and a third reviewer. Ministries need to know if a file is actually valid proof for a target.",
-      el: "Ένα σκαναρισμένο έγγραφο δεν γίνεται από μόνο του αξιοποιήσιμο δεδομένο. Στα φορολογικά χρειάζεται άνθρωπος για να κρίνει ανάμεσα σε δύο εξαγωγές LLM. Στους φακέλους δικαστηρίων και κτηματολογίου χρειάζεται διπλή καταχώρηση και τρίτος ελεγκτής. Τα υπουργεία πρέπει να ξέρουν αν ένα αρχείο τεκμηριώνει όντως αυτό που δηλώνει.",
+      en: "Scans and uploads do not become usable data by themselves. Tax documents need a human to settle two LLM extracts. Court and land-registry folders need double keying and a third reviewer. Public bodies need to know if a file is actually valid proof for a target.",
+      el: "Ένα σκαναρισμένο έγγραφο δεν γίνεται από μόνο του αξιοποιήσιμο δεδομένο. Στα φορολογικά χρειάζεται άνθρωπος για να κρίνει ανάμεσα σε δύο εξαγωγές LLM. Στους φακέλους δικαστηρίων και κτηματολογίου χρειάζεται διπλή καταχώρηση και τρίτος ελεγκτής. Οι δημόσιοι φορείς πρέπει να ξέρουν αν ένα αρχείο τεκμηριώνει όντως αυτό που δηλώνει.",
     },
     outcome: {
-      en: "All four are in production, used by operators or ministry systems.",
-      el: "Και τα τέσσερα βρίσκονται σε production και τα χρησιμοποιούν χειριστές ή συστήματα υπουργείων.",
+      en: "All four are in production, used by operators or public-sector systems.",
+      el: "Και τα τέσσερα βρίσκονται σε production και τα χρησιμοποιούν χειριστές ή συστήματα του δημοσίου.",
     },
     programs: [
       {
-        name: { en: "AADE", el: "ΑΑΔΕ" },
+        name: { en: "Tax-document verification", el: "Επαλήθευση φορολογικών εγγράφων" },
         role: { en: "I own delivery", el: "Υπεύθυνος παράδοσης" },
         body: {
           en: "Human verification after dual-LLM extraction on tax documents. Operators compare the two engines side-by-side, write the verified record, and run HOLD / supervisor / PM returns. Two engineers on the work. Day-to-day delivery is mine.",
@@ -69,15 +69,15 @@ export const projects: Project[] = [
         },
       },
       {
-        name: { en: "YPES", el: "ΥΠΕΣ" },
+        name: { en: "Public-sector evidence assessment", el: "Αξιολόγηση τεκμηρίων για δημόσιο φορέα" },
         role: { en: "I own delivery", el: "Υπεύθυνος παράδοσης" },
         body: {
-          en: "Ministry evidence platform — not digitization. Azure OpenAI judges whether uploaded files are suitable proof for a declared target or indicator (readable, signed, actually proving it) — not whether the target was met. Batch assessment plus an API into the national target-setting system. Two engineers on the work. Day-to-day delivery is mine.",
-          el: "Πλατφόρμα τεκμηρίωσης για υπουργεία — όχι ψηφιοποίηση. Το Azure OpenAI κρίνει αν ένα αρχείο στέκει ως τεκμήριο για τον στόχο ή τον δείκτη που δηλώθηκε: αν διαβάζεται, αν φέρει υπογραφή, αν αποδεικνύει αυτό που λέει. Δεν κρίνει αν ο στόχος επιτεύχθηκε. Μαζική αξιολόγηση και API προς το εθνικό σύστημα στοχοθεσίας. Δουλεύουμε δύο μηχανικοί· την καθημερινή παράδοση την έχω εγώ.",
+          en: "Public-sector evidence platform — not digitization. Azure OpenAI judges whether uploaded files are suitable proof for a declared target or indicator (readable, signed, actually proving it) — not whether the target was met. Batch assessment plus an API into a national target-setting system. Two engineers on the work. Day-to-day delivery is mine.",
+          el: "Πλατφόρμα τεκμηρίωσης για δημόσιο φορέα — όχι ψηφιοποίηση. Το Azure OpenAI κρίνει αν ένα αρχείο στέκει ως τεκμήριο για τον στόχο ή τον δείκτη που δηλώθηκε: αν διαβάζεται, αν φέρει υπογραφή, αν αποδεικνύει αυτό που λέει. Δεν κρίνει αν ο στόχος επιτεύχθηκε. Μαζική αξιολόγηση και API προς εθνικό σύστημα στοχοθεσίας. Δουλεύουμε δύο μηχανικοί· την καθημερινή παράδοση την έχω εγώ.",
         },
       },
       {
-        name: { en: "Hellenic Justice", el: "Δικαιοσύνη" },
+        name: { en: "Court-records digitization", el: "Ψηφιοποίηση δικαστικών φακέλων" },
         role: { en: "Core contributor", el: "Core contributor" },
         body: {
           en: "Court-folder digitization: two operators independently key the same scans; a third-eye reviewer resolves disagreements. Admin dashboard for progress and workload. Separate LLM pipeline (Gemini / Vertex) writes extraction for operators to review.",
@@ -85,18 +85,18 @@ export const projects: Project[] = [
         },
       },
       {
-        name: { en: "Hellenic Cadastre", el: "Κτηματολόγιο" },
+        name: { en: "Land-registry digitization", el: "Ψηφιοποίηση κτηματολογικών φακέλων" },
         role: { en: "Core contributor", el: "Core contributor" },
         body: {
-          en: "Land-registry digitization, same HITL pattern as Justice: LLM extraction copied onto the operator record, difference navigation between versions, export workflows.",
-          el: "Ψηφιοποίηση κτηματολογίου, με την ίδια λογική ανθρώπινου ελέγχου όπως στη Δικαιοσύνη: η εξαγωγή του LLM περνάει στην εγγραφή του χειριστή, πλοήγηση στις διαφορές μεταξύ εκδόσεων και ροές εξαγωγής δεδομένων.",
+          en: "Land-registry digitization, same HITL pattern as the court-records program: LLM extraction copied onto the operator record, difference navigation between versions, export workflows.",
+          el: "Ψηφιοποίηση κτηματολογίου, με την ίδια λογική ανθρώπινου ελέγχου όπως στους δικαστικούς φακέλους: η εξαγωγή του LLM περνάει στην εγγραφή του χειριστή, πλοήγηση στις διαφορές μεταξύ εκδόσεων και ροές εξαγωγής δεδομένων.",
         },
       },
     ],
     categories: ["ai", "business"],
     tags: {
-      en: ["AADE", "YPES", "Justice", "Cadastre", "IDP"],
-      el: ["ΑΑΔΕ", "ΥΠΕΣ", "Δικαιοσύνη", "Κτηματολόγιο", "IDP"],
+      en: ["Tax documents", "Evidence assessment", "Court records", "Land registry", "IDP"],
+      el: ["Φορολογικά έγγραφα", "Αξιολόγηση τεκμηρίων", "Δικαστικοί φάκελοι", "Κτηματολογικά έγγραφα", "IDP"],
     },
     status: "production",
     role: "contributor",

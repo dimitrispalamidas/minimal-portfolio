@@ -1,6 +1,7 @@
 "use client"
 
 import { createContext, useContext, useState, useEffect } from "react"
+import { usePathname, useRouter } from "next/navigation"
 
 type Language = "en" | "el"
 
@@ -8,6 +9,8 @@ type LanguageContextType = {
   language: Language
   setLanguage: (language: Language) => void
   t: (key: string) => string
+  /** "/el" on the Greek landing page, "" everywhere else. Prefix in-page links with it. */
+  basePath: "" | "/el"
 }
 
 const translations = {
@@ -156,17 +159,30 @@ const translations = {
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined)
 
 export function LanguageProvider({ children }: { children: React.ReactNode }) {
-  const [language, setLanguage] = useState<Language>("en")
+  const pathname = usePathname()
+  const router = useRouter()
+  // The Greek landing page (/el) is server-rendered in Greek so crawlers can read it.
+  const isGreekRoute = pathname === "/el" || pathname?.startsWith("/el/")
+  const [preferredLanguage, setPreferredLanguage] = useState<Language>("en")
   const [hasLoadedPreference, setHasLoadedPreference] = useState(false)
+  const language: Language = isGreekRoute ? "el" : preferredLanguage
 
   const t = (key: string): string => {
     return translations[language][key as keyof typeof translations[typeof language]] || key
   }
 
+  const setLanguage = (next: Language) => {
+    setPreferredLanguage(next)
+    // Leaving Greek on /el means going back to the English home page.
+    if (isGreekRoute && next === "en") {
+      router.push("/")
+    }
+  }
+
   useEffect(() => {
     const savedLanguage = localStorage.getItem("language")
     if (savedLanguage === "en" || savedLanguage === "el") {
-      setLanguage(savedLanguage)
+      setPreferredLanguage(savedLanguage)
     }
     setHasLoadedPreference(true)
   }, [])
@@ -175,11 +191,17 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
     if (!hasLoadedPreference) {
       return
     }
-    localStorage.setItem("language", language)
+    if (!isGreekRoute) {
+      localStorage.setItem("language", preferredLanguage)
+    }
     document.documentElement.lang = language
-  }, [hasLoadedPreference, language])
+  }, [hasLoadedPreference, isGreekRoute, language, preferredLanguage])
 
-  return <LanguageContext.Provider value={{ language, setLanguage, t }}>{children}</LanguageContext.Provider>
+  const basePath = isGreekRoute ? "/el" : ""
+
+  return (
+    <LanguageContext.Provider value={{ language, setLanguage, t, basePath }}>{children}</LanguageContext.Provider>
+  )
 }
 
 export const useLanguage = () => {

@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     template: `%s | ${PERSON_NAME}`,
   },
   description:
-    "Full Stack & AI Engineer in Athens. At CloudFin I own AADE human verification after dual-LLM extraction, and YPES ministry-evidence evaluation. I contribute on Justice and Cadastre digitization. Freelance is separate: web products, e-commerce, and AI for founders and operators.",
+    "Full Stack & AI Engineer in Athens. At CloudFin I build AI for the Greek public sector: human verification after dual-LLM extraction, and LLM evidence assessment. I also contribute on court-records and land-registry digitization. Freelance is separate: web products, e-commerce, and AI for founders and operators.",
   icons: {
     icon: "/logo-gray.png",
     shortcut: "/logo-gray.png",
@@ -36,11 +36,7 @@ export const metadata: Metadata = {
     "AADE myDATA",
     "ΕΡΓΑΝΗ software",
     "hire freelance developer Greece",
-    "Justice",
-    "YPES",
-    "AADE",
-    "Cadastre",
-    "Κτηματολόγιο",
+    "document AI",
   ],
   authors: [{ name: PERSON_NAME, url: SITE_ORIGIN }],
   creator: PERSON_NAME,

@@ -14,18 +14,27 @@ import {
 
 const personImage = `${SITE_ORIGIN}/dimitrispalamidas.jpg`
 
-export function personNode() {
+export type Locale = "en" | "el"
+
+const GREEK_DESCRIPTION =
+  "Μηχανικός Τεχνητής Νοημοσύνης και Full Stack Developer στην Αθήνα. Στη CloudFin φτιάχνω συστήματα AI για το ελληνικό δημόσιο. Ως freelancer αναλαμβάνω AI agents, φωνητικούς AI βοηθούς, αυτοματισμούς, e-shops, συστήματα κρατήσεων και εργαλεία για επιχειρήσεις στην Ελλάδα και απομακρυσμένα."
+
+export function personNode(locale: Locale = "en") {
   return {
     "@type": "Person",
     "@id": PERSON_ID,
     name: PERSON_NAME,
+    alternateName: "Δημήτρης Παλαμίδας",
     url: SITE_ORIGIN,
     image: personImage,
     jobTitle: PERSON_JOB_TITLE,
     email: PERSON_EMAIL,
     telephone: PERSON_PHONE,
     description:
-      "Full Stack & AI Engineer in Athens. At CloudFin I own AADE human verification after dual-LLM extraction, and YPES ministry-evidence evaluation. I contribute on Justice and Cadastre digitization. Freelance is separate: web products, e-commerce, and AI for founders and operators.",
+      locale === "el"
+        ? GREEK_DESCRIPTION
+        : "Full Stack & AI Engineer in Athens. At CloudFin I build AI for the Greek public sector: human verification after dual-LLM extraction, and LLM evidence assessment. I also contribute on court-records and land-registry digitization. Freelance is separate: web products, e-commerce, and AI for founders and operators.",
+    knowsLanguage: ["en", "el"],
     address: {
       "@type": "PostalAddress",
       addressLocality: "Athens",
@@ -43,6 +52,14 @@ export function personNode() {
       "FastAPI",
       "Large Language Models",
       "RAG",
+      "AI Agents",
+      "Voice AI agents",
+      "Document AI",
+      "Azure OpenAI",
+      "Vertex AI",
+      "Model Context Protocol",
+      "Τεχνητή Νοημοσύνη",
+      "Αυτοματισμοί AI",
       "Twilio",
       "Supabase",
       "Viva Wallet",
@@ -64,15 +81,18 @@ export function websiteJsonLd() {
   }
 }
 
-export function homeJsonLd() {
+export function homeJsonLd(locale: Locale = "en") {
+  const pageUrl = locale === "el" ? `${SITE_ORIGIN}/el` : SITE_ORIGIN
+
   return {
     "@context": "https://schema.org",
     "@graph": [
-      personNode(),
+      personNode(locale),
       {
         "@type": "ProfilePage",
-        "@id": `${SITE_ORIGIN}/#profile`,
-        url: SITE_ORIGIN,
+        "@id": `${pageUrl}#profile`,
+        url: pageUrl,
+        inLanguage: locale,
         name: `${PERSON_NAME} | ${PERSON_JOB_TITLE}`,
         isPartOf: { "@id": WEBSITE_ID },
         mainEntity: { "@id": PERSON_ID },
@@ -95,13 +115,25 @@ export function homeJsonLd() {
           addressLocality: "Athens",
           addressCountry: "GR",
         },
-        serviceType: [
-          "Website design",
-          "Full stack web development",
-          "E-commerce",
-          "AI product engineering",
-          "Intelligent document processing",
-        ],
+        availableLanguage: ["en", "el"],
+        serviceType:
+          locale === "el"
+            ? [
+                "Κατασκευή ιστοσελίδων",
+                "Full stack ανάπτυξη web εφαρμογών",
+                "E-commerce",
+                "AI agents και φωνητικοί AI βοηθοί",
+                "Αυτοματισμοί AI για επιχειρήσεις",
+                "Επεξεργασία εγγράφων με AI",
+              ]
+            : [
+                "Website design",
+                "Full stack web development",
+                "E-commerce",
+                "AI product engineering",
+                "Voice AI agents",
+                "Intelligent document processing",
+              ],
       },
     ],
   }
