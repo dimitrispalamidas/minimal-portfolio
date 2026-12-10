@@ -60,8 +60,8 @@ export function WorkIndex({ lane = "all" }: { lane?: "all" | "personal" }) {
           <h1 className="text-3xl font-bold text-gray-900 dark:text-white mb-4">
             {personalOnly
               ? language === "en"
-                ? "Freelance"
-                : "Freelance"
+                ? "Selected Products"
+                : "Επιλεγμένα Προϊόντα"
               : language === "en"
                 ? "Work"
                 : "Έργα"}
@@ -70,11 +70,11 @@ export function WorkIndex({ lane = "all" }: { lane?: "all" | "personal" }) {
           <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
             {personalOnly
               ? language === "en"
-                ? "Work I ship freelance."
-                : "Έργα που αναλαμβάνω freelance."
+                ? "AI agents, voice assistants, SaaS, booking platforms, e-commerce, and business tools."
+                : "AI agents, φωνητικοί βοηθοί, SaaS, συστήματα κρατήσεων, e-shops και εργαλεία επιχειρήσεων."
               : language === "en"
-                ? "CloudFin is the day job. Everything else is freelance."
-                : "Η CloudFin είναι η κύρια δουλειά μου. Όλα τα υπόλοιπα είναι freelance."}
+                ? "CloudFin is my full-time role. Below it are independent and client products."
+                : "Η CloudFin είναι ο full-time ρόλος μου. Παρακάτω βρίσκονται ανεξάρτητα και client προϊόντα."}
           </p>
         </motion.div>
 
@@ -95,7 +95,9 @@ export function WorkIndex({ lane = "all" }: { lane?: "all" | "personal" }) {
         <section id="personal" className="scroll-mt-28 max-w-5xl mx-auto">
           {personalOnly ? null : (
             <div className="flex items-center gap-3 mb-8">
-              <h2 className="text-2xl font-bold text-gray-900 dark:text-white">Freelance</h2>
+              <h2 className="text-2xl font-bold text-gray-900 dark:text-white">
+                {language === "en" ? "Selected Products" : "Επιλεγμένα Προϊόντα"}
+              </h2>
             </div>
           )}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">

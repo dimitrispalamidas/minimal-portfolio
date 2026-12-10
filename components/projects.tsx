@@ -75,13 +75,15 @@ export function Projects() {
             </div>
             <div className="p-6 flex flex-col flex-1">
               <p className="text-xs font-medium uppercase tracking-wide text-gray-500 dark:text-gray-400 mb-2">
-                Freelance
+                {language === "en" ? "Independent & Client Work" : "Ανεξάρτητα Έργα"}
               </p>
-              <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">Freelance</h3>
+              <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">
+                {language === "en" ? "Selected Products" : "Επιλεγμένα Προϊόντα"}
+              </h3>
               <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed mb-4">
                 {language === "en"
-                  ? "AI products I ship myself — including CallAgent — plus shops, booking, and brand sites."
-                  : "AI προϊόντα που φτιάχνω μόνος μου, όπως το CallAgent, μαζί με e-shops, συστήματα κρατήσεων και brand sites."}
+                  ? "End-to-end web apps and AI products — including CallAgent (inbound AI voice assistant with Twilio, OpenAI Realtime & RAG), B2B SaaS, booking platforms, and e-commerce."
+                  : "Ολοκληρωμένα web apps και AI προϊόντα — όπως το CallAgent (τηλεφωνικός AI βοηθός με Twilio, OpenAI Realtime & RAG), B2B SaaS, συστήματα κρατήσεων και e-shops."}
               </p>
               <span className="mt-auto text-lg font-medium text-gray-900 dark:text-white group-hover:underline">
                 {language === "en" ? "View products →" : "Δες τα προϊόντα →"}

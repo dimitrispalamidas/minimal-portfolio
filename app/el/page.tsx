@@ -11,21 +11,24 @@ import { JsonLd } from "@/components/json-ld"
 import { homeJsonLd } from "@/lib/json-ld"
 import { SITE_ORIGIN } from "@/lib/site"
 
-const title = "Δημήτρης Παλαμίδας | Μηχανικός Τεχνητής Νοημοσύνης & Full Stack Developer, Αθήνα"
+const title = "Δημήτρης Παλαμίδας | AI Engineer & Full Stack Portfolio — Αθήνα"
 const description =
-  "Μηχανικός Τεχνητής Νοημοσύνης και Full Stack Developer στην Αθήνα. Φτιάχνω AI agents, φωνητικούς AI βοηθούς, αυτοματισμούς, e-shops, συστήματα κρατήσεων και εργαλεία για επιχειρήσεις. Διαθέσιμος για freelance έργα στην Ελλάδα και απομακρυσμένα."
+  "Δημήτρης Παλαμίδας — Μηχανικός Τεχνητής Νοημοσύνης (AI Engineer) και Full Stack Developer στην Αθήνα. AI agents, φωνητικοί βοηθοί AI (Twilio & OpenAI Realtime), RAG, Document AI, αυτοματισμοί επιχειρήσεων, e-shops και web εφαρμογές σε Python, FastAPI και Next.js."
 
 export const metadata: Metadata = {
   title: { absolute: title },
   description,
   keywords: [
+    "Δημήτρης Παλαμίδας",
+    "AI Engineer Αθήνα",
     "Μηχανικός Τεχνητής Νοημοσύνης",
-    "προγραμματιστής τεχνητής νοημοσύνης Αθήνα",
-    "freelance προγραμματιστής Αθήνα",
-    "κατασκευή e-shop",
-    "φωνητικός AI agent",
+    "AI agents Ελλάδα",
+    "φωνητικός AI βοηθός",
+    "τηλεφωνικός βοηθός AI",
     "αυτοματισμοί AI για επιχειρήσεις",
-    "Next.js developer Ελλάδα",
+    "κατασκευή web app",
+    "κατασκευή e-shop",
+    "Next.js Python developer Ελλάδα",
   ],
   alternates: {
     canonical: "/el",

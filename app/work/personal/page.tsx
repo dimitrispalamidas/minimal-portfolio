@@ -6,19 +6,19 @@ import { WorkIndex } from "@/components/work-index"
 import { workIndexJsonLd } from "@/lib/json-ld"
 import { PERSON_JOB_TITLE, PERSON_NAME, SITE_ORIGIN } from "@/lib/site"
 
-const title = `Freelance — ${PERSON_NAME}`
+const title = `Selected Products — ${PERSON_NAME}`
 const description =
-  "Freelance work by Dimitris Palamidas: AI tools, shops, booking, and brand sites."
+  "Selected products by Dimitris Palamidas: AI agents, voice assistants (CallAgent), B2B SaaS, booking platforms, e-commerce, and brand sites."
 
 export const metadata: Metadata = {
-  title: "Freelance",
+  title: "Selected Products",
   description,
   alternates: {
     canonical: "/work/personal",
   },
   openGraph: {
     title,
-    description: "AI products, shops, booking, and brand sites shipped freelance.",
+    description: "AI agents, voice assistants, web apps, booking platforms, and e-commerce.",
     url: `${SITE_ORIGIN}/work/personal`,
     siteName: `${PERSON_NAME} Portfolio`,
     locale: "en_US",
