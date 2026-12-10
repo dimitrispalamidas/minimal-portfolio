@@ -19,7 +19,6 @@ Stack: Python, FastAPI, TypeScript, Next.js, React, PostgreSQL / Supabase, OpenA
 
 - [CloudFin: Enterprise & Public-Sector AI](https://www.dimitrispalamidas.com/work/cloudfin) ([Ελληνικά](https://www.dimitrispalamidas.com/el/work/cloudfin)): KPI evidence assessment & AI Coach (Azure OpenAI), legal document LLM pipeline & MCP assistant (Vertex AI), passport KYC verification, and real-time AI voice support desk
 - [Qbonet Copilot](https://www.dimitrispalamidas.com/work/qbonet-copilot) ([Ελληνικά](https://www.dimitrispalamidas.com/el/work/qbonet-copilot)): production B2B construction costing SaaS on qbonet.com, Hybrid RAG AI budget assistant (OpenAI embeddings + pg_trgm), multi-org budgets, ratebooks, permissions, and PDF offers
-- [MIKOS Showroom Advisor](https://www.dimitrispalamidas.com/work/mikos-showroom) ([Ελληνικά](https://www.dimitrispalamidas.com/el/work/mikos-showroom)): B2B AI showroom advisor for interiors & contract furniture, Gemini room staging, deterministic TypeScript pricing engine, Advisor / Client modes
 - [CallAgent](https://www.dimitrispalamidas.com/work/callagent) ([Ελληνικά](https://www.dimitrispalamidas.com/el/work/callagent)): multi-org AI call center: inbound Twilio, OpenAI Realtime, RAG knowledge base, transfer to a human
 - [GoTheLocalWay](https://www.dimitrispalamidas.com/work/gothelocalway): booking platform for local experiences with an AI chat assistant
 - [Messinian Stays](https://www.dimitrispalamidas.com/work/messinian-stays): short-term rental site and direct booking, Viva Wallet, calendars, EL/EN

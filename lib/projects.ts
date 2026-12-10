@@ -169,31 +169,6 @@ export const projects: Project[] = [
     demoLink: "https://www.qbonet.com",
   },
   {
-    slug: "mikos-showroom",
-    title: "MIKOS Showroom Advisor",
-    description: {
-      en: "B2B AI showroom advisor and quoting workspace for an interiors & contract furniture brand: room photo staging with Gemini, deterministic pricing engine, catalog filtering, and separate Advisor / Client modes.",
-      el: "B2B AI σύμβουλος showroom και εργαλείο προσφορών για εταιρεία επίπλων και υφασμάτων: οπτικοποίηση χώρου πελάτη με Gemini, ντετερμινιστική μηχανή κοστολόγησης, φίλτρα καταλόγου και ξεχωριστή λειτουργία Συμβούλου / Πελάτη.",
-    },
-    problem: {
-      en: "Showroom consultants needed to turn a customer's room photo and square-meter budget into a visual proposal and accurate quote on the spot, without exposing wholesale margins on the client screen or letting an LLM invent prices.",
-      el: "Οι σύμβουλοι στο showroom έπρεπε να μετατρέπουν τη φωτογραφία του χώρου και το budget του πελάτη σε άμεση οπτική πρόταση και ακριβή προσφορά εκείνη τη στιγμή, χωρίς να φαίνονται τα περιθώρια κέρδους στην οθόνη του πελάτη και χωρίς να βγάζει τιμές το LLM.",
-    },
-    outcome: {
-      en: "A bilingual (EL/EN) tablet-first web app in Next.js and Supabase: before/after AI room staging and 2D floor plans via Gemini, deterministic TypeScript rules for color harmony and pricing, contract boards, and a Client mode that hides margins and watermarks renders until deposit approval.",
-      el: "Δίγλωσση (EL/EN) εφαρμογή σε Next.js και Supabase: σύγκριση Πριν/Μετά με AI φωτορεαλισμό και 2D κάτοψη μέσω Gemini, ντετερμινιστικοί κανόνες σε TypeScript για χρωματική αρμονία και κοστολόγηση, contract boards και λειτουργία Πελάτη που κρύβει κόστη και βάζει watermark μέχρι την προκαταβολή.",
-    },
-    image: "/mikos.png",
-    categories: ["ai", "business"],
-    tags: {
-      en: ["Next.js", "Gemini Vision", "B2B CRM", "Supabase"],
-      el: ["Next.js", "Gemini Vision", "B2B CRM", "Supabase"],
-    },
-    status: "live",
-    role: "built",
-    demoLink: "https://mikos-sa.vercel.app",
-  },
-  {
     slug: "callagent",
     title: "CallAgent",
     description: {
@@ -381,7 +356,6 @@ export function getProjectBySlug(slug: string): Project | undefined {
 export const GREEK_CASE_STUDY_SLUGS: string[] = [
   "cloudfin",
   "qbonet-copilot",
-  "mikos-showroom",
   "callagent",
   "lazos",
 ]
