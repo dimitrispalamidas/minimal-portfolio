@@ -9,13 +9,13 @@ import { ProjectCover } from "./project-cover"
 import { PROJECT_ROLE_LABEL, PROJECT_STATUS_LABEL, type Project } from "@/lib/projects"
 
 export function CaseStudy({ project }: { project: Project }) {
-  const { language, t } = useLanguage()
+  const { language, t, basePath } = useLanguage()
 
   return (
     <article className="pt-28 pb-20">
       <div className="container mx-auto px-4 max-w-4xl">
         <Link
-          href="/work"
+          href={basePath ? `${basePath}/#projects` : "/work"}
           className="text-sm font-medium text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white"
         >
           ← {t("work.back")}
@@ -95,7 +95,7 @@ export function CaseStudy({ project }: { project: Project }) {
             </Button>
           ) : null}
           <Button asChild variant="outline" className="rounded-full">
-            <Link href="/#contact">{t("work.hire")}</Link>
+            <Link href={`${basePath}/#contact`}>{t("work.hire")}</Link>
           </Button>
         </div>
       </div>

@@ -159,33 +159,26 @@ export function workIndexJsonLd(path: WorkIndexPath = "/work") {
   }
 }
 
-export function workJsonLd(slug: string, title: string, description: string, image?: string) {
-  const url = `${SITE_ORIGIN}/work/${slug}`
+export function workJsonLd(slug: string, title: string, description: string, image?: string, locale: Locale = "en") {
+  const isGreek = locale === "el"
+  const url = isGreek ? `${SITE_ORIGIN}/el/work/${slug}` : `${SITE_ORIGIN}/work/${slug}`
+  // The Greek case-study pages have no /el/work index, so their breadcrumb goes Home -> case study.
+  const breadcrumbItems = isGreek
+    ? [
+        { "@type": "ListItem", position: 1, name: "Αρχική", item: `${SITE_ORIGIN}/el` },
+        { "@type": "ListItem", position: 2, name: title, item: url },
+      ]
+    : [
+        { "@type": "ListItem", position: 1, name: "Home", item: SITE_ORIGIN },
+        { "@type": "ListItem", position: 2, name: "Work", item: `${SITE_ORIGIN}/work` },
+        { "@type": "ListItem", position: 3, name: title, item: url },
+      ]
   return {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "BreadcrumbList",
-        itemListElement: [
-          {
-            "@type": "ListItem",
-            position: 1,
-            name: "Home",
-            item: SITE_ORIGIN,
-          },
-          {
-            "@type": "ListItem",
-            position: 2,
-            name: "Work",
-            item: `${SITE_ORIGIN}/work`,
-          },
-          {
-            "@type": "ListItem",
-            position: 3,
-            name: title,
-            item: url,
-          },
-        ],
+        itemListElement: breadcrumbItems,
       },
       {
         "@type": "CreativeWork",
@@ -195,7 +188,7 @@ export function workJsonLd(slug: string, title: string, description: string, ima
         ...(image ? { image: `${SITE_ORIGIN}${image}` } : {}),
         author: { "@id": PERSON_ID },
         creator: { "@id": PERSON_ID },
-        inLanguage: "en",
+        inLanguage: locale,
       },
     ],
   }
