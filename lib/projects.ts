@@ -147,26 +147,51 @@ export const projects: Project[] = [
     slug: "qbonet-copilot",
     title: "Qbonet Copilot",
     description: {
-      en: "Live B2B costing for infrastructure jobs. Core contributor: project budgets, ratebooks, onboarding, orgs and permissions, PDF-ready offers.",
-      el: "B2B κοστολόγηση έργων υποδομής, σε λειτουργία. Core contributor: προϋπολογισμοί έργων, τιμοκατάλογοι, onboarding, οργανισμοί και δικαιώματα, προσφορές έτοιμες για PDF.",
+      en: "Production B2B SaaS for infrastructure costing on qbonet.com. Built the Hybrid RAG AI budget assistant (OpenAI embeddings, pg_trgm, tool calling) alongside multi-org budgets, ratebooks, permissions, and PDF offers.",
+      el: "B2B SaaS σε production (qbonet.com) για κοστολόγηση τεχνικών έργων. Έχτισα τον Hybrid RAG AI assistant των προϋπολογισμών (OpenAI embeddings, pg_trgm, tool calling) μαζί με προϋπολογισμούς, τιμοκαταλόγους, δικαιώματα οργανισμών και εξαγωγή PDF.",
     },
     problem: {
-      en: "Contractors priced jobs in spreadsheets. Ratebooks, tiers, and offers lived in different tools with no access control.",
-      el: "Οι εργολάβοι κοστολογούσαν σε λογιστικά φύλλα. Τιμοκατάλογοι, κλίμακες και προσφορές ήταν σκορπισμένα σε διαφορετικά εργαλεία, χωρίς κανέναν έλεγχο πρόσβασης.",
+      en: "Contractors priced jobs in spreadsheets and searched thousands of Greek technical ratebook items manually, with tiers and offers scattered across tools and no access control.",
+      el: "Οι εργολάβοι κοστολογούσαν σε λογιστικά φύλλα και έψαχναν χειροκίνητα χιλιάδες άρθρα ελληνικών τεχνικών τιμολογίων, χωρίς ενιαίες προσφορές ή έλεγχο πρόσβασης.",
     },
     outcome: {
-      en: "A live multi-org workspace. My merged work covers budget import, ratebook items, save/edit flows, tabbed line items, onboarding, and organization permissions.",
-      el: "Ένα workspace ανά οργανισμό, σε λειτουργία. Δικά μου η εισαγωγή προϋπολογισμών, τα είδη του τιμοκαταλόγου, οι ροές αποθήκευσης και επεξεργασίας, οι καρτέλες γραμμών, το onboarding και τα δικαιώματα ανά οργανισμό.",
+      en: "In production on qbonet.com: a multi-organization workspace with a Hybrid RAG AI assistant that retrieves Greek ratebook articles via semantic + fuzzy search and inserts them straight into the active budget, plus budget import, tabbed line items, role permissions, and PDF exports.",
+      el: "Σε production στο qbonet.com: multi-org περιβάλλον με Hybrid RAG AI assistant που βρίσκει άρθρα ελληνικών τιμολογίων (semantic + fuzzy αναζήτηση) και τα προσθέτει απευθείας στον προϋπολογισμό, μαζί με εισαγωγή προϋπολογισμών, δικαιώματα ρόλων και εξαγωγή προσφορών σε PDF.",
     },
     image: "/qbonet.png",
     categories: ["ai", "business"],
     tags: {
-      en: ["Next.js", "Budgets", "PDF", "Permissions"],
-      el: ["Next.js", "Προϋπολογισμοί", "PDF", "Δικαιώματα"],
+      en: ["Next.js", "Hybrid RAG", "OpenAI", "Supabase", "B2B SaaS"],
+      el: ["Next.js", "Hybrid RAG", "OpenAI", "Supabase", "B2B SaaS"],
+    },
+    status: "production",
+    role: "contributor",
+    demoLink: "https://www.qbonet.com",
+  },
+  {
+    slug: "mikos-showroom",
+    title: "MIKOS Showroom Advisor",
+    description: {
+      en: "B2B AI showroom advisor and quoting workspace for an interiors & contract furniture brand: room photo staging with Gemini, deterministic pricing engine, catalog filtering, and separate Advisor / Client modes.",
+      el: "B2B AI σύμβουλος showroom και εργαλείο προσφορών για εταιρεία επίπλων και υφασμάτων: οπτικοποίηση χώρου πελάτη με Gemini, ντετερμινιστική μηχανή κοστολόγησης, φίλτρα καταλόγου και ξεχωριστή λειτουργία Συμβούλου / Πελάτη.",
+    },
+    problem: {
+      en: "Showroom consultants needed to turn a customer's room photo and square-meter budget into a visual proposal and accurate quote on the spot, without exposing wholesale margins on the client screen or letting an LLM invent prices.",
+      el: "Οι σύμβουλοι στο showroom έπρεπε να μετατρέπουν τη φωτογραφία του χώρου και το budget του πελάτη σε άμεση οπτική πρόταση και ακριβή προσφορά εκείνη τη στιγμή, χωρίς να φαίνονται τα περιθώρια κέρδους στην οθόνη του πελάτη και χωρίς να βγάζει τιμές το LLM.",
+    },
+    outcome: {
+      en: "A bilingual (EL/EN) tablet-first web app in Next.js and Supabase: before/after AI room staging and 2D floor plans via Gemini, deterministic TypeScript rules for color harmony and pricing, contract boards, and a Client mode that hides margins and watermarks renders until deposit approval.",
+      el: "Δίγλωσση (EL/EN) εφαρμογή σε Next.js και Supabase: σύγκριση Πριν/Μετά με AI φωτορεαλισμό και 2D κάτοψη μέσω Gemini, ντετερμινιστικοί κανόνες σε TypeScript για χρωματική αρμονία και κοστολόγηση, contract boards και λειτουργία Πελάτη που κρύβει κόστη και βάζει watermark μέχρι την προκαταβολή.",
+    },
+    image: "/mikos.png",
+    categories: ["ai", "business"],
+    tags: {
+      en: ["Next.js", "Gemini Vision", "B2B CRM", "Supabase"],
+      el: ["Next.js", "Gemini Vision", "B2B CRM", "Supabase"],
     },
     status: "live",
-    role: "contributor",
-    demoLink: "https://qbonet.vercel.app",
+    role: "built",
+    demoLink: "https://mikos-sa.vercel.app",
   },
   {
     slug: "callagent",
@@ -346,32 +371,6 @@ export const projects: Project[] = [
     status: "personal",
     role: "built",
   },
-  {
-    slug: "safecard-ergani",
-    title: "SafeCard Ergani",
-    description: {
-      en: "Payroll dashboard UI for ΕΡΓΑΝΗ / SafeCard-style workflows.",
-      el: "Dashboard μισθοδοσίας για ροές τύπου ΕΡΓΑΝΗ / SafeCard.",
-    },
-    problem: {
-      en: "HR screens for hours and employee cards need to look like Greek compliance, not a generic admin theme.",
-      el: "Οι οθόνες για ωράρια και κάρτες εργαζομένων πρέπει να μιλάνε τη γλώσσα της ελληνικής εργατικής νομοθεσίας, όχι ενός γενικού admin template.",
-    },
-    outcome: {
-      en: "A high-fidelity UI for cards, hours, and compliance-shaped flows.",
-      el: "Ένα προσεγμένο UI για κάρτες, ωράρια και ροές συμμόρφωσης.",
-    },
-    image: "/ergani.png",
-    categories: ["webapp"],
-    tags: {
-      en: ["Next.js", "Dashboard", "ΕΡΓΑΝΗ", "HR"],
-      el: ["Next.js", "Dashboard", "ΕΡΓΑΝΗ", "HR"],
-    },
-    status: "prototype",
-    role: "built",
-    demoLink: "https://ergani-safe-card.vercel.app",
-    githubLink: "https://github.com/dimitrispalamidas/ergani-safe-card",
-  },
 ]
 
 export function getProjectBySlug(slug: string): Project | undefined {
@@ -379,7 +378,13 @@ export function getProjectBySlug(slug: string): Project | undefined {
 }
 
 /** Case studies that also have a Greek page at /el/work/[slug]. */
-export const GREEK_CASE_STUDY_SLUGS: string[] = ["cloudfin", "callagent", "lazos"]
+export const GREEK_CASE_STUDY_SLUGS: string[] = [
+  "cloudfin",
+  "qbonet-copilot",
+  "mikos-showroom",
+  "callagent",
+  "lazos",
+]
 
 export function gridProjects(): Project[] {
   return projects.filter((project) => project.inGrid !== false)

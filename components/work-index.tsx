@@ -6,6 +6,7 @@ import { useLanguage } from "./language-provider"
 import { ProjectCover } from "./project-cover"
 import {
   cloudFinProjects,
+  GREEK_CASE_STUDY_SLUGS,
   personalProjects,
   PROJECT_ROLE_LABEL,
   PROJECT_STATUS_LABEL,
@@ -13,6 +14,11 @@ import {
 } from "@/lib/projects"
 
 function ProjectTile({ project, language, index }: { project: Project; language: "en" | "el"; index: number }) {
+  const caseHref =
+    language === "el" && GREEK_CASE_STUDY_SLUGS.includes(project.slug)
+      ? `/el/work/${project.slug}`
+      : `/work/${project.slug}`
+
   return (
     <motion.div
       initial={{ opacity: 0, y: 20 }}
@@ -22,7 +28,7 @@ function ProjectTile({ project, language, index }: { project: Project; language:
       className="h-full"
     >
       <Link
-        href={`/work/${project.slug}`}
+        href={caseHref}
         className="group flex flex-col h-full bg-white dark:bg-gray-800 rounded-lg overflow-hidden shadow-sm border border-gray-100 dark:border-gray-700 hover:shadow-md transition-shadow"
       >
         <div className="relative h-56 bg-gray-100 dark:bg-gray-900 overflow-hidden">
