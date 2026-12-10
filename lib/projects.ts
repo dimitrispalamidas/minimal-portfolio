@@ -366,6 +366,9 @@ export function getProjectBySlug(slug: string): Project | undefined {
   return projects.find((project) => project.slug === slug)
 }
 
+/** Case studies that also have a Greek page at /el/work/[slug]. */
+export const GREEK_CASE_STUDY_SLUGS: string[] = ["callagent", "lazos"]
+
 export function gridProjects(): Project[] {
   return projects.filter((project) => project.inGrid !== false)
 }

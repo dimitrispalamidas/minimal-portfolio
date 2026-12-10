@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next"
-import { projects } from "@/lib/projects"
+import { GREEK_CASE_STUDY_SLUGS, projects } from "@/lib/projects"
 import { SITE_ORIGIN } from "@/lib/site"
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -32,6 +32,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     ...projects.map((project) => ({
       url: `${SITE_ORIGIN}/work/${project.slug}`,
+      lastModified,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
+    ...GREEK_CASE_STUDY_SLUGS.map((slug) => ({
+      url: `${SITE_ORIGIN}/el/work/${slug}`,
       lastModified,
       changeFrequency: "monthly" as const,
       priority: 0.8,

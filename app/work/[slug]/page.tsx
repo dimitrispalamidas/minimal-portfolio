@@ -5,7 +5,7 @@ import { Footer } from "@/components/footer"
 import { JsonLd } from "@/components/json-ld"
 import { CaseStudy } from "@/components/case-study"
 import { workJsonLd } from "@/lib/json-ld"
-import { getProjectBySlug, projects } from "@/lib/projects"
+import { GREEK_CASE_STUDY_SLUGS, getProjectBySlug, projects } from "@/lib/projects"
 import { PERSON_NAME, SITE_ORIGIN } from "@/lib/site"
 
 type WorkPageProps = {
@@ -33,7 +33,18 @@ export async function generateMetadata({ params }: WorkPageProps): Promise<Metad
   return {
     title: project.title,
     description: project.description.en,
-    alternates: { canonical: `/work/${project.slug}` },
+    alternates: {
+      canonical: `/work/${project.slug}`,
+      ...(GREEK_CASE_STUDY_SLUGS.includes(project.slug)
+        ? {
+            languages: {
+              en: `/work/${project.slug}`,
+              el: `/el/work/${project.slug}`,
+              "x-default": `/work/${project.slug}`,
+            },
+          }
+        : {}),
+    },
     openGraph: {
       title: socialTitle,
       description: project.description.en,
