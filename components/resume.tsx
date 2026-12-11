@@ -76,8 +76,8 @@ export function Resume() {
           <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed mb-8">{t("resume.description")}</p>
           <Button asChild className="rounded-full gap-2">
             <a
-              href="/files/Dimitris_Palamidas_Full_Stack_AI_Engineer.pdf"
-              download="Dimitris_Palamidas_Full_Stack_AI_Engineer.pdf"
+              href="/files/dimitris-palamidas-full-stack-ai-engineer.pdf"
+              download="dimitris-palamidas-full-stack-ai-engineer.pdf"
             >
               <Download className="h-4 w-4" />
               {t("resume.download")}
