@@ -44,8 +44,8 @@ export function Projects() {
               <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">CloudFin</h3>
               <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed mb-4">
                 {language === "en"
-                  ? "Enterprise & public-sector AI: KPI evidence assessment & AI Coach, legal document LLM pipelines, passport KYC verification, and live AI voice support."
-                  : "Enterprise & public-sector AI: αξιολόγηση τεκμηρίων & AI Coach, LLM pipelines νομικών εγγράφων, ταυτοποίηση KYC και φωνητική υποστήριξη AI."}
+                  ? "Enterprise & public-sector AI: KPI evidence assessment & AI Coach, public-sector document LLM pipelines, passport KYC verification, and live AI voice support."
+                  : "Enterprise & public-sector AI: αξιολόγηση τεκμηρίων & AI Coach, LLM pipelines δημόσιων εγγράφων, ταυτοποίηση KYC και φωνητική υποστήριξη AI."}
               </p>
               <span className="mt-auto text-lg font-medium text-gray-900 dark:text-white group-hover:underline">
                 {language === "en" ? "View CloudFin work →" : "Δες τη δουλειά στη CloudFin →"}

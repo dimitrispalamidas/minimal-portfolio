@@ -52,12 +52,12 @@ export const projects: Project[] = [
       el: "Full-time AI Engineer στη CloudFin (AUSTRIACARD). Παραγωγικές πλατφόρμες LLM, pipelines εγγράφων, επαλήθευση ταυτότητας (KYC) και φωνητικοί AI agents υποστήριξης για το δημόσιο και για enterprise συστήματα.",
     },
     problem: {
-      en: "Public-sector and enterprise workflows run on messy uploads, scanned legal folders, identity documents, and high-volume support queues. Prototypes break on edge cases: unreadable files, uncertain OCR, strict institutional rules, and answers without schema or retrieval guards.",
-      el: "Οι ροές στο δημόσιο και σε μεγάλους οργανισμούς βασίζονται σε ετερογενή αρχεία, σαρωμένους νομικούς φακέλους, έγγραφα ταυτοποίησης και γραμμές υποστήριξης μεγάλου όγκου. Τα απλά prototypes σπάνε στις οριακές περιπτώσεις: κατεστραμμένα αρχεία, αβέβαιο OCR, αυστηροί θεσμικοί κανόνες και απαντήσεις χωρίς έλεγχο εγκυρότητας.",
+      en: "Public-sector and enterprise workflows run on messy uploads, scanned institutional folders, identity documents, and high-volume support queues. Prototypes break on edge cases: unreadable files, uncertain OCR, strict institutional rules, and answers without schema or retrieval guards.",
+      el: "Οι ροές στο δημόσιο και σε μεγάλους οργανισμούς βασίζονται σε ετερογενή αρχεία, σαρωμένους φακέλους δημόσιων εγγράφων, έγγραφα ταυτοποίησης και γραμμές υποστήριξης μεγάλου όγκου. Τα απλά prototypes σπάνε στις οριακές περιπτώσεις: κατεστραμμένα αρχεία, αβέβαιο OCR, αυστηροί θεσμικοί κανόνες και απαντήσεις χωρίς έλεγχο εγκυρότητας.",
     },
     outcome: {
-      en: "Three AI systems running in production (KPI evidence evaluation & AI Coach, legal document pipeline & MCP assistant, passport KYC verification) plus a multi-app AI voice support desk in active development, all backed by automated evaluation suites.",
-      el: "Τρία συστήματα AI σε παραγωγική λειτουργία (αξιολόγηση τεκμηρίων & AI Coach, pipeline δικαστικών εγγράφων & MCP assistant, ταυτοποίηση διαβατηρίων KYC) και μία πλατφόρμα φωνητικής υποστήριξης AI σε ενεργή ανάπτυξη, όλα με αυτοματοποιημένα evaluation suites.",
+      en: "Three AI systems running in production (KPI evidence evaluation & AI Coach, public-sector document pipeline & MCP assistant, passport KYC verification) plus a multi-app AI voice support desk in active development, all backed by automated evaluation suites.",
+      el: "Τρία συστήματα AI σε παραγωγική λειτουργία (αξιολόγηση τεκμηρίων & AI Coach, pipeline δημόσιων εγγράφων & MCP assistant, ταυτοποίηση διαβατηρίων KYC) και μία πλατφόρμα φωνητικής υποστήριξης AI σε ενεργή ανάπτυξη, όλα με αυτοματοποιημένα evaluation suites.",
     },
     programs: [
       {
@@ -73,13 +73,13 @@ export const projects: Project[] = [
       },
       {
         name: {
-          en: "Legal document LLM pipeline & MCP assistant",
-          el: "LLM pipeline δικαστικών εγγράφων & MCP assistant",
+          en: "Public-sector document LLM pipeline & MCP assistant",
+          el: "LLM pipeline δημόσιων εγγράφων & MCP assistant",
         },
         role: { en: "Core contributor · In production", el: "Core contributor · Σε production" },
         body: {
-          en: "High-volume legal document pipeline (FastAPI, Celery, Redis) running batch extraction on Google Vertex AI (Gemini), automated validation rules per document type, and escalation routing to human review. Paired with a streaming admin assistant built on Pydantic AI and Model Context Protocol (MCP) for live read-only SQL analytics, inline table previews, and Excel exports.",
-          el: "Pipeline μεγάλου όγκου δικαστικών εγγράφων (FastAPI, Celery, Redis) με μαζική εξαγωγή πεδίων σε Google Vertex AI (Gemini), αυτοματοποιημένους κανόνες ελέγχου ανά είδος εγγράφου και δρομολόγηση αποκλίσεων σε ανθρώπινο έλεγχο. Συνοδεύεται από streaming AI assistant στο admin dashboard (Pydantic AI και MCP) για ζωντανά read-only ερωτήματα στη βάση, προεπισκόπηση πινάκων και εξαγωγή σε Excel.",
+          en: "High-volume public-sector document pipeline (FastAPI, Celery, Redis) running batch extraction on Google Vertex AI (Gemini), automated validation rules per document type, and escalation routing to human review. Paired with a streaming admin assistant built on Pydantic AI and Model Context Protocol (MCP) for live read-only SQL analytics, inline table previews, and Excel exports.",
+          el: "Pipeline μεγάλου όγκου δημόσιων εγγράφων (FastAPI, Celery, Redis) με μαζική εξαγωγή πεδίων σε Google Vertex AI (Gemini), αυτοματοποιημένους κανόνες ελέγχου ανά είδος εγγράφου και δρομολόγηση αποκλίσεων σε ανθρώπινο έλεγχο. Συνοδεύεται από streaming AI assistant στο admin dashboard (Pydantic AI και MCP) για ζωντανά read-only ερωτήματα στη βάση, προεπισκόπηση πινάκων και εξαγωγή σε Excel.",
         },
       },
       {
@@ -274,16 +274,16 @@ export const projects: Project[] = [
     slug: "tinkerbell",
     title: "Tinkerbell",
     description: {
-      en: "Children's clothing and baptism e-shop for Kalamata: catalog, payments, shipping, admin. Live full-stack shop I built.",
-      el: "E-shop παιδικών και βαπτιστικών στην Καλαμάτα: κατάλογος, πληρωμές, αποστολές, διαχείριση. Full-stack κατάστημα σε λειτουργία, εξ ολοκλήρου δικό μου.",
+      en: "Children's clothing and baptism e-shop built for a local retailer in Kalamata: catalog, payments, shipping, and admin dashboard. The physical store has since closed, so it remains online as a live full-stack reference.",
+      el: "E-shop παιδικών και βαπτιστικών που έφτιαξα για τοπικό κατάστημα στην Καλαμάτα: κατάλογος, πληρωμές, αποστολές και admin dashboard. Η επιχείρηση έκλεισε αργότερα, οπότε μένει online ως ζωντανό full-stack demo.",
     },
     problem: {
       en: "A local shop needed to sell online without a heavyweight enterprise suite.",
       el: "Ένα τοπικό κατάστημα ήθελε να πουλάει online, χωρίς να μπλέξει με βαριά enterprise πλατφόρμα.",
     },
     outcome: {
-      en: "A working shop: catalog, payments, shipping, admin. The kind of product a real retailer can run.",
-      el: "Ένα κατάστημα που δουλεύει: κατάλογος, πληρωμές, αποστολές, διαχείριση. Κάτι που μπορεί να το τρέξει πραγματικός έμπορος, όχι απλώς μια βιτρίνα.",
+      en: "A complete working shop: catalog, payments, shipping, and admin. Even though the business later closed, the full-stack application remains live as a working reference.",
+      el: "Ένα ολοκληρωμένο κατάστημα που δουλεύει: κατάλογος, πληρωμές, αποστολές και διαχείριση. Παρότι η επιχείρηση έκλεισε στη συνέχεια, η εφαρμογή παραμένει live ως πλήρες demo.",
     },
     image: "/tinkerbell-live.png",
     categories: ["ecommerce"],
@@ -300,22 +300,22 @@ export const projects: Project[] = [
     slug: "kok-theoria",
     title: "ΚΟΚ Θεωρία",
     description: {
-      en: "Greek driving-theory PWA I built: practice by topic, timed mocks, streaks, ranking. Live product with accounts.",
-      el: "PWA για τη θεωρία του ΚΟΚ, δική μου: εξάσκηση ανά ενότητα, διαγωνίσματα με χρονόμετρο, σερί σωστών, κατάταξη. Προϊόν σε λειτουργία, με λογαριασμούς χρηστών.",
+      en: "Open-source Greek driving-theory PWA I built: practice by topic, timed mocks, streaks, and ranking. Live product with accounts and public code on GitHub.",
+      el: "Open-source PWA για τη θεωρία του ΚΟΚ που έφτιαξα από το μηδέν: εξάσκηση ανά ενότητα, διαγωνίσματα με χρονόμετρο, σερί σωστών και κατάταξη, με ανοιχτό κώδικα στο GitHub.",
     },
     problem: {
       en: "Learners cramming for the theory exam needed topic practice, timed mocks, and a reason to return.",
       el: "Όσοι διαβάζουν για τις εξετάσεις θεωρίας ήθελαν εξάσκηση ανά ενότητα, διαγωνίσματα με χρονόμετρο και έναν λόγο να ξαναμπούν την επόμενη μέρα.",
     },
     outcome: {
-      en: "A live PWA on the real ΚΟΚ material: topics, timed exams, streaks, ranking.",
-      el: "PWA στον αέρα, πάνω στο πραγματικό υλικό του ΚΟΚ: ενότητες, διαγωνίσματα με χρονόμετρο, σερί σωστών, κατάταξη.",
+      en: "A live open-source PWA on the real ΚΟΚ material: topics, timed exams, streaks, and ranking.",
+      el: "Open-source PWA στον αέρα, πάνω στο πραγματικό υλικό του ΚΟΚ: ενότητες, διαγωνίσματα με χρονόμετρο, σερί σωστών και κατάταξη.",
     },
     image: "/kok-theoria.png",
     categories: ["webapp"],
     tags: {
-      en: ["Next.js", "PWA", "Supabase", "Exams"],
-      el: ["Next.js", "PWA", "Supabase", "Διαγωνίσματα"],
+      en: ["Next.js", "Open Source", "PWA", "Supabase"],
+      el: ["Next.js", "Open Source", "PWA", "Supabase"],
     },
     status: "live",
     role: "built",
