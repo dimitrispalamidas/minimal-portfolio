@@ -17,6 +17,23 @@ import {
 } from "@/lib/site"
 
 const personImage = `${SITE_ORIGIN}/dimitrispalamidas.jpg`
+const portraitId = `${SITE_ORIGIN}/#portrait`
+
+function portraitImageObject(locale: Locale = "en") {
+  return {
+    "@type": "ImageObject",
+    "@id": portraitId,
+    url: personImage,
+    contentUrl: personImage,
+    width: 600,
+    height: 900,
+    encodingFormat: "image/jpeg",
+    caption:
+      locale === "el"
+        ? "Δημήτρης Παλαμίδας (Dimitris Palamidas), AI Engineer & Full Stack Developer στην Αθήνα"
+        : "Dimitris Palamidas (Δημήτρης Παλαμίδας), Full Stack & AI Engineer in Athens, Greece",
+  }
+}
 
 export type Locale = "en" | "el"
 
@@ -30,7 +47,7 @@ export function personNode(locale: Locale = "en") {
     name: PERSON_NAME,
     alternateName: "Δημήτρης Παλαμίδας",
     url: SITE_ORIGIN,
-    image: personImage,
+    image: portraitImageObject(locale),
     jobTitle: PERSON_JOB_TITLE,
     email: PERSON_EMAIL,
     telephone: PERSON_PHONE,
@@ -105,6 +122,7 @@ export function homeJsonLd(locale: Locale = "en") {
         isPartOf: { "@id": WEBSITE_ID },
         mainEntity: { "@id": PERSON_ID },
         about: { "@id": PERSON_ID },
+        primaryImageOfPage: { "@id": portraitId },
       },
       {
         "@type": "ProfessionalService",

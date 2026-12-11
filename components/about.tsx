@@ -22,25 +22,20 @@ export function About() {
         </motion.div>
 
         <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-          <motion.div
-            initial={{ opacity: 0, x: -20 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.5, delay: 0.2 }}
-            viewport={{ once: true }}
-            className="relative max-w-md mx-auto md:mx-0"
-          >
+          <div className="relative max-w-md mx-auto md:mx-0">
             <div className="absolute inset-0 border-2 border-gray-200 dark:border-gray-700 rounded-lg transform translate-x-4 translate-y-4"></div>
             <div className="relative overflow-hidden rounded-lg bg-gray-200 dark:bg-gray-800">
               <Image
                 src="/dimitrispalamidas.jpg"
-                alt="Dimitris Palamidas - Full Stack and AI Engineer in Athens, Greece"
+                alt="Dimitris Palamidas (Δημήτρης Παλαμίδας), Full Stack and AI Engineer in Athens, Greece"
                 width={600}
-                height={600}
+                height={900}
+                unoptimized
                 priority
                 className="w-full h-auto"
               />
             </div>
-          </motion.div>
+          </div>
 
           <motion.div
             initial={{ opacity: 0, x: 20 }}

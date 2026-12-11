@@ -11,6 +11,14 @@ export const DEFAULT_OG_IMAGE = {
   type: "image/png",
 } as const
 
+export const PORTRAIT_OG_IMAGE = {
+  url: `${SITE_ORIGIN}/dimitrispalamidas.jpg`,
+  width: 600,
+  height: 900,
+  alt: "Dimitris Palamidas (Δημήτρης Παλαμίδας), Full Stack & AI Engineer in Athens",
+  type: "image/jpeg",
+} as const
+
 export const baseMetadata: Metadata = {
   title: {
     default: defaultTitle,
@@ -59,7 +67,7 @@ export const baseMetadata: Metadata = {
     siteName: `${PERSON_NAME} Portfolio`,
     locale: "en_US",
     type: "website",
-    images: [DEFAULT_OG_IMAGE],
+    images: [DEFAULT_OG_IMAGE, PORTRAIT_OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
