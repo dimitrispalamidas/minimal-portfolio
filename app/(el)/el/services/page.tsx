@@ -3,6 +3,7 @@ import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { ServicesIndex } from "@/components/services-index"
 import { PERSON_NAME, SITE_ORIGIN } from "@/lib/site"
+import { DEFAULT_OG_IMAGE } from "@/lib/root-metadata"
 
 const title = "Υπηρεσίες AI & Full-Stack Ανάπτυξης | Αθήνα"
 const description =
@@ -25,6 +26,13 @@ export const metadata: Metadata = {
     url: `${SITE_ORIGIN}/el/services`,
     locale: "el_GR",
     type: "website",
+    images: [DEFAULT_OG_IMAGE],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${title} | ${PERSON_NAME}`,
+    description,
+    images: [DEFAULT_OG_IMAGE.url],
   },
 }
 

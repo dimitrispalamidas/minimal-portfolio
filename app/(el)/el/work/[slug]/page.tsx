@@ -7,6 +7,7 @@ import { CaseStudy } from "@/components/case-study"
 import { workJsonLd } from "@/lib/json-ld"
 import { GREEK_CASE_STUDY_SLUGS, getProjectBySlug } from "@/lib/projects"
 import { SITE_ORIGIN } from "@/lib/site"
+import { DEFAULT_OG_IMAGE } from "@/lib/root-metadata"
 
 type GreekWorkPageProps = {
   params: Promise<{ slug: string }>
@@ -45,11 +46,13 @@ export async function generateMetadata({ params }: GreekWorkPageProps): Promise<
       url: `${SITE_ORIGIN}/el/work/${project.slug}`,
       locale: "el_GR",
       type: "article",
+      images: [DEFAULT_OG_IMAGE],
     },
     twitter: {
       card: "summary_large_image",
       title: project.title,
       description: project.description.el,
+      images: [DEFAULT_OG_IMAGE.url],
     },
   }
 }

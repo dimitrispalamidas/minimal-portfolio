@@ -7,6 +7,7 @@ import { ServiceDetail } from "@/components/service-detail"
 import { serviceJsonLd } from "@/lib/json-ld"
 import { getServiceBySlug, services } from "@/lib/services"
 import { PERSON_NAME, SITE_ORIGIN } from "@/lib/site"
+import { DEFAULT_OG_IMAGE } from "@/lib/root-metadata"
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -40,6 +41,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       url,
       locale: "el_GR",
       type: "website",
+      images: [DEFAULT_OG_IMAGE],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${service.metaTitle.el} | ${PERSON_NAME}`,
+      description: service.metaDescription.el,
+      images: [DEFAULT_OG_IMAGE.url],
     },
   }
 }
