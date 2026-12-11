@@ -1,7 +1,7 @@
 import type { Metadata } from "next"
 import { PERSON_NAME, SITE_ORIGIN } from "@/lib/site"
 
-export const defaultTitle = `${PERSON_NAME} | AI & Full Stack Engineer, Athens`
+export const defaultTitle = `${PERSON_NAME} | AI Engineer & Full Stack, Athens`
 
 export const DEFAULT_OG_IMAGE = {
   url: `${SITE_ORIGIN}/og-image.png`,
@@ -25,7 +25,7 @@ export const baseMetadata: Metadata = {
     template: `%s | ${PERSON_NAME}`,
   },
   description:
-    "AI & Full Stack Engineer in Athens, Greece. Available for freelance work: production LLM systems, AI agents, RAG, Document AI, and Next.js/Python apps.",
+    "AI Engineer & Full Stack Developer in Athens, Greece. Freelance production LLM systems, AI agents, RAG, Document AI, web apps, and booking platforms.",
   icons: {
     icon: [
       { url: "/favicon.png", sizes: "192x192", type: "image/png" },
