@@ -62,7 +62,7 @@ export function Resume() {
   ]
 
   return (
-    <section id="resume" className="py-20">
+    <section id="resume" className="py-20 bg-gray-50 dark:bg-gray-900">
       <div className="container mx-auto px-4">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -76,8 +76,8 @@ export function Resume() {
           <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed mb-8">{t("resume.description")}</p>
           <Button asChild className="rounded-full gap-2">
             <a
-              href="/files/Dimitris_Palamidas_Full_Stack_AI_Engineer.pdf"
-              download="Dimitris_Palamidas_Full_Stack_AI_Engineer.pdf"
+              href="/files/dimitris-palamidas-full-stack-ai-engineer.pdf"
+              download="dimitris-palamidas-full-stack-ai-engineer.pdf"
             >
               <Download className="h-4 w-4" />
               {t("resume.download")}

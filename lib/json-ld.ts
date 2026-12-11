@@ -1,4 +1,5 @@
 import { gridProjects, personalProjects } from "@/lib/projects"
+import { homeFaqs } from "@/lib/home-faq"
 import type { ServiceOffering } from "@/lib/services"
 import type { Article } from "@/lib/articles"
 import {
@@ -164,6 +165,19 @@ export function homeJsonLd(locale: Locale = "en") {
                 "Voice AI agents",
                 "Intelligent document processing",
               ],
+      },
+      {
+        "@type": "FAQPage",
+        "@id": `${pageUrl}#faq`,
+        inLanguage: locale,
+        mainEntity: homeFaqs.map((faq) => ({
+          "@type": "Question",
+          name: faq.question[locale],
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: faq.answer[locale],
+          },
+        })),
       },
     ],
   }

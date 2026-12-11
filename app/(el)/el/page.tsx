@@ -4,6 +4,7 @@ import { Hero } from "@/components/hero"
 import { About } from "@/components/about"
 import { Skills } from "@/components/skills"
 import { Projects } from "@/components/projects"
+import { HomeServices, HomeFaq } from "@/components/home-services-faq"
 import { Resume } from "@/components/resume"
 import { Contact } from "@/components/contact"
 import { Footer } from "@/components/footer"
@@ -12,9 +13,9 @@ import { homeJsonLd } from "@/lib/json-ld"
 import { SITE_ORIGIN } from "@/lib/site"
 import { DEFAULT_OG_IMAGE, PORTRAIT_OG_IMAGE } from "@/lib/root-metadata"
 
-const title = "Δημήτρης Παλαμίδας | AI Engineer & Freelance Full Stack Portfolio, Αθήνα"
+const title = "Δημήτρης Παλαμίδας | AI & Full Stack Engineer, Αθήνα"
 const description =
-  "Δημήτρης Παλαμίδας, Μηχανικός Τεχνητής Νοημοσύνης (AI Engineer) και Full Stack Developer στην Αθήνα. Συστήματα LLM, AI agents, RAG, Document AI, αυτοματισμοί επιχειρήσεων, e-shops και web εφαρμογές σε Python, FastAPI και Next.js. Διαθέσιμος για freelance έργα στην Ελλάδα και απομακρυσμένα."
+  "AI Engineer & Full Stack Developer στην Αθήνα. Freelance έργα σε AI agents, RAG, Document AI, web εφαρμογές και e-shops με Python, FastAPI και Next.js."
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -66,7 +67,9 @@ export default function GreekHome() {
         <About />
         <Projects />
         <Skills />
+        <HomeServices locale="el" />
         <Resume />
+        <HomeFaq locale="el" />
         <Contact />
       </main>
       <Footer />

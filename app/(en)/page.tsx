@@ -4,6 +4,7 @@ import { Hero } from "@/components/hero"
 import { About } from "@/components/about"
 import { Skills } from "@/components/skills"
 import { Projects } from "@/components/projects"
+import { HomeServices, HomeFaq } from "@/components/home-services-faq"
 import { Resume } from "@/components/resume"
 import { Contact } from "@/components/contact"
 import { Footer } from "@/components/footer"
@@ -31,7 +32,9 @@ export default function Home() {
         <About />
         <Projects />
         <Skills />
+        <HomeServices locale="en" />
         <Resume />
+        <HomeFaq locale="en" />
         <Contact />
       </main>
       <Footer />
