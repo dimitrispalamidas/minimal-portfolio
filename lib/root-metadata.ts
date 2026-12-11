@@ -1,20 +1,9 @@
-import { Inter } from "next/font/google"
-import "./globals.css"
-import { ThemeProvider } from "@/components/theme-provider"
-import { LanguageProvider } from "@/components/language-provider"
-import { ReactNode } from "react"
-import { Toaster } from "@/components/ui/toaster"
 import type { Metadata } from "next"
-import { Analytics } from "@vercel/analytics/react"
-import { JsonLd } from "@/components/json-ld"
-import { websiteJsonLd } from "@/lib/json-ld"
-import { PERSON_JOB_TITLE, PERSON_NAME, SITE_ORIGIN } from "@/lib/site"
+import { PERSON_NAME, SITE_ORIGIN } from "@/lib/site"
 
-const inter = Inter({ subsets: ["latin", "greek"] })
+export const defaultTitle = `${PERSON_NAME} | AI Engineer & Freelance Full Stack Portfolio, Athens`
 
-const defaultTitle = `${PERSON_NAME} | AI Engineer & Freelance Full Stack Portfolio, Athens`
-
-export const metadata: Metadata = {
+export const baseMetadata: Metadata = {
   title: {
     default: defaultTitle,
     template: `%s | ${PERSON_NAME}`,
@@ -77,21 +66,4 @@ export const metadata: Metadata = {
   verification: {
     google: "r-jB5H88Xpu4DdV-CdFwBga0675VQ-fiMFQ91_KzJLE",
   },
-}
-
-export default function RootLayout({ children }: { children: ReactNode }) {
-  return (
-    <html lang="en" suppressHydrationWarning>
-      <body className={inter.className} suppressHydrationWarning>
-        <JsonLd data={websiteJsonLd()} />
-        <ThemeProvider attribute="class" defaultTheme="light" enableSystem disableTransitionOnChange>
-          <LanguageProvider>
-            {children}
-            <Toaster />
-          </LanguageProvider>
-        </ThemeProvider>
-        <Analytics />
-      </body>
-    </html>
-  )
 }

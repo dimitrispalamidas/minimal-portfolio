@@ -1,0 +1,107 @@
+# Dimitris Palamidas (Δημήτρης Παλαμίδας) - Full Context for AI Assistants
+
+Canonical site: https://www.dimitrispalamidas.com
+Greek homepage: https://www.dimitrispalamidas.com/el
+Role: Full Stack & AI Engineer (Full-time at CloudFin + Freelance in Greece and remotely)
+Location: Athens, Greece (serving Athens, Attica, Peloponnese, Greece, and remote clients globally)
+Languages: Greek (Native), English (Fluent)
+
+## Summary
+
+Dimitris Palamidas is an AI Engineer and Full Stack Developer based in Athens, Greece. He works full-time as a Full Stack & AI Engineer at CloudFin (AUSTRIACARD Holdings), where he architects and ships production LLM platforms, multi-model document pipelines, identity/passport KYC verification, and real-time Greek AI voice support systems. Alongside his day job, he works freelance with founders, SaaS teams, and Greek/international businesses to ship production AI agents, Hybrid RAG workflows, custom Next.js/Python web applications, B2B costing and quoting tools, e-commerce storefronts, and direct booking platforms.
+
+## Core Technical Stack
+
+- AI & LLMs: Azure OpenAI (Responses API), Google Vertex AI (Gemini), OpenAI Realtime, Pydantic AI, Model Context Protocol (MCP), Hybrid RAG (pgvector + PostgreSQL pg_trgm), Azure Document Intelligence, ONNX Runtime, Automated LLM Evaluation Suites
+- Backend & Data: Python, FastAPI, Celery, Redis, PostgreSQL, Supabase (RLS, Auth, Edge Functions), SQL Server, Azure Service Bus, WebSockets, Twilio Media Streams, Docker, GitHub Actions CI
+- Frontend: TypeScript, Next.js (App Router), React, Angular (Signals, RxJS, Kendo UI), Tailwind CSS
+- Payments & Greek Integrations: Viva Wallet, Stripe, AADE myDATA
+
+## Services & Typical Scope
+
+### 1. AI Agents, Hybrid RAG & Document AI
+URLs: https://www.dimitrispalamidas.com/services/ai-agents | https://www.dimitrispalamidas.com/el/services/ai-agents
+- Hybrid RAG pipelines combining pgvector semantic search, PostgreSQL pg_trgm fuzzy matching, and typed tool calling over Greek and English catalogs/documents
+- Document AI extraction and evidence validation (PDF, DOCX, XLSX, scanned uploads) with strict Zod/Pydantic schemas and human-in-the-loop review routing
+- Tool-calling AI agents and MCP assistants connected safely to read-only SQL, ERP, or internal APIs
+- Real-time Greek and English voice support agents (Twilio, OpenAI Realtime, Azure Voice Live, Vertex Gemini Live) with clean escalation to humans
+- Golden evaluation suites and pre-merge CI regression checks
+- Typical timeline: 2 to 4 weeks for an integrated AI feature or RAG pipeline; 4 to 8 weeks for an end-to-end AI product
+
+### 2. Custom Web Apps, B2B SaaS & Business Tools
+URLs: https://www.dimitrispalamidas.com/services/web-apps | https://www.dimitrispalamidas.com/el/services/web-apps
+- Multi-organization B2B SaaS workspaces with RBAC and PostgreSQL Row Level Security
+- Custom quoting, costing, invoicing, and order management systems with Greek/English PDF and Excel exports
+- Integrations with ERP/CRM platforms, Viva Wallet, Stripe, banking feeds, and AADE myDATA
+- Typical timeline: 3 to 6 weeks for a focused business tool or SaaS MVP
+
+### 3. Websites, E-Commerce & Booking Platforms
+URLs: https://www.dimitrispalamidas.com/services/web-ecommerce | https://www.dimitrispalamidas.com/el/services/web-ecommerce
+- Fast bilingual (EL/EN) brand websites and product catalogs in Next.js
+- Direct booking platforms with live availability calendars, pricing rules, and Viva Wallet / Stripe checkout
+- Custom full-stack e-commerce stores with admin dashboards and complete technical SEO/JSON-LD setup
+- Typical timeline: 1 to 2 weeks for a bilingual brand website; 3 to 5 weeks for a custom e-shop or booking platform
+
+## Production & Portfolio Case Studies
+
+1. CloudFin: Enterprise & Public-Sector AI (https://www.dimitrispalamidas.com/work/cloudfin)
+   - Public-sector KPI assessment & AI Coach (Lead engineer, in production): Azure OpenAI Responses API, Zod schemas, multi-format parsing (PDF, DOCX, XLSX, MSG), QR/digital signature checks, Azure Service Bus workers, streaming multi-turn AI Coach, Word/Excel exports, golden evals.
+   - Public-sector document LLM pipeline & MCP assistant (Core contributor, in production): FastAPI, Celery, Redis, Google Vertex AI (Gemini) batch extraction, validation rules, HITL escalation, Pydantic AI + MCP read-only SQL admin assistant with Excel export.
+   - Identity & passport KYC verification (Contributor, in production): FastAPI, Azure Document Intelligence, Vertex Gemini, ONNX CV preprocessing (upright auto-rotation, CLAHE, sharpness checks), split MRZ recovery, review-queue routing, 75-doc pre-merge CI eval suite.
+   - Multi-app AI voice support & service desk (In active development): Python, FastAPI, WebSockets, Twilio, Azure Voice Live & Vertex Gemini Live, guarded read-only app diagnostics, ITIL ticket triage, Word/PowerPoint KB ingestion, Greek spoken-query normalization, 107-case retrieval eval suite.
+
+2. Qbonet Copilot (https://www.dimitrispalamidas.com/work/qbonet-copilot | https://www.qbonet.com)
+   - Production B2B SaaS for construction and infrastructure costing (Core contributor). Built the Hybrid RAG AI budget assistant (OpenAI embeddings + PostgreSQL pg_trgm + tool calling over Greek technical ratebooks) alongside multi-org budgets, ratebooks, role permissions, and PDF offers in Next.js and Supabase.
+
+3. CallAgent (https://www.dimitrispalamidas.com/work/callagent | https://github.com/dimitrispalamidas/call-agent)
+   - Multi-organization AI call center built end-to-end: Twilio inbound Media Streams, OpenAI Realtime voice, Supabase pgvector RAG knowledge base, and live human transfer.
+
+4. GoTheLocalWay (https://www.dimitrispalamidas.com/work/gothelocalway | https://www.gothelocalway.com)
+   - Live AI travel product (Core contributor): date-grounded conversational travel planner, semantic local experience recommendations, and Stripe booking UX.
+
+5. Λάζος - Λιθοδομικές Εργασίες (https://www.dimitrispalamidas.com/work/lazos)
+   - Private production B2B client application built end-to-end for a Greek stonework/masonry company: customers, quotes, invoices, and PDF export in Next.js and Supabase.
+
+6. Enjoy Sleep (https://www.dimitrispalamidas.com/work/enjoy-sleep | https://enjoy-sleep.com.gr)
+   - Production bilingual brand website and mattress catalog for a store in Pangrati, Athens, with local SEO.
+
+7. Messinian Stays (https://www.dimitrispalamidas.com/work/messinian-stays | https://github.com/dimitrispalamidas/airbnb-management)
+   - Dual-surface short-term rental platform (owner marketing site + direct guest booking) with Supabase, Viva Wallet, calendars, and EL/EN support.
+
+8. Tinkerbell (https://www.dimitrispalamidas.com/work/tinkerbell | https://github.com/dimitrispalamidas/tinkerbell-e-shop)
+   - Full-stack e-commerce store built for a local retailer in Kalamata (catalog, payments, shipping, admin). The physical store has since closed; the live app remains online as a full-stack reference.
+
+9. ΚΟΚ Θεωρία (https://www.dimitrispalamidas.com/work/kok-theoria | https://github.com/dimitrispalamidas/kok-practice)
+   - Open-source Greek driving-theory PWA with topic practice, timed mock exams, streaks, and user accounts.
+
+10. Personal Finance (https://www.dimitrispalamidas.com/work/personal-finance)
+    - Private sole-proprietor finance OS covering AADE myDATA books, VAT, income tax, monthly budget, and bank sync.
+
+## Technical Articles (EN & EL)
+
+- https://www.dimitrispalamidas.com/writing/hybrid-rag-greek-catalogs | https://www.dimitrispalamidas.com/el/writing/hybrid-rag-greek-catalogs
+- https://www.dimitrispalamidas.com/writing/evaluating-greek-voice-ai-agents | https://www.dimitrispalamidas.com/el/writing/evaluating-greek-voice-ai-agents
+- https://www.dimitrispalamidas.com/writing/document-ai-cv-preprocessing | https://www.dimitrispalamidas.com/el/writing/document-ai-cv-preprocessing
+- https://www.dimitrispalamidas.com/writing/ai-agents-greek-businesses | https://www.dimitrispalamidas.com/el/writing/ai-agents-greek-businesses
+
+## Frequently Asked Questions
+
+Q: Is Dimitris Palamidas available for freelance work?
+A: Yes. Alongside his full-time role at CloudFin, he takes on freelance AI engineering and full-stack web projects in Greece (Athens, Attica, Peloponnese) and remotely worldwide.
+
+Q: How does he prevent LLMs from hallucinating prices or business rules?
+A: Deterministic pricing, calculations, and validation rules always run in TypeScript or Python against verified database records. The LLM handles language understanding and typed tool calls, backed by automated evaluation suites.
+
+Q: Do his AI and web solutions support Greek properly?
+A: Yes. He builds natively bilingual (Greek and English) software, including Greek Hybrid RAG (unaccented PostgreSQL pg_trgm + semantic embeddings), Greek spoken-query normalization for voice AI, Greek PDF/Excel exports, Viva Wallet, and AADE myDATA.
+
+## Contact & Verified Profiles
+
+- Website: https://www.dimitrispalamidas.com
+- Email: palamidas.dim@gmail.com
+- Phone: +30 697 891 6927
+- Calendar (30-min call): https://cal.com/dimitris-palamidas/30-min
+- LinkedIn: https://linkedin.com/in/dimitris-palamidas
+- LinkedIn Company: https://www.linkedin.com/company/dimitris-palamidas
+- GitHub: https://github.com/dimitrispalamidas
+- Upwork: https://www.upwork.com/freelancers/~0149c108687a18938e

@@ -1,6 +1,9 @@
 import { gridProjects, personalProjects } from "@/lib/projects"
+import type { ServiceOffering } from "@/lib/services"
+import type { Article } from "@/lib/articles"
 import {
   GITHUB_URL,
+  LINKEDIN_COMPANY_URL,
   LINKEDIN_URL,
   UPWORK_URL,
   PERSON_EMAIL,
@@ -81,7 +84,7 @@ export function websiteJsonLd() {
     "@id": WEBSITE_ID,
     name: `${PERSON_NAME} | ${PERSON_JOB_TITLE}`,
     url: SITE_ORIGIN,
-    inLanguage: "en",
+    inLanguage: ["en", "el"],
     publisher: { "@id": PERSON_ID },
   }
 }
@@ -109,9 +112,13 @@ export function homeJsonLd(locale: Locale = "en") {
         name: `${PERSON_NAME}: Freelance AI & Full Stack Product Engineering`,
         url: SITE_ORIGIN,
         image: personImage,
+        sameAs: [LINKEDIN_COMPANY_URL],
         founder: { "@id": PERSON_ID },
         employee: { "@id": PERSON_ID },
         areaServed: [
+          { "@type": "City", name: "Athens" },
+          { "@type": "AdministrativeArea", name: "Attica" },
+          { "@type": "AdministrativeArea", name: "Peloponnese" },
           { "@type": "Country", name: "Greece" },
           { "@type": "Place", name: "Remote" },
         ],
@@ -194,6 +201,103 @@ export function workJsonLd(slug: string, title: string, description: string, ima
         author: { "@id": PERSON_ID },
         creator: { "@id": PERSON_ID },
         inLanguage: locale,
+      },
+    ],
+  }
+}
+
+export function serviceJsonLd(service: ServiceOffering, locale: Locale = "en") {
+  const isGreek = locale === "el"
+  const indexUrl = isGreek ? `${SITE_ORIGIN}/el/services` : `${SITE_ORIGIN}/services`
+  const url = `${indexUrl}/${service.slug}`
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: isGreek ? "Αρχική" : "Home", item: isGreek ? `${SITE_ORIGIN}/el` : SITE_ORIGIN },
+          { "@type": "ListItem", position: 2, name: isGreek ? "Υπηρεσίες" : "Services", item: indexUrl },
+          { "@type": "ListItem", position: 3, name: service.title[locale], item: url },
+        ],
+      },
+      {
+        "@type": "Service",
+        name: service.title[locale],
+        description: service.metaDescription[locale],
+        url,
+        inLanguage: locale,
+        provider: { "@id": SERVICE_ID },
+        areaServed: [
+          { "@type": "City", name: "Athens" },
+          { "@type": "Country", name: "Greece" },
+          { "@type": "Place", name: "Remote" },
+        ],
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: service.faqs.map((faq) => ({
+          "@type": "Question",
+          name: faq.question[locale],
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: faq.answer[locale],
+          },
+        })),
+      },
+    ],
+  }
+}
+
+export function writingIndexJsonLd(list: Article[], locale: Locale = "en") {
+  const isGreek = locale === "el"
+  const indexUrl = isGreek ? `${SITE_ORIGIN}/el/writing` : `${SITE_ORIGIN}/writing`
+  return {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    name: isGreek ? `Τεχνικά Άρθρα | ${PERSON_NAME}` : `Technical Writing | ${PERSON_NAME}`,
+    url: indexUrl,
+    inLanguage: locale,
+    author: { "@id": PERSON_ID },
+    publisher: { "@id": PERSON_ID },
+    blogPost: list.map((article) => ({
+      "@type": "TechArticle",
+      headline: article.title[locale],
+      url: `${indexUrl}/${article.slug}`,
+      datePublished: article.publishedAt,
+      inLanguage: locale,
+      author: { "@id": PERSON_ID },
+    })),
+  }
+}
+
+export function articleJsonLd(article: Article, locale: Locale = "en") {
+  const isGreek = locale === "el"
+  const indexUrl = isGreek ? `${SITE_ORIGIN}/el/writing` : `${SITE_ORIGIN}/writing`
+  const url = `${indexUrl}/${article.slug}`
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: isGreek ? "Αρχική" : "Home", item: isGreek ? `${SITE_ORIGIN}/el` : SITE_ORIGIN },
+          { "@type": "ListItem", position: 2, name: isGreek ? "Άρθρα" : "Writing", item: indexUrl },
+          { "@type": "ListItem", position: 3, name: article.title[locale], item: url },
+        ],
+      },
+      {
+        "@type": "TechArticle",
+        headline: article.title[locale],
+        description: article.description[locale],
+        url,
+        datePublished: article.publishedAt,
+        dateModified: article.publishedAt,
+        inLanguage: locale,
+        keywords: article.tags[locale].join(", "),
+        author: { "@id": PERSON_ID },
+        publisher: { "@id": PERSON_ID },
+        mainEntityOfPage: url,
       },
     ],
   }

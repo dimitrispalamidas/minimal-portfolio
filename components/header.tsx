@@ -28,11 +28,11 @@ export function Header() {
   }, [])
 
   const links = [
-    { href: "#about", en: "About", el: "Σχετικά" },
-    { href: "#projects", en: "Work", el: "Έργα" },
-    { href: "#skills", en: "Skills", el: "Δεξιότητες" },
-    { href: "#resume", en: "Experience", el: "Εμπειρία" },
-    { href: "#contact", en: "Contact", el: "Επικοινωνία" },
+    { href: `${basePath}/#about`, en: "About", el: "Σχετικά" },
+    { href: `${basePath}/#projects`, en: "Work", el: "Έργα" },
+    { href: language === "el" ? "/el/services" : "/services", en: "Services", el: "Υπηρεσίες" },
+    { href: language === "el" ? "/el/writing" : "/writing", en: "Writing", el: "Άρθρα" },
+    { href: `${basePath}/#contact`, en: "Contact", el: "Επικοινωνία" },
   ]
 
   return (
@@ -66,7 +66,7 @@ export function Header() {
             {links.map((link) => (
               <Link
                 key={link.href}
-                href={`${basePath}/${link.href}`}
+                href={link.href}
                 className="text-sm font-medium text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white transition-colors"
               >
                 {language === "en" ? link.en : link.el}
@@ -138,7 +138,7 @@ export function Header() {
           {links.map((link) => (
             <Link
               key={link.href}
-              href={`${basePath}/${link.href}`}
+              href={link.href}
               className="block px-4 py-3 text-sm font-medium text-gray-600 dark:text-gray-300"
               onClick={() => setIsMobileMenuOpen(false)}
             >

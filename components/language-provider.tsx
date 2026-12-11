@@ -194,6 +194,42 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
       if (slug && GREEK_CASE_STUDY_SLUGS.includes(slug)) {
         router.push(`/el/work/${slug}`)
       }
+      return
+    }
+    if (pathname === "/services" && next === "el") {
+      router.push("/el/services")
+      return
+    }
+    if (pathname === "/el/services" && next === "en") {
+      router.push("/services")
+      return
+    }
+    if (pathname?.startsWith("/el/services/") && next === "en") {
+      const slug = pathname.slice("/el/services/".length).split("/")[0]
+      router.push(slug ? `/services/${slug}` : "/services")
+      return
+    }
+    if (pathname?.startsWith("/services/") && next === "el") {
+      const slug = pathname.slice("/services/".length).split("/")[0]
+      router.push(slug ? `/el/services/${slug}` : "/el/services")
+      return
+    }
+    if (pathname === "/writing" && next === "el") {
+      router.push("/el/writing")
+      return
+    }
+    if (pathname === "/el/writing" && next === "en") {
+      router.push("/writing")
+      return
+    }
+    if (pathname?.startsWith("/el/writing/") && next === "en") {
+      const slug = pathname.slice("/el/writing/".length).split("/")[0]
+      router.push(slug ? `/writing/${slug}` : "/writing")
+      return
+    }
+    if (pathname?.startsWith("/writing/") && next === "el") {
+      const slug = pathname.slice("/writing/".length).split("/")[0]
+      router.push(slug ? `/el/writing/${slug}` : "/el/writing")
     }
   }
 
