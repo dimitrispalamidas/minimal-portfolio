@@ -1,32 +1,36 @@
-# Minimal Portfolio
+# Dimitris Palamidas: Portfolio & Technical Site
 
-*Automatically synced with your [v0.dev](https://v0.dev) deployments*
+Personal portfolio, service pages, case studies, and technical writing of **Dimitris Palamidas**, Full Stack & AI Engineer based in Athens, Greece.
 
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/dimitris-projects-624c2678/v0-minimal-portfolio-site)
-[![Built with v0](https://img.shields.io/badge/Built%20with-v0.dev-black?style=for-the-badge)](https://v0.dev/chat/projects/IdeQUpcEoWJ)
+- **Live site (EN):** [dimitrispalamidas.com](https://www.dimitrispalamidas.com)
+- **Greek version (EL):** [dimitrispalamidas.com/el](https://www.dimitrispalamidas.com/el)
+- **Services:** [dimitrispalamidas.com/services](https://www.dimitrispalamidas.com/services)
+- **Technical Writing:** [dimitrispalamidas.com/writing](https://www.dimitrispalamidas.com/writing)
+- **AI Agent Context:** [llms.txt](https://www.dimitrispalamidas.com/llms.txt) | [llms-full.txt](https://www.dimitrispalamidas.com/llms-full.txt)
 
-## Overview
+## Architecture & Highlights
 
-This repository will stay in sync with your deployed chats on [v0.dev](https://v0.dev).
-Any changes you make to your deployed app will be automatically pushed to this repository from [v0.dev](https://v0.dev).
+- **Next.js 15 (App Router) + React 19 + TypeScript + Tailwind CSS**, fully statically generated (SSG) on Vercel.
+- **True bilingual SSR (`<html lang="en">` / `<html lang="el">`)** via `(en)` and `(el)` route groups with bidirectional `hreflang` alternates (`en`, `el`, `x-default`).
+- **Structured Data (JSON-LD):** `WebSite`, `Person`, `ProfilePage`, `ProfessionalService`, `Service`, `FAQPage`, `CreativeWork`, `TechArticle`, and `BreadcrumbList`.
+- **GEO & Instant Indexing:** `llms.txt`, `llms-full.txt`, dynamic `sitemap.xml`, `robots.txt`, and `IndexNow` submission (`npm run ping:indexnow`).
 
-## Deployment
+## Local Development
 
-Your project is live at:
+```bash
+pnpm install
+pnpm dev
+```
 
-**[https://vercel.com/dimitris-projects-624c2678/v0-minimal-portfolio-site](https://vercel.com/dimitris-projects-624c2678/v0-minimal-portfolio-site)**
+Build and typecheck:
 
-## Build your app
+```bash
+npx tsc --noEmit
+pnpm build
+```
 
-Continue building your app on:
+## Contact
 
-**[https://v0.dev/chat/projects/IdeQUpcEoWJ](https://v0.dev/chat/projects/IdeQUpcEoWJ)**
-
-## How It Works
-
-1. Create and modify your project using [v0.dev](https://v0.dev)
-2. Deploy your chats from the v0 interface
-3. Changes are automatically pushed to this repository
-4. Vercel deploys the latest version from this repository
-
-TEST
+- Website: [dimitrispalamidas.com](https://www.dimitrispalamidas.com)
+- LinkedIn: [linkedin.com/in/dimitris-palamidas](https://linkedin.com/in/dimitris-palamidas)
+- Upwork: [upwork.com/freelancers/~0149c108687a18938e](https://www.upwork.com/freelancers/~0149c108687a18938e)
