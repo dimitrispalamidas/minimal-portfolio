@@ -7,6 +7,7 @@ import { ArticleDetail } from "@/components/article-detail"
 import { articleJsonLd } from "@/lib/json-ld"
 import { articles, getArticleBySlug } from "@/lib/articles"
 import { PERSON_NAME, SITE_ORIGIN } from "@/lib/site"
+import { DEFAULT_OG_IMAGE } from "@/lib/root-metadata"
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -42,11 +43,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       type: "article",
       publishedTime: article.publishedAt,
       authors: [PERSON_NAME],
+      images: [DEFAULT_OG_IMAGE],
     },
     twitter: {
       card: "summary_large_image",
       title: `${article.title.en} | ${PERSON_NAME}`,
       description: article.description.en,
+      images: [DEFAULT_OG_IMAGE.url],
     },
   }
 }
