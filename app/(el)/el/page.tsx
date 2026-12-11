@@ -10,7 +10,7 @@ import { Footer } from "@/components/footer"
 import { JsonLd } from "@/components/json-ld"
 import { homeJsonLd } from "@/lib/json-ld"
 import { SITE_ORIGIN } from "@/lib/site"
-import { DEFAULT_OG_IMAGE } from "@/lib/root-metadata"
+import { DEFAULT_OG_IMAGE, PORTRAIT_OG_IMAGE } from "@/lib/root-metadata"
 
 const title = "Δημήτρης Παλαμίδας | AI Engineer & Freelance Full Stack Portfolio, Αθήνα"
 const description =
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     locale: "el_GR",
     alternateLocale: ["en_US"],
     type: "website",
-    images: [DEFAULT_OG_IMAGE],
+    images: [DEFAULT_OG_IMAGE, PORTRAIT_OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
