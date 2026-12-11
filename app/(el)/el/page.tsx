@@ -13,7 +13,7 @@ import { homeJsonLd } from "@/lib/json-ld"
 import { SITE_ORIGIN } from "@/lib/site"
 import { DEFAULT_OG_IMAGE, PORTRAIT_OG_IMAGE } from "@/lib/root-metadata"
 
-const title = "Δημήτρης Παλαμίδας | AI & Full Stack Engineer, Αθήνα"
+const title = "Δημήτρης Παλαμίδας | AI Engineer & Full Stack, Αθήνα"
 const description =
   "AI Engineer & Full Stack Developer στην Αθήνα. Freelance έργα σε AI agents, RAG, Document AI, web εφαρμογές και e-shops με Python, FastAPI και Next.js."
 
