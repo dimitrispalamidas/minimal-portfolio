@@ -10,7 +10,7 @@ export function HomeServices({ locale }: { locale: Locale }) {
   const writingHref = isEl ? "/el/writing" : "/writing"
 
   return (
-    <section id="services" className="py-20 bg-white dark:bg-gray-950">
+    <section id="services" className="py-20 bg-gray-50 dark:bg-gray-900">
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center mb-16">
           <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-4">
@@ -29,7 +29,7 @@ export function HomeServices({ locale }: { locale: Locale }) {
             <Link
               key={service.slug}
               href={`${servicesPrefix}/${service.slug}`}
-              className="group flex flex-col bg-gray-50 dark:bg-gray-900 p-6 rounded-lg border border-gray-100 dark:border-gray-800 hover:border-gray-300 dark:hover:border-gray-600 transition-colors"
+              className="group flex flex-col bg-white dark:bg-gray-800 p-6 rounded-lg shadow-sm border border-gray-100 dark:border-gray-700 hover:border-gray-300 dark:hover:border-gray-600 transition-colors"
             >
               <p className="text-xs font-medium uppercase tracking-wide text-gray-500 dark:text-gray-400 mb-2">
                 {service.eyebrow[locale]}

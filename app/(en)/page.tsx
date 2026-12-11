@@ -32,8 +32,8 @@ export default function Home() {
         <About />
         <Projects />
         <Skills />
-        <HomeServices locale="en" />
         <Resume />
+        <HomeServices locale="en" />
         <HomeFaq locale="en" />
         <Contact />
       </main>

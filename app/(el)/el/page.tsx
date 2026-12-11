@@ -67,8 +67,8 @@ export default function GreekHome() {
         <About />
         <Projects />
         <Skills />
-        <HomeServices locale="el" />
         <Resume />
+        <HomeServices locale="el" />
         <HomeFaq locale="el" />
         <Contact />
       </main>
