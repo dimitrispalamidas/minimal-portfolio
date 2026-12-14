@@ -16,10 +16,11 @@ Direct contact: palamidas.dim@gmail.com | +30 697 891 6927 | Athens, Greece (ser
 
 ## Services
 
-- [Freelance Services Overview](https://www.dimitrispalamidas.com/services): AI engineering, full-stack web apps, and e-commerce/booking services
+- [Freelance Services Overview](https://www.dimitrispalamidas.com/services): AI engineering, full-stack web apps, code review, and e-commerce/booking services
 - [AI Agents, Hybrid RAG & Document AI](https://www.dimitrispalamidas.com/services/ai-agents): tool-calling agents, Pydantic AI, MCP, Hybrid RAG (pgvector + pg_trgm), Document AI extraction with human review, voice AI support
 - [Custom Web Apps, B2B SaaS & Business Tools](https://www.dimitrispalamidas.com/services/web-apps): multi-org SaaS, quoting, costing, invoicing, PDF/Excel exports, role-based permissions, ERP/payment/myDATA integrations
 - [Websites, E-Commerce & Booking Platforms](https://www.dimitrispalamidas.com/services/web-ecommerce): bilingual EL/EN Next.js sites, custom e-shops, direct booking platforms with Viva Wallet and Stripe
+- [Code Review, AI App Completion & Production Launch](https://www.dimitrispalamidas.com/services/code-audit): architecture and security audit (Supabase RLS, auth, API keys), refactoring, and finishing prototypes started with ChatGPT, Claude, Lovable, Cursor, v0, Replit, or previous teams
 
 ## Selected Work
 
@@ -47,6 +48,7 @@ Direct contact: palamidas.dim@gmail.com | +30 697 891 6927 | Athens, Greece (ser
 - [AI Agents, Hybrid RAG & Document AI (Ελληνικά)](https://www.dimitrispalamidas.com/el/services/ai-agents): Παραγωγικά συστήματα LLM, RAG και αυτοματισμοί AI
 - [Custom Web Εφαρμογές & B2B SaaS (Ελληνικά)](https://www.dimitrispalamidas.com/el/services/web-apps): Συστήματα προσφορών, κοστολόγησης, dashboards και integrations
 - [Ιστοσελίδες, E-Shops & Booking Platforms (Ελληνικά)](https://www.dimitrispalamidas.com/el/services/web-ecommerce): Δίγλωσσες ιστοσελίδες Next.js, Viva Wallet και Stripe
+- [Ολοκλήρωση Εφαρμογών, Code Review & Production Launch (Ελληνικά)](https://www.dimitrispalamidas.com/el/services/code-audit): Έλεγχος κώδικα, ασφάλεια βάσης (RLS) και ολοκλήρωση εφαρμογών που ξεκίνησαν με AI (ChatGPT, Claude, Lovable, Cursor, v0, Replit)
 - [CloudFin Case Study (Ελληνικά)](https://www.dimitrispalamidas.com/el/work/cloudfin): Παραγωγικά συστήματα AI για το δημόσιο και enterprise οργανισμούς
 - [Qbonet Copilot Case Study (Ελληνικά)](https://www.dimitrispalamidas.com/el/work/qbonet-copilot): B2B SaaS κοστολόγησης έργων με Hybrid RAG AI assistant
 - [CallAgent Case Study (Ελληνικά)](https://www.dimitrispalamidas.com/el/work/callagent): Multi-org AI τηλεφωνικό κέντρο με Twilio και OpenAI Realtime

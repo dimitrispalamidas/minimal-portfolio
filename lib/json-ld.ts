@@ -39,7 +39,7 @@ function portraitImageObject(locale: Locale = "en") {
 export type Locale = "en" | "el"
 
 const GREEK_DESCRIPTION =
-  "Μηχανικός Τεχνητής Νοημοσύνης (AI Engineer) και Full Stack Developer στην Αθήνα. Στη CloudFin χτίζω παραγωγικά συστήματα LLM, Document AI, KYC και AI agents. Παράλληλα αναπτύσσω freelance συστήματα LLM, AI agents, RAG, αυτοματισμούς, e-shops, συστήματα κρατήσεων και web εφαρμογές."
+  "Μηχανικός Τεχνητής Νοημοσύνης (AI Engineer) και Full Stack Developer στην Αθήνα. Στη CloudFin χτίζω παραγωγικά συστήματα LLM, Document AI, KYC και AI agents. Παράλληλα αναπτύσσω freelance συστήματα LLM, AI agents, RAG, web εφαρμογές, e-shops, καθώς και code review και ολοκλήρωση ημιτελών εφαρμογών σε production."
 
 export function personNode(locale: Locale = "en") {
   return {
@@ -55,7 +55,7 @@ export function personNode(locale: Locale = "en") {
     description:
       locale === "el"
         ? GREEK_DESCRIPTION
-        : "Full Stack & AI Engineer in Athens, Greece. At CloudFin I build production LLM systems, document AI pipelines, KYC verification, and AI agents. Alongside that, I build freelance end-to-end web products, AI agents, RAG workflows, B2B SaaS, and business software.",
+        : "Full Stack & AI Engineer in Athens, Greece. At CloudFin I build production LLM systems, document AI pipelines, KYC verification, and AI agents. Alongside that, I build freelance end-to-end web products, AI agents, RAG workflows, B2B SaaS, and take unfinished or AI-built prototypes to production.",
     knowsLanguage: ["en", "el"],
     address: {
       "@type": "PostalAddress",
@@ -156,6 +156,8 @@ export function homeJsonLd(locale: Locale = "en") {
                 "AI agents και φωνητικοί AI βοηθοί",
                 "Αυτοματισμοί AI για επιχειρήσεις",
                 "Επεξεργασία εγγράφων με AI",
+                "Code review και έλεγχος ασφαλείας κώδικα",
+                "Ολοκλήρωση ημιτελών εφαρμογών και AI prototypes",
               ]
             : [
                 "Website design",
@@ -164,6 +166,8 @@ export function homeJsonLd(locale: Locale = "en") {
                 "AI product engineering",
                 "Voice AI agents",
                 "Intelligent document processing",
+                "Code review and software security audit",
+                "AI prototype to production completion",
               ],
       },
       {

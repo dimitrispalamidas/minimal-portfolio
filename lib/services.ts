@@ -356,6 +356,106 @@ export const services: ServiceOffering[] = [
       },
     ],
   },
+  {
+    slug: "code-audit",
+    title: {
+      en: "Code Review, AI App Completion & Production Launch",
+      el: "Ολοκλήρωση Εφαρμογών, Code Review & Production Launch",
+    },
+    metaTitle: {
+      en: "Code Review, AI Prototype Rescue & App Completion | Athens",
+      el: "Code Review, Ολοκλήρωση Εφαρμογών AI & Production | Αθήνα",
+    },
+    metaDescription: {
+      en: "Senior code review, security audit, refactoring, and production completion for web and AI apps started with ChatGPT, Claude, Lovable, Cursor, v0, or Replit.",
+      el: "Έλεγχος κώδικα (code review), ασφάλεια, refactoring και ολοκλήρωση σε production για εφαρμογές που ξεκίνησαν με AI (ChatGPT, Claude, Lovable, Cursor, v0, Replit).",
+    },
+    eyebrow: {
+      en: "Prototype to Production",
+      el: "Από Prototype σε Production",
+    },
+    summary: {
+      en: "Started an app with AI tools (ChatGPT, Claude, Lovable, Cursor, v0, Replit) or a previous developer and hit a wall at 80%? I audit the codebase, fix security and architecture gaps, and finish the remaining engineering so you can launch safely.",
+      el: "Ξεκίνησες μια εφαρμογή με εργαλεία AI (ChatGPT, Claude, Lovable, Cursor, v0, Replit) ή με προηγούμενη ομάδα και κόλλησε στο 80%; Αναλαμβάνω τον έλεγχο του κώδικα, διορθώνω κενά ασφαλείας και αρχιτεκτονικής και ολοκληρώνω το έργο μέχρι το production.",
+    },
+    forWho: {
+      en: "Founders and businesses with a working prototype or stalled codebase that needs an experienced engineer to review the code, harden security, and ship it to real users.",
+      el: "Founders και επιχειρήσεις που έχουν ήδη ένα πρώτο prototype ή ημιτελές codebase και χρειάζονται επαγγελματία μηχανικό για code review, θωράκιση ασφαλείας και κανονικό launch.",
+    },
+    deliverables: {
+      en: [
+        "Architecture and security audit: exposed API keys, authentication flows, role permissions, and PostgreSQL/Supabase Row Level Security (RLS)",
+        "Actionable written review ranking critical blockers, data-loss risks, and quick wins before you go live",
+        "Targeted refactoring and completion of unfinished backend, payment (Stripe, Viva Wallet), or database flows without throwing away working code",
+        "Hardening fragile AI prompts into reliable production pipelines with strict JSON/Zod schemas, cost limits, and error handling",
+        "Production deployment setup (Vercel, Docker, cloud), environment separation, and clean GitHub handover",
+      ],
+      el: [
+        "Έλεγχος αρχιτεκτονικής και ασφαλείας: εκτεθειμένα API keys, authentication, ρόλοι χρηστών και PostgreSQL/Supabase Row Level Security (RLS)",
+        "Γραπτό report προτεραιοτήτων με τα κρίσιμα σημεία που πρέπει να διορθωθούν πριν βγει η εφαρμογή σε πραγματικούς χρήστες",
+        "Στοχευμένο refactoring και ολοκλήρωση ημιτελών ροών σε backend, πληρωμές (Viva Wallet, Stripe) και βάση δεδομένων, κρατώντας ό,τι ήδη δουλεύει",
+        "Μετατροπή εύθραυστων AI prompts σε σταθερά production pipelines με αυστηρά JSON/Zod schemas, έλεγχο κόστους και σωστό error handling",
+        "Στήσιμο παραγωγικού περιβάλλοντος (Vercel, Docker, cloud), διαχωρισμός staging/production και καθαρή παράδοση σε GitHub",
+      ],
+    },
+    stack: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Python",
+      "FastAPI",
+      "Supabase (RLS & Auth)",
+      "PostgreSQL",
+      "Stripe & Viva Wallet",
+    ],
+    timeline: {
+      en: "Typical scope: 2 to 3 days for a standalone Code & Security Audit; 1 to 3 weeks to refactor, complete missing flows, and launch to production.",
+      el: "Ενδεικτικός χρόνος: 2 έως 3 ημέρες για αυτοτελές Code & Security Audit, και 1 έως 3 εβδομάδες για ολοκλήρωση εκκρεμοτήτων και production launch.",
+    },
+    relatedSlugs: ["qbonet-copilot", "gothelocalway", "lazos"],
+    faqs: [
+      {
+        question: {
+          en: "Do I have to throw away the prototype I built with ChatGPT, Claude, Lovable, Cursor, v0, or Replit?",
+          el: "Χρειάζεται να πετάξουμε όσα φτιάξαμε με ChatGPT, Claude, Lovable, Cursor, v0 ή Replit και να ξεκινήσουμε από το μηδέν;",
+        },
+        answer: {
+          en: "Usually not. If the UI and core user flow already match what you want, we keep the frontend and iteratively replace only the fragile parts: database security (RLS), server-side validation, payment webhooks, and AI API calls.",
+          el: "Συνήθως όχι. Αν το UI και η βασική ροή είναι αυτά που θέλετε, κρατάμε τη βάση της εφαρμογής και θωρακίζουμε στοχευμένα όσα σπάνε σε πραγματική χρήση: ασφάλεια βάσης (RLS), server-side ελέγχους, πληρωμές και AI κλήσεις.",
+        },
+      },
+      {
+        question: {
+          en: "Can I book only a Code Review before deciding on further development?",
+          el: "Μπορώ να ζητήσω μόνο ένα ανεξάρτητο Code Review πριν προχωρήσουμε σε αλλαγές;",
+        },
+        answer: {
+          en: "Yes. You can start with a fixed-scope Code & Security Audit where I review your repository and database, deliver a clear checklist of risks and fixes, and walk you through the findings on a call.",
+          el: "Ναι. Μπορούμε να ξεκινήσουμε με ένα αυτοτελές Code & Security Audit σε σταθερό κόστος, όπου ελέγχω το repository και τη βάση σας, σας παραδίδω αναλυτική λίστα ευρημάτων και τα συζητάμε σε call.",
+        },
+      },
+      {
+        question: {
+          en: "What are the most common issues you find in AI-generated or rushed MVPs?",
+          el: "Τι προβλήματα βρίσκεις πιο συχνά σε εφαρμογές που χτίστηκαν με AI εργαλεία ή γρήγορα MVPs;",
+        },
+        answer: {
+          en: "Missing Supabase Row Level Security (allowing anyone to read or edit all rows), secret API keys shipped to the browser, client-side trust for pricing or credits, unvalidated LLM JSON outputs that crash the UI, and payment webhooks that do not handle retries.",
+          el: "Ανοιχτούς πίνακες σε Supabase χωρίς Row Level Security (όπου όλοι βλέπουν ή αλλάζουν όλα τα δεδομένα), API keys εκτεθειμένα στον browser, υπολογισμούς τιμών στο frontend, AI απαντήσεις χωρίς schema validation που ρίχνουν το UI, και πληρωμές χωρίς ασφαλή webhooks.",
+        },
+      },
+      {
+        question: {
+          en: "Can you also work alongside our existing developer or internal team?",
+          el: "Μπορείς να συνεργαστείς και με τον υπάρχοντα developer ή την ομάδα μας;",
+        },
+        answer: {
+          en: "Yes. I often jump in as a specialist for the AI architecture, database security, or complex backend/export features while your team continues owning the day-to-day product.",
+          el: "Ναι. Πολύ συχνά μπαίνω στοχευμένα για την αρχιτεκτονική AI, την ασφάλεια της βάσης ή σύνθετα backend features, σε συνεργασία με την υπάρχουσα ομάδα σας.",
+        },
+      },
+    ],
+  },
 ]
 
 export function getServiceBySlug(slug: string): ServiceOffering | undefined {

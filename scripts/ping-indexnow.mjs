@@ -19,6 +19,8 @@ const urlList = [
   `${ORIGIN}/el/services/web-apps`,
   `${ORIGIN}/services/web-ecommerce`,
   `${ORIGIN}/el/services/web-ecommerce`,
+  `${ORIGIN}/services/code-audit`,
+  `${ORIGIN}/el/services/code-audit`,
   `${ORIGIN}/writing`,
   `${ORIGIN}/el/writing`,
   `${ORIGIN}/writing/hybrid-rag-greek-catalogs`,

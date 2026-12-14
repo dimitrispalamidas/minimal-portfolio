@@ -18,12 +18,12 @@ export const homeFaqs: HomeFaqItem[] = [
   },
   {
     question: {
-      en: "Can you integrate AI into our existing software or database?",
-      el: "Μπορείς να ενσωματώσεις AI στο υπάρχον λογισμικό ή στη βάση δεδομένων μας;",
+      en: "Can you step into an existing codebase for code review, AI integration, or completing an unfinished app?",
+      el: "Μπορείς να αναλάβεις υπάρχοντα κώδικα, code review ή ολοκλήρωση εφαρμογής που ξεκίνησε με AI;",
     },
     answer: {
-      en: "Yes. Most business projects start by adding a dedicated Python/FastAPI or Next.js service next to your current PostgreSQL, SQL Server, or ERP/CRM API, keeping deterministic business rules in code and using EU-hosted Azure OpenAI or Google Vertex AI with zero training on client data.",
-      el: "Ναι. Στα περισσότερα εταιρικά έργα προσθέτουμε ένα καθαρό service σε Python/FastAPI ή Next.js δίπλα στην υπάρχουσα βάση (PostgreSQL, SQL Server) ή στο ERP/CRM, κρατώντας τους επιχειρησιακούς κανόνες σε κώδικα και χρησιμοποιώντας Azure OpenAI ή Google Vertex AI στην ΕΕ χωρίς εκπαίδευση πάνω στα δεδομένα σας.",
+      en: "Yes. If you already built a prototype with AI tools (ChatGPT, Claude, Lovable, Cursor, v0, Replit) or have an existing Next.js, React, or Python codebase, I can audit the code and database security (Supabase RLS, auth, exposed keys), refactor fragile parts, integrate production AI or payments, and take it safely to launch.",
+      el: "Ναι. Αν έχετε ήδη ξεκινήσει μια εφαρμογή με εργαλεία AI (ChatGPT, Claude, Lovable, Cursor, v0, Replit) ή έχετε υπάρχον codebase σε Next.js, React ή Python, αναλαμβάνω έλεγχο κώδικα και ασφαλείας (Supabase RLS, auth, API keys), refactoring, ενσωμάτωση AI ή πληρωμών και ολοκλήρωση μέχρι το production.",
     },
   },
   {
