@@ -42,6 +42,13 @@ URLs: https://www.dimitrispalamidas.com/services/web-ecommerce | https://www.dim
 - Custom full-stack e-commerce stores with admin dashboards and complete technical SEO/JSON-LD setup
 - Typical timeline: 1 to 2 weeks for a bilingual brand website; 3 to 5 weeks for a custom e-shop or booking platform
 
+### 4. Code Review, AI App Completion & Production Launch
+URLs: https://www.dimitrispalamidas.com/services/code-audit | https://www.dimitrispalamidas.com/el/services/code-audit
+- Codebase and security audit (Supabase RLS, auth, exposed API keys, role permissions) with a prioritized written report
+- Targeted refactoring and completion of stalled or 80%-done apps built with ChatGPT, Claude, Lovable, Cursor, v0, Replit, or an earlier team
+- Hardening fragile AI prompts into structured production pipelines and finishing Stripe / Viva Wallet / AADE myDATA integrations
+- Typical timeline: 2 to 3 days for a standalone Code & Security Audit; 1 to 3 weeks for completion and production launch
+
 ## Production & Portfolio Case Studies
 
 1. CloudFin: Enterprise & Public-Sector AI (https://www.dimitrispalamidas.com/work/cloudfin)

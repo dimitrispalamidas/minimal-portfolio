@@ -8,6 +8,7 @@ export function HomeServices({ locale }: { locale: Locale }) {
   const isEl = locale === "el"
   const servicesPrefix = isEl ? "/el/services" : "/services"
   const writingHref = isEl ? "/el/writing" : "/writing"
+  const featuredServices = services.slice(0, 3)
 
   return (
     <section id="services" className="py-20 bg-gray-50 dark:bg-gray-900">
@@ -19,13 +20,13 @@ export function HomeServices({ locale }: { locale: Locale }) {
           <div className="h-1 w-20 bg-gray-200 dark:bg-gray-700 mx-auto mb-8"></div>
           <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
             {isEl
-              ? "Αναλαμβάνω έργα από την αρχιτεκτονική μέχρι το production για startups, SaaS ομάδες και επιχειρήσεις στην Ελλάδα και απομακρυσμένα."
-              : "End-to-end engineering from architecture to production for startups, SaaS teams, and businesses in Greece and remotely."}
+              ? "Αναλαμβάνω έργα από την αρχιτεκτονική μέχρι το production, καθώς και code review ή ολοκλήρωση εφαρμογών που έχουν ήδη ξεκινήσει."
+              : "End-to-end engineering from architecture to production, plus code audits and completion for apps already in progress."}
           </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
-          {services.map((service) => (
+          {featuredServices.map((service) => (
             <Link
               key={service.slug}
               href={`${servicesPrefix}/${service.slug}`}
@@ -49,6 +50,12 @@ export function HomeServices({ locale }: { locale: Locale }) {
         </div>
 
         <div className="max-w-5xl mx-auto mt-10 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-sm font-medium text-gray-600 dark:text-gray-300">
+          <Link
+            href={`${servicesPrefix}/code-audit`}
+            className="hover:text-gray-900 dark:hover:text-white underline underline-offset-4"
+          >
+            {isEl ? "Code Review & ολοκλήρωση ημιτελών εφαρμογών →" : "Code review & finishing half-built apps →"}
+          </Link>
           <Link href={servicesPrefix} className="hover:text-gray-900 dark:hover:text-white underline underline-offset-4">
             {isEl ? "Όλες οι υπηρεσίες →" : "Explore all services →"}
           </Link>
