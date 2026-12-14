@@ -206,22 +206,22 @@ export const services: ServiceOffering[] = [
       },
       {
         question: {
-          en: "Can you jump into an existing Next.js, React, or Python codebase?",
-          el: "Μπορείς να μπεις σε υπάρχον codebase (Next.js, React, Angular ή Python);",
+          en: "Can you take on an existing Next.js, React, or Python codebase as an external partner?",
+          el: "Μπορείς ως εξωτερικός συνεργάτης να αναλάβεις υπάρχον codebase (Next.js, React ή Python);",
         },
         answer: {
-          en: "Yes. I regularly join existing codebases to ship complex features (like multi-org permissions, AI assistants, or PDF engines), fix production bottlenecks, or finish stalled builds.",
-          el: "Ναι. Συνεργάζομαι συχνά πάνω σε υπάρχοντα codebases για να παραδώσω σύνθετα features (π.χ. δικαιώματα οργανισμών, AI assistants, PDF/Excel flows) ή να ξεμπλοκάρω εφαρμογές που έχουν κολλήσει.",
+          en: "Yes. As an external partner, I take on scoped deliverables on existing codebases, such as adding an AI assistant, multi-org permissions, PDF/Excel exports, or completing a stalled build.",
+          el: "Ναι. Ως εξωτερικός συνεργάτης αναλαμβάνω συγκεκριμένα παραδοτέα πάνω σε υπάρχοντα codebases, όπως προσθήκη AI assistant, δικαιωμάτων οργανισμών, εξαγωγών PDF/Excel ή ολοκλήρωση μιας εφαρμογής που έχει μείνει στη μέση.",
         },
       },
       {
         question: {
-          en: "How do you structure pricing for freelance projects?",
-          el: "Πώς γίνεται η κοστολόγηση για ένα freelance έργο;",
+          en: "How is a project structured?",
+          el: "Πώς δομείται η συνεργασία σε ένα έργο;",
         },
         answer: {
-          en: "Either fixed-scope per milestone once we agree on exact deliverables, or an hourly/weekly engineering retainer for ongoing product development.",
-          el: "Είτε με σταθερό κόστος ανά milestone αφού ορίσουμε ακριβώς το scope, είτε με ωριαία/εβδομαδιαία συνεργασία όταν υπάρχει συνεχής εξέλιξη προϊόντος.",
+          en: "Every engagement is scoped around clear, self-contained deliverables and milestones agreed upfront, delivered independently as an external partner.",
+          el: "Κάθε έργο βασίζεται σε ξεκάθαρα, αυτοτελή παραδοτέα και milestones που συμφωνούνται από την αρχή, σε επίπεδο ανεξάρτητου εξωτερικού συνεργάτη.",
         },
       },
       {
@@ -236,12 +236,12 @@ export const services: ServiceOffering[] = [
       },
       {
         question: {
-          en: "What happens after launch if we need maintenance or new features?",
-          el: "Τι γίνεται μετά το launch αν χρειαστούμε υποστήριξη ή νέα features;",
+          en: "What happens after launch if we need updates or new features?",
+          el: "Τι γίνεται μετά το launch αν χρειαστούμε αναβαθμίσεις ή νέα features;",
         },
         answer: {
-          en: "I provide post-launch support and can stay available on an on-demand or monthly basis, while keeping the codebase documented so any engineer can work on it.",
-          el: "Υπάρχει υποστήριξη μετά το launch (είτε κατά περίπτωση είτε με μηνιαίο πλάνο), ενώ ο κώδικας παραμένει καθαρός και τεκμηριωμένος.",
+          en: "I provide post-launch support and can take on new scoped feature milestones as an external partner, while keeping the codebase clean and documented.",
+          el: "Παρέχεται υποστήριξη μετά το launch και δυνατότητα ανάληψης νέων αυτοτελών features ως εξωτερικός συνεργάτης, ενώ ο κώδικας παραμένει καθαρός και τεκμηριωμένος.",
         },
       },
     ],
@@ -442,16 +442,6 @@ export const services: ServiceOffering[] = [
         answer: {
           en: "Missing Supabase Row Level Security (allowing anyone to read or edit all rows), secret API keys shipped to the browser, client-side trust for pricing or credits, unvalidated LLM JSON outputs that crash the UI, and payment webhooks that do not handle retries.",
           el: "Ανοιχτούς πίνακες σε Supabase χωρίς Row Level Security (όπου όλοι βλέπουν ή αλλάζουν όλα τα δεδομένα), API keys εκτεθειμένα στον browser, υπολογισμούς τιμών στο frontend, AI απαντήσεις χωρίς schema validation που ρίχνουν το UI, και πληρωμές χωρίς ασφαλή webhooks.",
-        },
-      },
-      {
-        question: {
-          en: "Can you also work alongside our existing developer or internal team?",
-          el: "Μπορείς να συνεργαστείς και με τον υπάρχοντα developer ή την ομάδα μας;",
-        },
-        answer: {
-          en: "Yes. I often jump in as a specialist for the AI architecture, database security, or complex backend/export features while your team continues owning the day-to-day product.",
-          el: "Ναι. Πολύ συχνά μπαίνω στοχευμένα για την αρχιτεκτονική AI, την ασφάλεια της βάσης ή σύνθετα backend features, σε συνεργασία με την υπάρχουσα ομάδα σας.",
         },
       },
     ],
