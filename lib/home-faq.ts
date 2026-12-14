@@ -42,8 +42,8 @@ export const homeFaqs: HomeFaqItem[] = [
       el: "Πού βρίσκεσαι και πώς ξεκινάμε μια συνεργασία;",
     },
     answer: {
-      en: "I am based in Athens, Greece and work with companies across Greece (Athens, Attica, Peloponnese) and remotely worldwide in English or Greek. Book a 30-minute intro call or send a message below to map out scope, milestones, and fixed or retainer pricing.",
-      el: "Έχω έδρα την Αθήνα και συνεργάζομαι με επιχειρήσεις σε όλη την Ελλάδα (Αθήνα, Αττική, Πελοπόννησο) και απομακρυσμένα με ομάδες στο εξωτερικό. Κλείσε ένα 30λεπτο call ή στείλε μήνυμα παρακάτω για να ορίσουμε scope, χρονοδιάγραμμα και προσφορά.",
+      en: "I am based in Athens, Greece and work as an external partner with businesses across Greece (Athens, Attica, Peloponnese) and remotely in English or Greek. Book a 30-minute intro call or send a message below to map out scope, deliverables, and timeline.",
+      el: "Έχω έδρα την Αθήνα και συνεργάζομαι ως εξωτερικός συνεργάτης με επιχειρήσεις σε όλη την Ελλάδα (Αθήνα, Αττική, Πελοπόννησο) και απομακρυσμένα. Κλείσε ένα 30λεπτο call ή στείλε μήνυμα παρακάτω για να ορίσουμε scope, παραδοτέα και χρονοδιάγραμμα.",
     },
   },
 ]
