@@ -48,16 +48,16 @@ export const projects: Project[] = [
     slug: "cloudfin",
     title: "CloudFin: Enterprise & Public-Sector AI",
     description: {
-      en: "Full-time AI Engineer at CloudFin (AUSTRIACARD). Production LLM platforms, multi-model document pipelines, identity verification (KYC), and real-time AI voice support across public-sector and enterprise workflows.",
-      el: "Full-time AI Engineer στη CloudFin (AUSTRIACARD). Παραγωγικές πλατφόρμες LLM, pipelines εγγράφων, επαλήθευση ταυτότητας (KYC) και φωνητικοί AI agents υποστήριξης για το δημόσιο και για enterprise συστήματα.",
+      en: "Full-time AI Engineer at CloudFin (AUSTRIACARD). Production LLM platforms, multi-model document pipelines, real-time AI voice support, and identity verification (KYC) across public-sector and enterprise workflows.",
+      el: "Full-time AI Engineer στη CloudFin (AUSTRIACARD). Παραγωγικές πλατφόρμες LLM, pipelines εγγράφων, φωνητικοί AI agents υποστήριξης και επαλήθευση ταυτότητας (KYC) για το δημόσιο και για enterprise συστήματα.",
     },
     problem: {
-      en: "Public-sector and enterprise workflows run on messy uploads, scanned institutional folders, identity documents, and high-volume support queues. Prototypes break on edge cases: unreadable files, uncertain OCR, strict institutional rules, and answers without schema or retrieval guards.",
-      el: "Οι ροές στο δημόσιο και σε μεγάλους οργανισμούς βασίζονται σε ετερογενή αρχεία, σαρωμένους φακέλους δημόσιων εγγράφων, έγγραφα ταυτοποίησης και γραμμές υποστήριξης μεγάλου όγκου. Τα απλά prototypes σπάνε στις οριακές περιπτώσεις: κατεστραμμένα αρχεία, αβέβαιο OCR, αυστηροί θεσμικοί κανόνες και απαντήσεις χωρίς έλεγχο εγκυρότητας.",
+      en: "Public-sector and enterprise workflows run on messy uploads, scanned institutional folders, high-volume support queues, and identity documents. Prototypes break on edge cases: unreadable files, uncertain OCR, strict institutional rules, and answers without schema or retrieval guards.",
+      el: "Οι ροές στο δημόσιο και σε μεγάλους οργανισμούς βασίζονται σε ετερογενή αρχεία, σαρωμένους φακέλους δημόσιων εγγράφων, γραμμές υποστήριξης μεγάλου όγκου και έγγραφα ταυτοποίησης. Τα απλά prototypes σπάνε στις οριακές περιπτώσεις: κατεστραμμένα αρχεία, αβέβαιο OCR, αυστηροί θεσμικοί κανόνες και απαντήσεις χωρίς έλεγχο εγκυρότητας.",
     },
     outcome: {
-      en: "Three AI systems running in production (KPI evidence evaluation & AI Coach, public-sector document pipeline & MCP assistant, passport KYC verification) plus a multi-app AI voice support desk in active development, all backed by automated evaluation suites.",
-      el: "Τρία συστήματα AI σε παραγωγική λειτουργία (αξιολόγηση τεκμηρίων & AI Coach, pipeline δημόσιων εγγράφων & MCP assistant, ταυτοποίηση διαβατηρίων KYC) και μία πλατφόρμα φωνητικής υποστήριξης AI σε ενεργή ανάπτυξη, όλα με αυτοματοποιημένα evaluation suites.",
+      en: "Two AI platforms running at scale in production (KPI evidence evaluation & AI Coach serving 20,000+ users, public-sector document pipeline across 21M+ documents & MCP assistant), plus an AI voice support desk and passport KYC verification currently in active development.",
+      el: "Δύο πλατφόρμες AI μεγάλης κλίμακας σε παραγωγική λειτουργία (αξιολόγηση τεκμηρίων & AI Coach για 20.000+ χρήστες, pipeline δημόσιων εγγράφων με 21 εκ.+ έγγραφα & MCP assistant), καθώς και πλατφόρμα φωνητικής υποστήριξης AI και σύστημα ταυτοποίησης διαβατηρίων (KYC) σε ενεργή ανάπτυξη.",
     },
     programs: [
       {
@@ -67,8 +67,8 @@ export const projects: Project[] = [
         },
         role: { en: "Lead engineer · In production", el: "Lead engineer · Σε production" },
         body: {
-          en: "LLM platform on Azure OpenAI (Responses API) that evaluates whether uploaded files (PDF, Word, Excel, email) are valid, signed evidence for declared public-sector milestones and KPIs, enforced with strict Zod schemas, digital signature and QR checks, and async Azure Service Bus workers. Includes a multi-turn streaming AI Coach grounded in each organization's goal tree, with Word/Excel exports and golden evaluation suites.",
-          el: "Πλατφόρμα σε Azure OpenAI (Responses API) που αξιολογεί αν τα ανεβασμένα αρχεία (PDF, Word, Excel, email) στέκουν ως έγκυρα και υπογεγραμμένα τεκμήρια για δηλωμένα ορόσημα και δείκτες στοχοθεσίας του δημοσίου, με αυστηρά Zod schemas, έλεγχο ψηφιακής υπογραφής/QR και async workers σε Azure Service Bus. Περιλαμβάνει διαδραστικό streaming AI Coach πάνω στο δέντρο στόχων κάθε φορέα, εξαγωγές σε Word/Excel και golden evaluation suites.",
+          en: "LLM platform on Azure OpenAI (Responses API) serving 20,000+ public-sector users to evaluate whether uploaded files (PDF, Word, Excel, email) are valid, signed evidence for declared milestones and KPIs, enforced with strict Zod schemas, digital signature and QR checks, and async Azure Service Bus workers. Includes a multi-turn streaming AI Coach grounded in each organization's goal tree, with Word/Excel exports and golden evaluation suites.",
+          el: "Πλατφόρμα σε Azure OpenAI (Responses API) για 20.000+ χρήστες του δημοσίου που αξιολογεί αν τα ανεβασμένα αρχεία (PDF, Word, Excel, email) στέκουν ως έγκυρα και υπογεγραμμένα τεκμήρια για δηλωμένα ορόσημα και δείκτες στοχοθεσίας, με αυστηρά Zod schemas, έλεγχο ψηφιακής υπογραφής/QR και async workers σε Azure Service Bus. Περιλαμβάνει διαδραστικό streaming AI Coach πάνω στο δέντρο στόχων κάθε φορέα, εξαγωγές σε Word/Excel και golden evaluation suites.",
         },
       },
       {
@@ -78,19 +78,8 @@ export const projects: Project[] = [
         },
         role: { en: "Core contributor · In production", el: "Core contributor · Σε production" },
         body: {
-          en: "High-volume public-sector document pipeline (FastAPI, Celery, Redis) running batch extraction on Google Vertex AI (Gemini), automated validation rules per document type, and escalation routing to human review. Paired with a streaming admin assistant built on Pydantic AI and Model Context Protocol (MCP) for live read-only SQL analytics, inline table previews, and Excel exports.",
-          el: "Pipeline μεγάλου όγκου δημόσιων εγγράφων (FastAPI, Celery, Redis) με μαζική εξαγωγή πεδίων σε Google Vertex AI (Gemini), αυτοματοποιημένους κανόνες ελέγχου ανά είδος εγγράφου και δρομολόγηση αποκλίσεων σε ανθρώπινο έλεγχο. Συνοδεύεται από streaming AI assistant στο admin dashboard (Pydantic AI και MCP) για ζωντανά read-only ερωτήματα στη βάση, προεπισκόπηση πινάκων και εξαγωγή σε Excel.",
-        },
-      },
-      {
-        name: {
-          en: "Identity & passport KYC verification",
-          el: "Επαλήθευση ταυτότητας & διαβατηρίων (KYC)",
-        },
-        role: { en: "Contributor · In production", el: "Contributor · Σε production" },
-        body: {
-          en: "Multi-tenant identity verification service (FastAPI, Azure Document Intelligence, Vertex Gemini, ONNX computer vision) for Greek passports and ID cards under ICAO MRZ and EU PRADO rules. Worked on the passport verification pipeline: upright auto-rotation, CLAHE portrait and sharpness preprocessing before OCR, split MRZ recovery, review-queue routing on uncertain reads, and a 75-document passport evaluation suite in pre-merge CI.",
-          el: "Multi-tenant υπηρεσία ταυτοποίησης εγγράφων KYC (FastAPI, Azure Document Intelligence, Vertex Gemini, ONNX computer vision) για ελληνικά διαβατήρια και ταυτότητες με κανόνες ICAO MRZ και EU PRADO. Δούλεψα πάνω στο pipeline διαβατηρίων: προεπεξεργασία εικόνας πριν το OCR (αυτόματη περιστροφή, CLAHE, έλεγχος ευκρίνειας), ανασύνθεση κομμένων γραμμών MRZ, δρομολόγηση αμφίβολων αναγνώσεων σε ανθρώπινο έλεγχο και evaluation suite 75 πραγματικών εγγράφων στο pre-merge CI.",
+          en: "High-volume public-sector document pipeline (FastAPI, Celery, Redis) across 21M+ documents running batch extraction on Google Vertex AI (Gemini), automated validation rules per document type, and escalation routing to human review. Paired with a streaming admin assistant built on Pydantic AI and Model Context Protocol (MCP) for live read-only SQL analytics, inline table previews, and Excel exports.",
+          el: "Pipeline μεγάλου όγκου δημόσιων εγγράφων (FastAPI, Celery, Redis) με πάνω από 21 εκ. καταχωρημένα έγγραφα, μαζική εξαγωγή πεδίων σε Google Vertex AI (Gemini), αυτοματοποιημένους κανόνες ελέγχου ανά είδος εγγράφου και δρομολόγηση αποκλίσεων σε ανθρώπινο έλεγχο. Συνοδεύεται από streaming AI assistant στο admin dashboard (Pydantic AI και MCP) για ζωντανά read-only ερωτήματα στη βάση, προεπισκόπηση πινάκων και εξαγωγή σε Excel.",
         },
       },
       {
@@ -98,17 +87,28 @@ export const projects: Project[] = [
           en: "Multi-app AI voice support & service desk",
           el: "Φωνητικός AI agent υποστήριξης & service desk",
         },
-        role: { en: "In active development", el: "Σε εξέλιξη" },
+        role: { en: "Currently building", el: "Σε ανάπτυξη" },
         body: {
-          en: "1st-level AI voice support and ITIL service desk platform (Python, FastAPI, WebSockets, Twilio) streaming live Greek calls over Azure Voice Live and Vertex Gemini Live, with guarded read-only app diagnostics and automated ticket triage. Onboarding applications from Word and PowerPoint manuals, with Greek spoken-query normalization, knowledge-base retrieval, and a 107-case retrieval eval suite.",
-          el: "Πλατφόρμα φωνητικής υποστήριξης 1ου επιπέδου και ITIL service desk (Python, FastAPI, WebSockets, Twilio) με ζωντανή ελληνική συνομιλία μέσω Azure Voice Live και Vertex Gemini Live, ασφαλή read-only διαγνωστικά ανά εφαρμογή και αυτόματη κατηγοριοποίηση tickets. Ενσωματώνει εγχειρίδια Word και PowerPoint σε βάση γνώσης, κανονικοποίηση προφορικών ελληνικών όρων και evaluation suite 107 σεναρίων ανάκτησης.",
+          en: "Currently building a 1st-level AI voice support and ITIL service desk platform (Python, FastAPI) streaming live Greek calls over Azure Voice Live and Vertex Gemini Live, with guarded read-only app diagnostics and automated ticket triage. Onboarding applications from Word and PowerPoint manuals, with Greek spoken-query normalization, knowledge-base retrieval, and a 107-case retrieval eval suite.",
+          el: "Σε ανάπτυξη πλατφόρμα φωνητικής υποστήριξης 1ου επιπέδου και ITIL service desk (Python, FastAPI) με ζωντανή ελληνική συνομιλία μέσω Azure Voice Live και Vertex Gemini Live, ασφαλή read-only διαγνωστικά ανά εφαρμογή και αυτόματη κατηγοριοποίηση tickets. Ενσωματώνει εγχειρίδια Word και PowerPoint σε βάση γνώσης, κανονικοποίηση προφορικών ελληνικών όρων και evaluation suite 107 σεναρίων ανάκτησης.",
+        },
+      },
+      {
+        name: {
+          en: "Identity & passport KYC verification",
+          el: "Επαλήθευση ταυτότητας & διαβατηρίων (KYC)",
+        },
+        role: { en: "Currently building", el: "Σε ανάπτυξη" },
+        body: {
+          en: "Currently building the Greek passport verification pipeline for a multi-tenant KYC service (FastAPI, Azure Document Intelligence, Vertex Gemini, ONNX computer vision) under ICAO MRZ and EU PRADO rules: upright auto-rotation, CLAHE portrait and sharpness preprocessing before OCR, split MRZ recovery, review-queue routing on uncertain reads, and a 75-document passport evaluation suite in pre-merge CI.",
+          el: "Σε ανάπτυξη το pipeline επαλήθευσης ελληνικών διαβατηρίων σε multi-tenant υπηρεσία KYC (FastAPI, Azure Document Intelligence, Vertex Gemini, ONNX computer vision) με κανόνες ICAO MRZ και EU PRADO: προεπεξεργασία εικόνας πριν το OCR (αυτόματη περιστροφή, CLAHE, έλεγχος ευκρίνειας), ανασύνθεση κομμένων γραμμών MRZ, δρομολόγηση αμφίβολων αναγνώσεων σε ανθρώπινο έλεγχο και evaluation suite 75 πραγματικών εγγράφων στο pre-merge CI.",
         },
       },
     ],
     categories: ["ai", "business"],
     tags: {
-      en: ["Azure OpenAI", "Vertex AI", "Document AI", "KYC", "Voice AI", "MCP"],
-      el: ["Azure OpenAI", "Vertex AI", "Document AI", "KYC", "Voice AI", "MCP"],
+      en: ["Azure OpenAI", "Vertex AI", "Document AI", "Voice AI", "KYC", "MCP"],
+      el: ["Azure OpenAI", "Vertex AI", "Document AI", "Voice AI", "KYC", "MCP"],
     },
     status: "production",
     role: "contributor",

@@ -1,6 +1,6 @@
 # Dimitris Palamidas (Δημήτρης Παλαμίδας)
 
-> Full Stack & AI Engineer based in Athens, Greece. Full-time at CloudFin, building production AI systems (document AI, LLM evidence assessment, KYC, voice AI agents). Available for freelance work in Greece (Athens, Attica, Peloponnese) and remotely. Builds end-to-end web products, AI agents, Hybrid RAG systems, B2B SaaS, e-commerce, booking platforms, and business tools.
+> Full Stack & AI Engineer based in Athens, Greece. Full-time at CloudFin, building production AI systems (LLM KPI evidence assessment for 20,000+ users, document AI pipelines across 21M+ documents, voice AI agents, KYC verification). Available for freelance work in Greece (Athens, Attica, Peloponnese) and remotely. Builds end-to-end web products, AI agents, Hybrid RAG systems, B2B SaaS, e-commerce, booking platforms, and business tools.
 
 Greek: Δημήτρης Παλαμίδας, Μηχανικός Τεχνητής Νοημοσύνης (AI Engineer) και Full Stack Developer στην Αθήνα. Στη CloudFin χτίζω παραγωγικά συστήματα AI για το ελληνικό δημόσιο και enterprise οργανισμούς. Παράλληλα αναπτύσσω freelance συστήματα LLM, AI agents, Hybrid RAG, αυτοματισμούς επιχειρήσεων, custom web εφαρμογές, e-shops και συστήματα κρατήσεων.
 
@@ -24,7 +24,7 @@ Direct contact: palamidas.dim@gmail.com | +30 697 891 6927 | Athens, Greece (ser
 
 ## Selected Work
 
-- [CloudFin: Enterprise & Public-Sector AI](https://www.dimitrispalamidas.com/work/cloudfin): KPI evidence assessment & AI Coach (Azure OpenAI), public-sector document LLM pipeline & MCP assistant (Vertex AI), passport KYC verification, and real-time AI voice support desk
+- [CloudFin: Enterprise & Public-Sector AI](https://www.dimitrispalamidas.com/work/cloudfin): KPI evidence assessment & AI Coach serving 20,000+ users (Azure OpenAI), public-sector document LLM pipeline across 21M+ documents & MCP assistant (Vertex AI), plus real-time AI voice support desk and passport KYC verification in active development
 - [Qbonet Copilot](https://www.dimitrispalamidas.com/work/qbonet-copilot): production B2B construction costing SaaS on qbonet.com, Hybrid RAG AI budget assistant (OpenAI embeddings + pg_trgm), multi-org budgets, ratebooks, permissions, and PDF offers
 - [CallAgent](https://www.dimitrispalamidas.com/work/callagent): multi-org AI call center with inbound Twilio, OpenAI Realtime, RAG knowledge base, and transfer to a human
 - [GoTheLocalWay](https://www.dimitrispalamidas.com/work/gothelocalway): live AI travel chatbot, experience recommendations, Stripe booking UX
