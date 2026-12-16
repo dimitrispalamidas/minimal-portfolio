@@ -192,7 +192,7 @@ export const services: ServiceOffering[] = [
       en: "Typical scope: 3 to 6 weeks for a focused internal business tool or SaaS MVP, shipped in weekly working milestones so you can test real flows early.",
       el: "Ενδεικτικός χρόνος: 3 έως 6 εβδομάδες για ένα στοχευμένο εργαλείο επιχείρησης ή SaaS MVP, με εβδομαδιαία παραδοτέα σε live preview.",
     },
-    relatedSlugs: ["qbonet-copilot", "lazos", "personal-finance"],
+    relatedSlugs: ["qbonet-copilot", "lazos"],
     faqs: [
       {
         question: {

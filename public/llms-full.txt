@@ -64,7 +64,7 @@ URLs: https://www.dimitrispalamidas.com/services/code-audit | https://www.dimitr
    - Multi-organization AI call center built end-to-end: Twilio inbound Media Streams, OpenAI Realtime voice, Supabase pgvector RAG knowledge base, and live human transfer.
 
 4. GoTheLocalWay (https://www.dimitrispalamidas.com/work/gothelocalway | https://www.gothelocalway.com)
-   - Live AI travel product (Core contributor): date-grounded conversational travel planner, semantic local experience recommendations, and Stripe booking UX.
+   - Live AI travel product (Contributor): built the date-grounded conversational AI travel assistant with semantic local experience search and UI cards.
 
 5. Λάζος - Λιθοδομικές Εργασίες (https://www.dimitrispalamidas.com/work/lazos)
    - Private production B2B client application built end-to-end for a Greek stonework/masonry company: customers, quotes, invoices, and PDF export in Next.js and Supabase.
@@ -73,16 +73,13 @@ URLs: https://www.dimitrispalamidas.com/services/code-audit | https://www.dimitr
    - Production bilingual brand website and mattress catalog for a store in Pangrati, Athens, with local SEO.
 
 7. Messinian Stays (https://www.dimitrispalamidas.com/work/messinian-stays | https://github.com/dimitrispalamidas/airbnb-management)
-   - Dual-surface short-term rental platform (owner marketing site + direct guest booking) with Supabase, Viva Wallet, calendars, and EL/EN support.
+   - Personal full-stack short-term rental project exploring a dual-surface architecture (owner site + direct guest booking) with Supabase, Viva Wallet, calendars, and EL/EN support.
 
 8. Tinkerbell (https://www.dimitrispalamidas.com/work/tinkerbell | https://github.com/dimitrispalamidas/tinkerbell-e-shop)
    - Full-stack e-commerce store built for a local retailer in Kalamata (catalog, payments, shipping, admin). The physical store has since closed; the live app remains online as a full-stack reference.
 
 9. ΚΟΚ Θεωρία (https://www.dimitrispalamidas.com/work/kok-theoria | https://github.com/dimitrispalamidas/kok-practice)
    - Open-source Greek driving-theory PWA with topic practice, timed mock exams, streaks, and user accounts.
-
-10. Personal Finance (https://www.dimitrispalamidas.com/work/personal-finance)
-    - Private sole-proprietor finance OS covering AADE myDATA books, VAT, income tax, monthly budget, and bank sync.
 
 ## Technical Articles (EN & EL)
 

@@ -27,13 +27,12 @@ Direct contact: palamidas.dim@gmail.com | +30 697 891 6927 | Athens, Greece (ser
 - [CloudFin: Enterprise & Public-Sector AI](https://www.dimitrispalamidas.com/work/cloudfin): KPI evidence assessment & AI Coach serving 20,000+ users (Azure OpenAI), public-sector document LLM pipeline across 21M+ documents & MCP assistant (Vertex AI), plus real-time AI voice support desk and passport KYC verification in active development
 - [Qbonet Copilot](https://www.dimitrispalamidas.com/work/qbonet-copilot): production B2B construction costing SaaS on qbonet.com, Hybrid RAG AI budget assistant (OpenAI embeddings + pg_trgm), multi-org budgets, ratebooks, permissions, and PDF offers
 - [CallAgent](https://www.dimitrispalamidas.com/work/callagent): multi-org AI call center with inbound Twilio, OpenAI Realtime, RAG knowledge base, and transfer to a human
-- [GoTheLocalWay](https://www.dimitrispalamidas.com/work/gothelocalway): live AI travel chatbot, experience recommendations, Stripe booking UX
-- [Messinian Stays](https://www.dimitrispalamidas.com/work/messinian-stays): short-term rental platform with owner marketing site, guest booking, Viva Wallet, calendars, EL/EN
+- [GoTheLocalWay](https://www.dimitrispalamidas.com/work/gothelocalway): live AI travel product on gothelocalway.com; built the conversational AI travel assistant with semantic experience search and date-grounded UI cards
+- [Messinian Stays](https://www.dimitrispalamidas.com/work/messinian-stays): personal full-stack short-term rental project (owner site + direct guest booking) with Viva Wallet, calendars, EL/EN
 - [Lazos Stone Masonry](https://www.dimitrispalamidas.com/work/lazos): client B2B production app for customers, quotes, invoices, and PDF export
 - [Enjoy Sleep](https://www.dimitrispalamidas.com/work/enjoy-sleep): bilingual production brand website and catalog for an Athens mattress store
 - [Tinkerbell](https://www.dimitrispalamidas.com/work/tinkerbell): full-stack e-commerce store built for a local retailer in Kalamata
 - [KOK Theory](https://www.dimitrispalamidas.com/work/kok-theoria): open-source Greek driving-theory PWA with timed exams and user accounts
-- [Personal Finance](https://www.dimitrispalamidas.com/work/personal-finance): sole-proprietor finance OS covering AADE myDATA, VAT, income tax, budget, and bank sync
 
 ## Technical Writing
 

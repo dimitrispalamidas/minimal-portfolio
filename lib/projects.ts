@@ -122,22 +122,22 @@ export const projects: Project[] = [
     slug: "gothelocalway",
     title: "GoTheLocalWay",
     description: {
-      en: "Live AI travel product. Chatbot, booking UX, and date-aware AI replies. Guests describe a trip, get local experience cards, and book.",
-      el: "Ταξιδιωτικό AI προϊόν σε λειτουργία. Chatbot, booking UX και AI που σέβεται τις ημερομηνίες. Ο επισκέπτης περιγράφει το ταξίδι του, βλέπει προτάσεις εμπειριών και κλείνει.",
+      en: "Live AI travel product on gothelocalway.com. Built the AI travel chat assistant: semantic experience search, UI cards, and date-grounded replies.",
+      el: "Ταξιδιωτικό AI προϊόν σε λειτουργία (gothelocalway.com). Έχτισα τον AI chat assistant: semantic αναζήτηση εμπειριών, UI cards και απαντήσεις δεμένες με τις ημερομηνίες του ταξιδιού.",
     },
     problem: {
       en: "Travel sites dump generic lists. Guests wanted a trip that felt local, with dates that the assistant actually respected.",
       el: "Τα ταξιδιωτικά sites πετάνε γενικές λίστες. Οι επισκέπτες ήθελαν ένα ταξίδι με τοπικό χαρακτήρα και έναν βοηθό που να κρατάει τις ημερομηνίες τους.",
     },
     outcome: {
-      en: "In production on gothelocalway.com: chat in, experience cards out, Stripe checkout. My merged work includes the chatbot v1, booking UX, and anchoring answers to the requested travel window.",
-      el: "Σε production στο gothelocalway.com: συνομιλία, προτάσεις εμπειριών, πληρωμή μέσω Stripe. Δικά μου το chatbot v1, το booking UX και οι απαντήσεις που δένουν με το διάστημα του ταξιδιού.",
+      en: "In production on gothelocalway.com: guests describe a trip in chat and get matching local experience cards. My work is the conversational AI assistant, semantic retrieval, and anchoring recommendations to the requested travel window.",
+      el: "Σε production στο gothelocalway.com: ο επισκέπτης περιγράφει το ταξίδι του στο chat και παίρνει κάρτες εμπειριών. Δικό μου κομμάτι ο AI assistant, η σημασιολογική αναζήτηση και το δέσιμο των προτάσεων με τις ημερομηνίες του ταξιδιού.",
     },
     image: "/gtlw.png",
     categories: ["ai"],
     tags: {
-      en: ["Next.js", "AI Chat", "Stripe", "Booking"],
-      el: ["Next.js", "AI Chat", "Stripe", "Κρατήσεις"],
+      en: ["Next.js", "AI Chat", "Semantic Search", "Supabase"],
+      el: ["Next.js", "AI Chat", "Semantic Search", "Supabase"],
     },
     status: "production",
     role: "contributor",
@@ -198,16 +198,16 @@ export const projects: Project[] = [
     slug: "messinian-stays",
     title: "Messinian Stays",
     description: {
-      en: "Short-term rental platform I built: owner marketing site and guest booking, Supabase, Viva Wallet, calendars, EL/EN.",
-      el: "Πλατφόρμα βραχυχρόνιας μίσθωσης, δική μου: site για τους ιδιοκτήτες και κρατήσεις για τους επισκέπτες, με Supabase, Viva Wallet, ημερολόγια και δύο γλώσσες.",
+      en: "Personal full-stack short-term rental project: dual-surface architecture (owner site + direct guest booking) with Supabase, Viva Wallet, calendars, and EL/EN.",
+      el: "Προσωπικό full-stack project βραχυχρόνιας μίσθωσης: διπλή αρχιτεκτονική (site ιδιοκτητών + απευθείας κρατήσεις επισκεπτών) με Supabase, Viva Wallet, ημερολόγια και δύο γλώσσες.",
     },
     problem: {
-      en: "Owners needed a sales site. Guests needed to book and pay in Greece, in two languages, with real availability.",
-      el: "Οι ιδιοκτήτες ήθελαν ένα site που να πουλάει. Οι επισκέπτες ήθελαν να κλείνουν και να πληρώνουν με ελληνικό πάροχο, σε δύο γλώσσες, βλέποντας πραγματική διαθεσιμότητα.",
+      en: "Built as a hands-on full-stack exploration of how a Greek short-term rental platform handles two surfaces, real calendar availability, and Viva Wallet checkout on one backend.",
+      el: "Φτιάχτηκε ως προσωπικό full-stack project και πειραματισμός πάνω στο πώς στήνεται μια δίγλωσση πλατφόρμα κρατήσεων με δύο περιβάλλοντα, ημερολόγια διαθεσιμότητας και Viva Wallet πάνω σε ένα backend.",
     },
     outcome: {
-      en: "Two surfaces, one backend, live: Viva Wallet, calendars, bilingual EL/EN.",
-      el: "Δύο ξεχωριστά περιβάλλοντα πάνω σε ένα backend, σε λειτουργία: Viva Wallet, ημερολόγια, ελληνικά και αγγλικά.",
+      en: "A working dual-surface demo app in Next.js and Supabase with Viva Wallet checkout, availability calendars, and bilingual EL/EN routing, with open code on GitHub.",
+      el: "Ένα πλήρες demo σε Next.js και Supabase με Viva Wallet, ημερολόγια διαθεσιμότητας, ελληνικά/αγγλικά και ανοιχτό κώδικα στο GitHub.",
     },
     image: "/messinian-stays.png",
     categories: ["webapp"],
@@ -215,7 +215,7 @@ export const projects: Project[] = [
       en: ["Next.js", "Booking", "Viva Wallet", "Supabase"],
       el: ["Next.js", "Κρατήσεις", "Viva Wallet", "Supabase"],
     },
-    status: "live",
+    status: "personal",
     role: "built",
     demoLink: "https://airbnb-management-azure.vercel.app/el",
     githubLink: "https://github.com/dimitrispalamidas/airbnb-management",
@@ -321,30 +321,6 @@ export const projects: Project[] = [
     role: "built",
     demoLink: "https://kok-practice.vercel.app",
     githubLink: "https://github.com/dimitrispalamidas/kok-practice",
-  },
-  {
-    slug: "personal-finance",
-    title: "Personal Finance",
-    description: {
-      en: "Finance OS I built for a Greek sole proprietor: AADE myDATA, VAT, income tax, budget, bank sync.",
-      el: "Οικονομικό σύστημα που έφτιαξα για ατομική επιχείρηση: myDATA της ΑΑΔΕ, ΦΠΑ, φόρος εισοδήματος, προϋπολογισμός και συγχρονισμός με την τράπεζα.",
-    },
-    problem: {
-      en: "myDATA books, VAT, income tax, and the bank lived in separate tools.",
-      el: "Τα βιβλία στο myDATA, ο ΦΠΑ, ο φόρος και η τράπεζα ζούσαν σε τέσσερα διαφορετικά εργαλεία.",
-    },
-    outcome: {
-      en: "A running app covering AADE myDATA, VAT, tax, monthly budget, and bank sync. Private, screenshot and login surface only.",
-      el: "Μια εφαρμογή που τρέχει και καλύπτει myDATA, ΦΠΑ, φόρο, μηνιαίο προϋπολογισμό και συγχρονισμό τράπεζας. Ιδιωτική, οπότε υπάρχει μόνο screenshot και η οθόνη σύνδεσης.",
-    },
-    image: "/mydata.png",
-    categories: ["business"],
-    tags: {
-      en: ["Next.js", "AADE myDATA", "VAT", "Banking"],
-      el: ["Next.js", "ΑΑΔΕ myDATA", "ΦΠΑ", "Τράπεζες"],
-    },
-    status: "personal",
-    role: "built",
   },
 ]
 
