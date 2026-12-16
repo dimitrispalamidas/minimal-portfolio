@@ -1,6 +1,6 @@
 # Dimitris Palamidas (Δημήτρης Παλαμίδας)
 
-> Full Stack & AI Engineer based in Athens, Greece. Full-time at CloudFin, building production AI systems (LLM KPI evidence assessment for 20,000+ users, document AI pipelines across 21M+ documents, voice AI agents, KYC verification). Available for freelance work in Greece (Athens, Attica, Peloponnese) and remotely. Builds end-to-end web products, AI agents, Hybrid RAG systems, B2B SaaS, e-commerce, booking platforms, and business tools.
+> Full Stack & AI Engineer based in Athens, Greece. Full-time at CloudFin, building production AI systems (LLM KPI evidence assessment for 20,000+ users, document AI pipelines across 21M+ documents, voice AI agents, KYC verification). Available for freelance work in Greece (Athens, Attica, Peloponnese) and remotely. Builds custom web products, AI agents, Hybrid RAG systems, B2B SaaS, e-commerce, booking platforms, and business tools.
 
 Greek: Δημήτρης Παλαμίδας, Μηχανικός Τεχνητής Νοημοσύνης (AI Engineer) και Full Stack Developer στην Αθήνα. Στη CloudFin χτίζω παραγωγικά συστήματα AI για το ελληνικό δημόσιο και enterprise οργανισμούς. Παράλληλα αναπτύσσω freelance συστήματα LLM, AI agents, Hybrid RAG, αυτοματισμούς επιχειρήσεων, custom web εφαρμογές, e-shops και συστήματα κρατήσεων.
 

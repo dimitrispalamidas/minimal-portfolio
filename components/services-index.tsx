@@ -25,7 +25,7 @@ export function ServicesIndex({ locale }: { locale: "en" | "el" }) {
         <p className="mt-4 text-lg text-gray-600 dark:text-gray-300 leading-relaxed max-w-2xl">
           {isEl
             ? "Αναλαμβάνω παραγωγικά συστήματα AI, custom web εφαρμογές, e-shops και εργαλεία επιχειρήσεων από την αρχιτεκτονική μέχρι το deploy, στην Αθήνα και απομακρυσμένα."
-            : "Production LLM systems, custom web applications, e-commerce, and booking platforms built end-to-end in Athens, Greece and remotely."}
+            : "Production LLM systems, custom web applications, e-commerce, and booking platforms built in Athens, Greece and remotely."}
         </p>
 
         <div className="mt-12 space-y-6">

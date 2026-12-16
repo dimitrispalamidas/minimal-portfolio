@@ -21,7 +21,7 @@ export function HomeServices({ locale }: { locale: Locale }) {
           <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
             {isEl
               ? "Αναλαμβάνω έργα από την αρχιτεκτονική μέχρι το production, καθώς και code review ή ολοκλήρωση εφαρμογών που έχουν ήδη ξεκινήσει."
-              : "End-to-end engineering from architecture to production, plus code audits and completion for apps already in progress."}
+              : "Engineering from architecture to production, plus code audits and completion for apps already in progress."}
           </p>
         </div>
 

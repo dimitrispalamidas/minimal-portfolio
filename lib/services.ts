@@ -77,7 +77,7 @@ export const services: ServiceOffering[] = [
       "Twilio",
     ],
     timeline: {
-      en: "Typical scope: 2 to 4 weeks for a focused AI copilot, RAG workflow, or document pipeline integrated into an existing stack; 4 to 8 weeks for an end-to-end AI product.",
+      en: "Typical scope: 2 to 4 weeks for a focused AI copilot, RAG workflow, or document pipeline integrated into an existing stack; 4 to 8 weeks for a complete AI product.",
       el: "Ενδεικτικός χρόνος: 2 έως 4 εβδομάδες για εστιασμένο AI copilot, RAG ή document pipeline πάνω σε υπάρχον σύστημα, και 4 έως 8 εβδομάδες για ολοκληρωμένο AI προϊόν.",
     },
     relatedSlugs: ["cloudfin", "qbonet-copilot", "callagent"],
@@ -145,7 +145,7 @@ export const services: ServiceOffering[] = [
       el: "Κατασκευή Web Εφαρμογών & B2B SaaS | Full Stack Developer Αθήνα",
     },
     metaDescription: {
-      en: "End-to-end Next.js, TypeScript, Python, and Supabase web applications, B2B quoting/invoicing tools, and multi-tenant SaaS built by a freelance engineer in Athens.",
+      en: "Custom Next.js, TypeScript, Python, and Supabase web applications, B2B quoting/invoicing tools, and multi-tenant SaaS built by a freelance engineer in Athens.",
       el: "Ανάπτυξη custom web εφαρμογών, B2B SaaS, συστημάτων προσφορών/κοστολόγησης και dashboards σε Next.js, TypeScript, Python και Supabase.",
     },
     eyebrow: {

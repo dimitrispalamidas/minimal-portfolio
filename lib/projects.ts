@@ -14,7 +14,7 @@ export const PROJECT_STATUS_LABEL: Record<ProjectStatus, LocalizedText> = {
 }
 
 export const PROJECT_ROLE_LABEL: Record<ProjectRole, LocalizedText> = {
-  built: { en: "Built end-to-end", el: "Εξ ολοκλήρου δικό μου" },
+  built: { en: "Built solo", el: "Εξ ολοκλήρου δικό μου" },
   contributor: { en: "Core contributor", el: "Core contributor" },
 }
 
@@ -147,7 +147,7 @@ export const projects: Project[] = [
     slug: "qbonet-copilot",
     title: "Qbonet Copilot",
     description: {
-      en: "Production B2B SaaS for infrastructure costing on qbonet.com. Built the Hybrid RAG AI budget assistant (OpenAI embeddings, pg_trgm, tool calling) alongside multi-org budgets, ratebooks, permissions, and PDF offers.",
+      en: "Production B2B SaaS for infrastructure costing on qbonet.com. Built the Hybrid RAG AI budget assistant (OpenAI embeddings, pg_trgm, tool calling) plus multi-org budgets, ratebooks, permissions, and PDF offers.",
       el: "B2B SaaS σε production (qbonet.com) για κοστολόγηση τεχνικών έργων. Έχτισα τον Hybrid RAG AI assistant των προϋπολογισμών (OpenAI embeddings, pg_trgm, tool calling) μαζί με προϋπολογισμούς, τιμοκαταλόγους, δικαιώματα οργανισμών και εξαγωγή PDF.",
     },
     problem: {
@@ -172,7 +172,7 @@ export const projects: Project[] = [
     slug: "callagent",
     title: "CallAgent",
     description: {
-      en: "Inbound Twilio, OpenAI Realtime voice, RAG, transfer to a human. Live demo I built end-to-end.",
+      en: "Inbound Twilio, OpenAI Realtime voice, RAG, transfer to a human. Live demo I built from scratch.",
       el: "Εισερχόμενες κλήσεις μέσω Twilio, φωνή με OpenAI Realtime, RAG και μεταφορά σε άνθρωπο. Live demo, εξ ολοκλήρου δικό μου.",
     },
     problem: {

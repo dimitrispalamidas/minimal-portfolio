@@ -8,7 +8,7 @@ Languages: Greek (Native), English (Professional Working Proficiency)
 
 ## Summary
 
-Dimitris Palamidas is an AI Engineer and Full Stack Developer based in Athens, Greece. He works full-time as a Full Stack & AI Engineer at CloudFin (AUSTRIACARD Holdings), where he architects and ships production LLM platforms (serving 20,000+ public-sector users) and multi-model document pipelines (21M+ documents), and is currently building real-time Greek AI voice support and passport KYC verification systems. Alongside his day job, he works freelance with founders, SaaS teams, and Greek/international businesses to ship production AI agents, Hybrid RAG workflows, custom Next.js/Python web applications, B2B costing and quoting tools, e-commerce storefronts, and direct booking platforms.
+Dimitris Palamidas is an AI Engineer and Full Stack Developer based in Athens, Greece. He works full-time as a Full Stack & AI Engineer at CloudFin (AUSTRIACARD Holdings), where he designs and builds production LLM platforms (serving 20,000+ public-sector users) and multi-model document pipelines (21M+ documents), and is currently building real-time Greek AI voice support and passport KYC verification systems. Outside his day job, he works freelance with founders, SaaS teams, and Greek/international businesses to ship production AI agents, Hybrid RAG workflows, custom Next.js/Python web applications, B2B costing and quoting tools, e-commerce storefronts, and direct booking platforms.
 
 ## Core Technical Stack
 
@@ -26,7 +26,7 @@ URLs: https://www.dimitrispalamidas.com/services/ai-agents | https://www.dimitri
 - Tool-calling AI agents and MCP assistants connected safely to read-only SQL, ERP, or internal APIs
 - Real-time Greek and English voice support agents (Twilio, OpenAI Realtime, Azure Voice Live, Vertex Gemini Live) with clean escalation to humans
 - Golden evaluation suites and pre-merge CI regression checks
-- Typical timeline: 2 to 4 weeks for an integrated AI feature or RAG pipeline; 4 to 8 weeks for an end-to-end AI product
+- Typical timeline: 2 to 4 weeks for an integrated AI feature or RAG pipeline; 4 to 8 weeks for a complete AI product
 
 ### 2. Custom Web Apps, B2B SaaS & Business Tools
 URLs: https://www.dimitrispalamidas.com/services/web-apps | https://www.dimitrispalamidas.com/el/services/web-apps
@@ -58,16 +58,16 @@ URLs: https://www.dimitrispalamidas.com/services/code-audit | https://www.dimitr
    - Identity & passport KYC verification (Currently building): FastAPI, Azure Document Intelligence, Vertex Gemini, ONNX CV preprocessing (upright auto-rotation, CLAHE, sharpness checks), split MRZ recovery, review-queue routing, 75-doc pre-merge CI eval suite.
 
 2. Qbonet Copilot (https://www.dimitrispalamidas.com/work/qbonet-copilot | https://www.qbonet.com)
-   - Production B2B SaaS for construction and infrastructure costing (Core contributor). Built the Hybrid RAG AI budget assistant (OpenAI embeddings + PostgreSQL pg_trgm + tool calling over Greek technical ratebooks) alongside multi-org budgets, ratebooks, role permissions, and PDF offers in Next.js and Supabase.
+   - Production B2B SaaS for construction and infrastructure costing (Core contributor). Built the Hybrid RAG AI budget assistant (OpenAI embeddings + PostgreSQL pg_trgm + tool calling over Greek technical ratebooks) plus multi-org budgets, ratebooks, role permissions, and PDF offers in Next.js and Supabase.
 
 3. CallAgent (https://www.dimitrispalamidas.com/work/callagent | https://github.com/dimitrispalamidas/call-agent)
-   - Multi-organization AI call center built end-to-end: Twilio inbound Media Streams, OpenAI Realtime voice, Supabase pgvector RAG knowledge base, and live human transfer.
+   - Multi-organization AI call center built from scratch: Twilio inbound Media Streams, OpenAI Realtime voice, Supabase pgvector RAG knowledge base, and live human transfer.
 
 4. GoTheLocalWay (https://www.dimitrispalamidas.com/work/gothelocalway | https://www.gothelocalway.com)
    - Live AI travel product (Contributor): built the date-grounded conversational AI travel assistant with semantic local experience search and UI cards.
 
 5. Λάζος - Λιθοδομικές Εργασίες (https://www.dimitrispalamidas.com/work/lazos)
-   - Private production B2B client application built end-to-end for a Greek stonework/masonry company: customers, quotes, invoices, and PDF export in Next.js and Supabase.
+   - Private production B2B client application built solo for a Greek stonework/masonry company: customers, quotes, invoices, and PDF export in Next.js and Supabase.
 
 6. Enjoy Sleep (https://www.dimitrispalamidas.com/work/enjoy-sleep | https://enjoy-sleep.com.gr)
    - Production bilingual brand website and mattress catalog for a store in Pangrati, Athens, with local SEO.
@@ -91,7 +91,7 @@ URLs: https://www.dimitrispalamidas.com/services/code-audit | https://www.dimitr
 ## Frequently Asked Questions
 
 Q: Is Dimitris Palamidas available for freelance work?
-A: Yes. Alongside his full-time role at CloudFin, he takes on freelance AI engineering and full-stack web projects in Greece (Athens, Attica, Peloponnese) and remotely worldwide.
+A: Yes. Outside his full-time role at CloudFin, he takes on freelance AI engineering and full-stack web projects in Greece (Athens, Attica, Peloponnese) and remotely worldwide.
 
 Q: How does he prevent LLMs from hallucinating prices or business rules?
 A: Deterministic pricing, calculations, and validation rules always run in TypeScript or Python against verified database records. The LLM handles language understanding and typed tool calls, backed by automated evaluation suites.
