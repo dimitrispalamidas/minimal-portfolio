@@ -28,8 +28,8 @@ export function About() {
               <Image
                 src="/dimitrispalamidas.jpg"
                 alt="Dimitris Palamidas (Δημήτρης Παλαμίδας), Full Stack and AI Engineer in Athens, Greece"
-                width={600}
-                height={900}
+                width={1664}
+                height={2494}
                 unoptimized
                 priority
                 className="w-full h-auto"

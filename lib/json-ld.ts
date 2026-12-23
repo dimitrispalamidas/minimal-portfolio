@@ -26,8 +26,8 @@ function portraitImageObject(locale: Locale = "en") {
     "@id": portraitId,
     url: personImage,
     contentUrl: personImage,
-    width: 600,
-    height: 900,
+    width: 1664,
+    height: 2494,
     encodingFormat: "image/jpeg",
     caption:
       locale === "el"

@@ -13,8 +13,8 @@ export const DEFAULT_OG_IMAGE = {
 
 export const PORTRAIT_OG_IMAGE = {
   url: `${SITE_ORIGIN}/dimitrispalamidas.jpg`,
-  width: 600,
-  height: 900,
+  width: 1664,
+  height: 2494,
   alt: "Dimitris Palamidas (Δημήτρης Παλαμίδας), Full Stack & AI Engineer in Athens",
   type: "image/jpeg",
 } as const
