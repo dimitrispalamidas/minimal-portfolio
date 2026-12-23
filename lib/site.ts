@@ -12,6 +12,10 @@ export const UPWORK_URL =
 export const CAL_URL = "https://cal.com/dimitris-palamidas/30-min"
 export const INDEXNOW_KEY = "ef83982c1510951a5f63f292f70b2a95"
 
+// Browsers cache images for 30 days (next.config.mjs): bump ?v= whenever an image file is replaced.
+export const PORTRAIT_PATH = "/dimitrispalamidas.jpg?v=2"
+export const OG_IMAGE_PATH = "/og-image.png?v=2"
+
 export const PERSON_ID = `${SITE_ORIGIN}/#person`
 export const WEBSITE_ID = `${SITE_ORIGIN}/#website`
 export const SERVICE_ID = `${SITE_ORIGIN}/#service`

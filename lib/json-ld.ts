@@ -12,12 +12,13 @@ import {
   PERSON_JOB_TITLE,
   PERSON_NAME,
   PERSON_PHONE,
+  PORTRAIT_PATH,
   SERVICE_ID,
   SITE_ORIGIN,
   WEBSITE_ID,
 } from "@/lib/site"
 
-const personImage = `${SITE_ORIGIN}/dimitrispalamidas.jpg`
+const personImage = `${SITE_ORIGIN}${PORTRAIT_PATH}`
 const portraitId = `${SITE_ORIGIN}/#portrait`
 
 function portraitImageObject(locale: Locale = "en") {

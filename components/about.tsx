@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion"
 import Image from "next/image"
+import { PORTRAIT_PATH } from "@/lib/site"
 import { useLanguage } from "./language-provider"
 
 export function About() {
@@ -26,7 +27,7 @@ export function About() {
             <div className="absolute inset-0 border-2 border-gray-200 dark:border-gray-700 rounded-lg transform translate-x-4 translate-y-4"></div>
             <div className="relative overflow-hidden rounded-lg bg-gray-200 dark:bg-gray-800">
               <Image
-                src="/dimitrispalamidas.jpg"
+                src={PORTRAIT_PATH}
                 alt="Dimitris Palamidas (Δημήτρης Παλαμίδας), Full Stack and AI Engineer in Athens, Greece"
                 width={1664}
                 height={2494}

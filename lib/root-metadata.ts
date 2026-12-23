@@ -1,10 +1,10 @@
 import type { Metadata } from "next"
-import { PERSON_NAME, SITE_ORIGIN } from "@/lib/site"
+import { OG_IMAGE_PATH, PERSON_NAME, PORTRAIT_PATH, SITE_ORIGIN } from "@/lib/site"
 
 export const defaultTitle = `${PERSON_NAME} | AI Engineer & Full Stack, Athens`
 
 export const DEFAULT_OG_IMAGE = {
-  url: `${SITE_ORIGIN}/og-image.png`,
+  url: `${SITE_ORIGIN}${OG_IMAGE_PATH}`,
   width: 1200,
   height: 630,
   alt: "Dimitris Palamidas, Full Stack & AI Engineer in Athens",
@@ -12,7 +12,7 @@ export const DEFAULT_OG_IMAGE = {
 } as const
 
 export const PORTRAIT_OG_IMAGE = {
-  url: `${SITE_ORIGIN}/dimitrispalamidas.jpg`,
+  url: `${SITE_ORIGIN}${PORTRAIT_PATH}`,
   width: 1664,
   height: 2494,
   alt: "Dimitris Palamidas (Δημήτρης Παλαμίδας), Full Stack & AI Engineer in Athens",
