@@ -16,8 +16,8 @@ export function Resume() {
       period: language === "en" ? "12/2025 - Present" : "12/2025 - Σήμερα",
       description:
         language === "en"
-          ? "Lead engineer on a public-sector KPI evidence evaluation & AI Coach platform serving 20,000+ users (Azure OpenAI) and core contributor on a Vertex AI document pipeline across 21M+ public-sector documents with an MCP SQL assistant. Currently building a 1st-level Greek AI voice support desk and a passport KYC verification pipeline."
-          : "Lead engineer σε πλατφόρμα αξιολόγησης τεκμηρίων και AI Coach για 20.000+ χρήστες του δημοσίου (Azure OpenAI) και βασικός contributor σε LLM pipeline 21 εκ.+ δημόσιων εγγράφων με MCP assistant (Vertex AI). Αυτή την περίοδο χτίζω πλατφόρμα φωνητικής υποστήριξης AI και σύστημα KYC διαβατηρίων.",
+          ? "Lead engineer on a production KPI evidence evaluation & AI Coach platform built for 20,000+ public-sector users (Azure OpenAI), and built the Vertex AI extraction and LLM-matching pipeline on a public-sector document platform holding 21M+ records, with an MCP SQL assistant. Currently building a 1st-level Greek AI voice support desk and a passport KYC verification pipeline."
+          : "Lead engineer σε παραγωγική πλατφόρμα αξιολόγησης τεκμηρίων και AI Coach για 20.000+ χρήστες του δημοσίου (Azure OpenAI), και ανάπτυξη του Vertex AI extraction & LLM-matching pipeline σε πλατφόρμα δημόσιων εγγράφων με 21 εκ.+ εγγραφές και MCP SQL assistant. Αυτή την περίοδο χτίζω πλατφόρμα φωνητικής υποστήριξης AI και σύστημα KYC διαβατηρίων.",
       href: `${basePath}/work/cloudfin`,
     },
     {

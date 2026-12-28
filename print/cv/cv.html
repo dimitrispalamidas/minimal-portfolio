@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dimitris Palamidas | Full Stack &amp; AI Engineer</title>
+  <style>
+    @page {
+      size: letter;
+      margin: 0.48in 0.52in;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      color: #111827;
+      background: #ffffff;
+      font-size: 9.8pt;
+      line-height: 1.42;
+      -webkit-print-color-adjust: exact;
+    }
+    a {
+      color: #111827;
+      text-decoration: none;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 11pt;
+    }
+    h1 {
+      font-size: 20.5pt;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: #090d16;
+      margin-bottom: 2pt;
+    }
+    .subtitle {
+      font-size: 10.8pt;
+      font-weight: 600;
+      color: #374151;
+      margin-bottom: 4.5pt;
+    }
+    .contact {
+      font-size: 9pt;
+      color: #4b5563;
+    }
+    .contact span.sep {
+      margin: 0 5pt;
+      color: #9ca3af;
+    }
+    section {
+      margin-top: 10.5pt;
+    }
+    h2 {
+      font-size: 9.6pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #111827;
+      border-bottom: 1pt solid #d1d5db;
+      padding-bottom: 2.5pt;
+      margin-bottom: 6pt;
+    }
+    .summary {
+      color: #1f2937;
+      font-size: 9.6pt;
+      line-height: 1.42;
+    }
+    .role {
+      margin-bottom: 8pt;
+    }
+    .role:last-child {
+      margin-bottom: 0;
+    }
+    .role-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12pt;
+      margin-bottom: 2.5pt;
+    }
+    .role-title {
+      font-size: 10pt;
+      font-weight: 700;
+      color: #090d16;
+    }
+    .role-company {
+      font-weight: 600;
+      color: #374151;
+    }
+    .role-meta {
+      font-size: 9pt;
+      color: #4b5563;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    ul {
+      padding-left: 13.5pt;
+      margin-top: 2pt;
+    }
+    li {
+      margin-bottom: 3pt;
+      color: #1f2937;
+      font-size: 9.5pt;
+      line-height: 1.38;
+    }
+    li:last-child {
+      margin-bottom: 0;
+    }
+    li strong {
+      font-weight: 600;
+      color: #111827;
+    }
+    .skills-grid {
+      display: grid;
+      row-gap: 3pt;
+      font-size: 9.4pt;
+      line-height: 1.38;
+      color: #1f2937;
+    }
+    .skills-row strong {
+      color: #111827;
+      font-weight: 600;
+    }
+    .edu-grid {
+      display: grid;
+      row-gap: 3.5pt;
+    }
+    .edu-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 14pt;
+      font-size: 9.4pt;
+    }
+    .lang-line {
+      margin-top: 4.5pt;
+      font-size: 9.4pt;
+      color: #1f2937;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Dimitris Palamidas</h1>
+    <div class="subtitle">AI Engineer &amp; Full Stack Developer</div>
+    <div class="contact">
+      <div>Athens, Greece<span class="sep">&middot;</span><a href="mailto:palamidas.dim@gmail.com">palamidas.dim@gmail.com</a><span class="sep">&middot;</span><a href="tel:+306978916927">+30 697 891 6927</a></div>
+      <div style="margin-top: 1.5pt;"><a href="https://www.dimitrispalamidas.com">dimitrispalamidas.com</a><span class="sep">&middot;</span><a href="https://linkedin.com/in/dimitris-palamidas">linkedin.com/in/dimitris-palamidas</a><span class="sep">&middot;</span><a href="https://github.com/dimitrispalamidas">github.com/dimitrispalamidas</a></div>
+    </div>
+  </header>
+
+  <section>
+    <h2>Summary</h2>
+    <p class="summary">
+      AI Engineer and Full Stack Developer working in Python and TypeScript. Built production LLM systems for public-sector clients, handling requirements, system design, evaluation, and deployment.
+    </p>
+  </section>
+
+  <section>
+    <h2>Work Experience</h2>
+
+    <div class="role">
+      <div class="role-header">
+        <div><span class="role-title">Full Stack &amp; AI Engineer</span> &middot; <span class="role-company">CloudFin (AUSTRIACARD Holdings)</span></div>
+        <div class="role-meta">Athens, Greece &middot; 12/2025 - Present</div>
+      </div>
+      <ul>
+        <li><strong>Public-Sector KPI Assessment &amp; AI Coach (Lead Engineer):</strong> Designed and built a production evidence-verification and streaming AI Coach platform built for 20,000+ public-sector users (Azure OpenAI, structured outputs, Service Bus workers, golden evals), working directly with the client from spec to release.</li>
+        <li><strong>Public-Sector Document LLM Pipeline &amp; MCP Assistant:</strong> Built the batch extraction and LLM-matching pipeline (FastAPI, Celery, Redis, Vertex AI) on a public-sector platform holding 21M+ records, with automated validation, human review escalation, and a Pydantic AI + MCP assistant for read-only SQL analytics.</li>
+        <li><strong>AI Voice Support Desk &amp; Passport KYC Verification:</strong> Currently building a Greek AI voice support agent (Azure Voice Live, Vertex Gemini Live; 107-case retrieval eval) and a passport KYC pipeline with image preprocessing, MRZ validation, and a 75-document CI eval.</li>
+      </ul>
+    </div>
+
+    <div class="role">
+      <div class="role-header">
+        <div><span class="role-title">Front End Developer</span> &middot; <span class="role-company">CloudFin (AUSTRIACARD Holdings)</span></div>
+        <div class="role-meta">Athens, Greece &middot; 11/2024 - 12/2025</div>
+      </div>
+      <ul>
+        <li>Built enterprise Angular applications for B2B financial workflows, high-volume data grids, and document management modules integrated with REST APIs.</li>
+      </ul>
+    </div>
+
+    <div class="role">
+      <div class="role-header">
+        <div><span class="role-title">Full Stack Developer</span> &middot; <span class="role-company">Freelance (Part-Time)</span></div>
+        <div class="role-meta">Athens, Greece &amp; Remote &middot; 11/2023 - Present</div>
+      </div>
+      <ul>
+        <li><strong>Qbonet (<a href="https://www.qbonet.com">qbonet.com</a>):</strong> Built a Hybrid RAG budget assistant (OpenAI embeddings, PostgreSQL pg_trgm, tool calling) over technical ratebooks, plus multi-organization budgeting and role permissions in Next.js and Supabase.</li>
+        <li><strong>Go The Local Way (<a href="https://www.gothelocalway.com">gothelocalway.com</a>):</strong> Built the conversational AI travel assistant for a live experiences platform, using semantic search and tool-called UI cards grounded in user travel dates.</li>
+        <li><strong>Custom Web Apps, E-Commerce &amp; Brand Sites:</strong> Worked directly with small business owners from scoping to launch on Next.js and Supabase apps, including B2B quoting and invoicing software (Lazos), an e-shop (Tinkerbell), and a catalog site (Enjoy Sleep).</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Technical Skills</h2>
+    <div class="skills-grid">
+      <div class="skills-row"><strong>Languages:</strong> Python, TypeScript, JavaScript, SQL</div>
+      <div class="skills-row"><strong>AI &amp; LLMs:</strong> OpenAI, Azure OpenAI, Vertex AI (Gemini), Pydantic AI, Model Context Protocol (MCP), RAG, AI Agents, Azure Document Intelligence</div>
+      <div class="skills-row"><strong>Backend &amp; Cloud:</strong> FastAPI, Celery, Redis, PostgreSQL (pgvector), SQL Server, Supabase, Azure Service Bus, Docker, GitHub Actions</div>
+      <div class="skills-row"><strong>Frontend:</strong> Next.js, React, Angular, Tailwind CSS</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education &amp; Languages</h2>
+    <div class="edu-grid">
+      <div class="edu-row">
+        <div><strong>Computer Software Certificate</strong> &middot; Coding Factory, Athens University of Economics and Business (7-month intensive program)</div>
+        <div class="role-meta">10/2023</div>
+      </div>
+      <div class="edu-row">
+        <div><strong>BSc, Merchant Marine Officer</strong> &middot; Merchant Marine Academy of Aspropyrgos</div>
+        <div class="role-meta">10/2019</div>
+      </div>
+    </div>
+    <div class="lang-line"><strong>Languages:</strong> Greek (Native) &middot; English (Professional Working Proficiency)</div>
+  </section>
+</body>
+</html>

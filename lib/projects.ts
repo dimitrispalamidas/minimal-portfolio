@@ -56,8 +56,8 @@ export const projects: Project[] = [
       el: "Οι ροές στο δημόσιο και σε μεγάλους οργανισμούς βασίζονται σε ετερογενή αρχεία, σαρωμένους φακέλους δημόσιων εγγράφων, γραμμές υποστήριξης μεγάλου όγκου και έγγραφα ταυτοποίησης. Τα απλά prototypes σπάνε στις οριακές περιπτώσεις: κατεστραμμένα αρχεία, αβέβαιο OCR, αυστηροί θεσμικοί κανόνες και απαντήσεις χωρίς έλεγχο εγκυρότητας.",
     },
     outcome: {
-      en: "Two AI platforms running at scale in production (KPI evidence evaluation & AI Coach serving 20,000+ users, public-sector document pipeline across 21M+ documents & MCP assistant), plus an AI voice support desk and passport KYC verification currently in active development.",
-      el: "Δύο πλατφόρμες AI μεγάλης κλίμακας σε παραγωγική λειτουργία (αξιολόγηση τεκμηρίων & AI Coach για 20.000+ χρήστες, pipeline δημόσιων εγγράφων με 21 εκ.+ έγγραφα & MCP assistant), καθώς και πλατφόρμα φωνητικής υποστήριξης AI και σύστημα ταυτοποίησης διαβατηρίων (KYC) σε ενεργή ανάπτυξη.",
+      en: "Two AI systems in production (KPI evidence evaluation & AI Coach built for 20,000+ public-sector users, and a Vertex AI extraction & LLM-matching pipeline with an MCP assistant on a public-sector document platform holding 21M+ records), plus an AI voice support desk and passport KYC verification currently in active development.",
+      el: "Δύο συστήματα AI σε παραγωγική λειτουργία (αξιολόγηση τεκμηρίων & AI Coach σχεδιασμένο για 20.000+ χρήστες του δημοσίου, και Vertex AI extraction & LLM-matching pipeline με MCP assistant σε πλατφόρμα δημόσιων εγγράφων με 21 εκ.+ εγγραφές), καθώς και πλατφόρμα φωνητικής υποστήριξης AI και σύστημα ταυτοποίησης διαβατηρίων (KYC) σε ενεργή ανάπτυξη.",
     },
     programs: [
       {
@@ -67,8 +67,8 @@ export const projects: Project[] = [
         },
         role: { en: "Lead engineer · In production", el: "Lead engineer · Σε production" },
         body: {
-          en: "LLM platform on Azure OpenAI (Responses API) serving 20,000+ public-sector users to evaluate whether uploaded files (PDF, Word, Excel, email) are valid, signed evidence for declared milestones and KPIs, enforced with strict Zod schemas, digital signature and QR checks, and async Azure Service Bus workers. Includes a multi-turn streaming AI Coach grounded in each organization's goal tree, with Word/Excel exports and golden evaluation suites.",
-          el: "Πλατφόρμα σε Azure OpenAI (Responses API) για 20.000+ χρήστες του δημοσίου που αξιολογεί αν τα ανεβασμένα αρχεία (PDF, Word, Excel, email) στέκουν ως έγκυρα και υπογεγραμμένα τεκμήρια για δηλωμένα ορόσημα και δείκτες στοχοθεσίας, με αυστηρά Zod schemas, έλεγχο ψηφιακής υπογραφής/QR και async workers σε Azure Service Bus. Περιλαμβάνει διαδραστικό streaming AI Coach πάνω στο δέντρο στόχων κάθε φορέα, εξαγωγές σε Word/Excel και golden evaluation suites.",
+          en: "Production LLM platform on Azure OpenAI (Responses API) built for 20,000+ public-sector users to evaluate whether uploaded files (PDF, Word, Excel, email) are valid, signed evidence for declared milestones and KPIs, enforced with strict Zod schemas, digital signature and QR checks, and async Azure Service Bus workers. Includes a multi-turn streaming AI Coach grounded in each organization's goal tree, with Word/Excel exports and golden evaluation suites.",
+          el: "Παραγωγική πλατφόρμα σε Azure OpenAI (Responses API), σχεδιασμένη για 20.000+ χρήστες του δημοσίου, που αξιολογεί αν τα ανεβασμένα αρχεία (PDF, Word, Excel, email) στέκουν ως έγκυρα και υπογεγραμμένα τεκμήρια για δηλωμένα ορόσημα και δείκτες στοχοθεσίας, με αυστηρά Zod schemas, έλεγχο ψηφιακής υπογραφής/QR και async workers σε Azure Service Bus. Περιλαμβάνει διαδραστικό streaming AI Coach πάνω στο δέντρο στόχων κάθε φορέα, εξαγωγές σε Word/Excel και golden evaluation suites.",
         },
       },
       {
@@ -76,10 +76,10 @@ export const projects: Project[] = [
           en: "Public-sector document LLM pipeline & MCP assistant",
           el: "LLM pipeline δημόσιων εγγράφων & MCP assistant",
         },
-        role: { en: "Core contributor · In production", el: "Core contributor · Σε production" },
+        role: { en: "Core engineer · In production", el: "Core engineer · Σε production" },
         body: {
-          en: "High-volume public-sector document pipeline (FastAPI, Celery, Redis) across 21M+ documents running batch extraction on Google Vertex AI (Gemini), automated validation rules per document type, and escalation routing to human review. Paired with a streaming admin assistant built on Pydantic AI and Model Context Protocol (MCP) for live read-only SQL analytics, inline table previews, and Excel exports.",
-          el: "Pipeline μεγάλου όγκου δημόσιων εγγράφων (FastAPI, Celery, Redis) με πάνω από 21 εκ. καταχωρημένα έγγραφα, μαζική εξαγωγή πεδίων σε Google Vertex AI (Gemini), αυτοματοποιημένους κανόνες ελέγχου ανά είδος εγγράφου και δρομολόγηση αποκλίσεων σε ανθρώπινο έλεγχο. Συνοδεύεται από streaming AI assistant στο admin dashboard (Pydantic AI και MCP) για ζωντανά read-only ερωτήματα στη βάση, προεπισκόπηση πινάκων και εξαγωγή σε Excel.",
+          en: "Batch extraction and LLM-matching pipeline (FastAPI, Celery, Redis) on a public-sector document platform holding 21M+ records, running on Google Vertex AI (Gemini) with automated validation rules per document type, matching LLM splits against human cuts, and escalation routing to human review. Paired with a streaming admin assistant built on Pydantic AI and Model Context Protocol (MCP) for live read-only SQL analytics, inline table previews, and Excel exports.",
+          el: "Batch extraction και LLM-matching pipeline (FastAPI, Celery, Redis) σε πλατφόρμα δημόσιων εγγράφων με 21 εκ.+ καταχωρημένες εγγραφές, με μαζική εξαγωγή πεδίων σε Google Vertex AI (Gemini), αυτοματοποιημένους κανόνες ελέγχου ανά είδος εγγράφου, αντιστοίχιση LLM εξαγωγών με ανθρώπινες καταχωρήσεις και δρομολόγηση αποκλίσεων σε ανθρώπινο έλεγχο. Συνοδεύεται από streaming AI assistant στο admin dashboard (Pydantic AI και MCP) για ζωντανά read-only ερωτήματα στη βάση, προεπισκόπηση πινάκων και εξαγωγή σε Excel.",
         },
       },
       {

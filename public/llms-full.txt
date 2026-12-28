@@ -8,7 +8,7 @@ Languages: Greek (Native), English (Professional Working Proficiency)
 
 ## Summary
 
-Dimitris Palamidas is an AI Engineer and Full Stack Developer based in Athens, Greece. He works full-time as a Full Stack & AI Engineer at CloudFin (AUSTRIACARD Holdings), where he designs and builds production LLM platforms (serving 20,000+ public-sector users) and multi-model document pipelines (21M+ documents), and is currently building real-time Greek AI voice support and passport KYC verification systems. Outside his day job, he works freelance with founders, SaaS teams, and Greek/international businesses to ship production AI agents, Hybrid RAG workflows, custom Next.js/Python web applications, B2B costing and quoting tools, e-commerce storefronts, and direct booking platforms.
+Dimitris Palamidas is an AI Engineer and Full Stack Developer based in Athens, Greece. He works full-time as a Full Stack & AI Engineer at CloudFin (AUSTRIACARD Holdings), where he designs and builds production LLM platforms built for 20,000+ public-sector users and a batch extraction & LLM-matching pipeline on a public-sector document platform holding 21M+ records, and is currently building real-time Greek AI voice support and passport KYC verification systems. Outside his day job, he works freelance with founders, SaaS teams, and Greek/international businesses to ship production AI agents, Hybrid RAG workflows, custom Next.js/Python web applications, B2B costing and quoting tools, e-commerce storefronts, and direct booking platforms.
 
 ## Core Technical Stack
 
@@ -52,8 +52,8 @@ URLs: https://www.dimitrispalamidas.com/services/code-audit | https://www.dimitr
 ## Production & Portfolio Case Studies
 
 1. CloudFin: Enterprise & Public-Sector AI (https://www.dimitrispalamidas.com/work/cloudfin)
-   - Public-sector KPI assessment & AI Coach (Lead engineer, in production): Serving 20,000+ public-sector users on Azure OpenAI Responses API, Zod schemas, multi-format parsing (PDF, DOCX, XLSX, MSG), QR/digital signature checks, Azure Service Bus workers, streaming multi-turn AI Coach, Word/Excel exports, golden evals.
-   - Public-sector document LLM pipeline & MCP assistant (Core contributor, in production): FastAPI, Celery, Redis, Google Vertex AI (Gemini) batch extraction across 21M+ documents, validation rules, HITL escalation, Pydantic AI + MCP read-only SQL admin assistant with Excel export.
+   - Public-sector KPI assessment & AI Coach (Lead engineer, in production): Built for 20,000+ public-sector users on Azure OpenAI Responses API, Zod schemas, multi-format parsing (PDF, DOCX, XLSX, MSG), QR/digital signature checks, Azure Service Bus workers, streaming multi-turn AI Coach, Word/Excel exports, golden evals.
+   - Public-sector document LLM pipeline & MCP assistant (Core engineer, in production): FastAPI, Celery, Redis, Google Vertex AI (Gemini) batch extraction and LLM-matching pipeline on a platform holding 21M+ records, validation rules, HITL escalation, Pydantic AI + MCP read-only SQL admin assistant with Excel export.
    - Multi-app AI voice support & service desk (Currently building): Python, FastAPI, Azure Voice Live & Vertex Gemini Live, guarded read-only app diagnostics, ITIL ticket triage, Word/PowerPoint KB ingestion, Greek spoken-query normalization, 107-case retrieval eval suite.
    - Identity & passport KYC verification (Currently building): FastAPI, Azure Document Intelligence, Vertex Gemini, ONNX CV preprocessing (upright auto-rotation, CLAHE, sharpness checks), split MRZ recovery, review-queue routing, 75-doc pre-merge CI eval suite.
 
